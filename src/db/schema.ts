@@ -1,5 +1,7 @@
 import {
   boolean,
+  check,
+  customType,
   index,
   integer,
   jsonb,
@@ -10,6 +12,7 @@ import {
   timestamp,
   uuid,
 } from "drizzle-orm/pg-core";
+import { sql } from "drizzle-orm";
 import type { ClinicalCase, QcmOption, QcmFeedback } from "@/lib/residanat-model";
 
 export const users = pgTable("users", {
@@ -239,6 +242,63 @@ export const residanatSampleImports = pgTable("residanat_sample_imports", {
   userId: uuid("user_id").primaryKey().references(() => users.id, { onDelete: "cascade" }),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });
+
+// Private six-year course library. Binary content is chunked to support Vercel request limits.
+const courseBytes = customType<{ data: Buffer; driverData: Buffer }>({ dataType: () => "bytea" });
+
+export const courseSpecialties = pgTable("course_specialties", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+  year: integer("year").notNull(),
+  name: text("name").notNull(),
+  emoji: text("emoji").notNull().default("📚"),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+}, t => [
+  check("course_specialties_year_check", sql`${t.year} BETWEEN 1 AND 6`),
+  uniqueIndex("course_specialties_owner_year_name_uq").on(t.userId, t.year, sql`lower(${t.name})`),
+  index("course_specialties_owner_year_idx").on(t.userId, t.year),
+]);
+
+export const courseLessons = pgTable("course_lessons", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+  specialtyId: uuid("specialty_id").notNull().references(() => courseSpecialties.id, { onDelete: "cascade" }),
+  title: text("title").notNull(),
+  pdfName: text("pdf_name").notNull().default(""),
+  pdfSize: integer("pdf_size").notNull().default(0),
+  pdfSha256: text("pdf_sha256").notNull().default(""),
+  pdfChunks: integer("pdf_chunks").notNull().default(0),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+}, t => [index("course_lessons_owner_specialty_idx").on(t.userId, t.specialtyId)]);
+
+export const coursePdfChunks = pgTable("course_pdf_chunks", {
+  lessonId: uuid("lesson_id").notNull().references(() => courseLessons.id, { onDelete: "cascade" }),
+  position: integer("position").notNull(),
+  bytes: courseBytes("bytes").notNull(),
+}, t => [primaryKey({ columns: [t.lessonId, t.position] })]);
+
+export const courseUploads = pgTable("course_uploads", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+  specialtyId: uuid("specialty_id").notNull().references(() => courseSpecialties.id, { onDelete: "cascade" }),
+  lessonId: uuid("lesson_id").references(() => courseLessons.id, { onDelete: "cascade" }),
+  title: text("title").notNull(),
+  fileName: text("file_name").notNull(),
+  fileSize: integer("file_size").notNull(),
+  fileSha256: text("file_sha256").notNull(),
+  chunkCount: integer("chunk_count").notNull(),
+  status: text("status").notNull().default("pending"),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+  expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
+}, t => [index("course_uploads_owner_expiry_idx").on(t.userId, t.expiresAt)]);
+
+export const courseUploadChunks = pgTable("course_upload_chunks", {
+  uploadId: uuid("upload_id").notNull().references(() => courseUploads.id, { onDelete: "cascade" }),
+  position: integer("position").notNull(),
+  bytes: courseBytes("bytes").notNull(),
+}, t => [primaryKey({ columns: [t.uploadId, t.position] })]);
 
 export type UserRow = typeof users.$inferSelect;
 export type CardRow = typeof cards.$inferSelect;

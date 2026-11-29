@@ -118,6 +118,21 @@ https://www.ency-education.net/_files/ugd/414868_50609e804d8f48fd96de995ea1a5ed2
 - التفاصيل، بصمات المصادر، التحذيرات والاختبارات في `docs/residanat-2019-cases.md`.
   وجود هذه الملفات في الكود **ليس دليلًا على نشرها** في Vercel أو استيرادها إلى Neon.
 
+## مكتبة «Cours» الخاصة واستيراد الأسئلة الشخصية
+
+- `/dashboard/cours` قسم مستقل خاص بالمالكة: ست سنوات، تخصصات بأسماء وإيموجي
+  يختارها المستخدم، ودروس بعناوين يدوية وPDF اختياري. الملفات حتى 25 ميغابايت؛
+  تُرفع على أجزاء وتُحفظ داخل PostgreSQL/Neon، ولا تُنشر في `public/`.
+- كل مسارات Cours والملفات محمية بتحقق المالك من الخادم. رفع PDF لا يغيّر
+  الأسئلة السابقة. التفاصيل وضوابط الاختبار في `docs/cours-prives.md`.
+- في Résidanat زر «Importer PDF / images»: يقرأ PDF والصور على جهاز المستخدم
+  باستخدام PDF.js وTesseract الفرنسي، دون إرسال الملف الخام لخدمة خارجية.
+  يقترح التخصص والدرس والحالات؛ يلزم مراجعة الأسئلة والإجابات وتأكيدها قبل الحفظ.
+  لا تُخترع إجابات غير مقروءة. الملاحظات والحدود في `docs/residanat-import-personnel.md`.
+- الاستيراد الشخصي يُسجّل ببصمة ويُحفظ بمعاملة واحدة، ولا يعيد الأسئلة التي
+  حُذفت أو يستبدل التعديلات. يبقى الملف الأصلي على جهاز المالكة، غير محفوظ بالخادم.
+- ظهور الميزتين في هذه النسخة من الكود لا يعني وحده نجاح نشرهما على Vercel.
+
 لا تنفذ الطلبات القديمة الخارجة عن هذا النطاق لمجرد أنها ذُكرت في المحادثة.
 
 ## ملفات مفيدة للاستئناف
@@ -136,6 +151,9 @@ https://www.ency-education.net/_files/ugd/414868_50609e804d8f48fd96de995ea1a5ed2
 - `src/lib/residanat-lessons.ts`: تعبئة الدروس الفارغة فقط.
 - `src/lib/residanat-lesson-mutations.ts`: نقل الدرس دون فقد التصحيح السابق.
 - `src/lib/residanat-access.ts`: صلاحيات المالك على الصفحة وجميع مسارات API.
+- `src/app/dashboard/cours/page.tsx` و`src/components/cours/workspace.tsx`: مكتبة السنوات والتخصصات والدروس الخاصة.
+- `src/lib/courses.ts` و`src/db/courses-bootstrap.ts`: تخزين PDF المجزأ وتهيئة الجداول غير الهدامة.
+- `src/components/residanat/document-importer.tsx` و`src/lib/residanat-import-*`: واجهة قراءة الأسئلة الشخصية ومراجعتها.
 - `src/db/schema.ts` و`src/db/residanat-bootstrap.ts`: المخطط والتهيئة غير الهدامة.
 - `docs/residanat-lessons.md` وملفات `docs/residanat-*.md`: المصادر وحدود OCR والاختبارات.
 

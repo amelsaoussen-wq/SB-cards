@@ -1,0 +1,14 @@
+SB Cards local document reader third-party notices
+
+PDF.js 4.10.38 (Mozilla), Apache-2.0: LICENSE-pdfjs.txt
+https://github.com/mozilla/pdf.js
+
+Tesseract.js 6.0.1 and Tesseract.js-core 6.1.2, Apache-2.0:
+LICENSE-tesseract-js.txt and LICENSE-tesseract-core.txt
+https://github.com/naptha/tesseract.js
+
+French trained data from @tesseract.js-data/fra 1.0.0 / naptha/tessdata,
+Apache-2.0 data (LICENSE-fra-data.txt), MIT npm package metadata.
+https://github.com/naptha/tessdata
+
+These files are generic reader assets. No uploaded document or user answer is stored here.

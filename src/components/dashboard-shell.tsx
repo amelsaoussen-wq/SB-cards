@@ -108,6 +108,10 @@ export function DashboardShell({
         href: "/dashboard/residanat",
         label: "Résidanat · privé",
         icon: <Icon path="M5 3h14v18H5zM8 8h1m3 0h4M8 12h1m3 0h4M8 16h1m3 0h4" />,
+      }, {
+        href: "/dashboard/cours",
+        label: "Cours · privé",
+        icon: <Icon path="M4 5.5c3.2-1.3 5.8-1 8 .6v13c-2.2-1.6-4.8-1.9-8-.6v-13Zm16 0c-3.2-1.3-5.8-1-8 .6v13c2.2-1.6 4.8-1.9 8-.6v-13Z" />,
       }, ...NAV.slice(1)]
     : NAV;
 

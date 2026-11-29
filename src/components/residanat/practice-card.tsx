@@ -68,9 +68,9 @@ export function PracticeCard({ question, sourceDocument, index, busy, onEdit, on
       {sourceDocument && question.sourceNumber && (
         <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-plum-900/55">
           <span className="rounded-full border border-gold-300/60 bg-amber-50 px-2.5 py-1 font-semibold text-amber-900">PDF · Question {question.sourceNumber}</span>
-          <a href={`${sourceDocument.sourceUrl.split("#")[0]}#page=${question.sourcePage ?? 1}`} target="_blank" rel="noopener noreferrer" className="font-semibold text-blush-700 underline underline-offset-2">
+          {/^https?:\/\//i.test(sourceDocument.sourceUrl) ? <a href={`${sourceDocument.sourceUrl.split("#")[0]}#page=${question.sourcePage ?? 1}`} target="_blank" rel="noopener noreferrer" className="font-semibold text-blush-700 underline underline-offset-2">
             Voir l’énoncé · page {question.sourcePage} ↗
-          </a>
+          </a> : <span>Document personnel · page {question.sourcePage}</span>}
         </div>
       )}
       {question.clinicalCase && showCaseContext && <div className="mt-4 rounded-2xl border border-gold-300/60 bg-amber-50/60 p-4">

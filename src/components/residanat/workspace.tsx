@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { PageHeader } from "@/components/ui";
 import { QuestionEditor } from "@/components/residanat/question-editor";
+import { DocumentImporter } from "@/components/residanat/document-importer";
 import { PracticeCard } from "@/components/residanat/practice-card";
 import { practiceRequest, PracticeRequestError } from "@/lib/residanat-client";
 import { EMPTY_PRACTICE_FILTERS, resolvePracticeView, type ClinicalCase, type EditableQuestion, type PracticeData, type PracticeFilters, type PracticeQuestion, type PracticeView } from "@/lib/residanat-model";
@@ -28,6 +29,7 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
   const [loading, setLoading] = useState(false);
   const [busyId, setBusyId] = useState<string | null>(null);
   const [editor, setEditor] = useState<{ question: EditableQuestion | null } | null>(null);
+  const [importerOpen, setImporterOpen] = useState(false);
   const [error, setError] = useState("");
   const [authError, setAuthError] = useState(false);
   const [toast, setToast] = useState("");
@@ -164,7 +166,7 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
   return <div className="mx-auto max-w-5xl space-y-6">
     <PageHeader eyebrow="Espace privé · SB Cards" title="Résidanat"
       description="Choisissez une spécialité, puis un cours pour retrouver ses QCM. Vos réponses et votre progression restent enregistrées."
-      actions={<button type="button" onClick={() => setEditor({ question: null })} className="sb-btn-primary">+ Ajouter un QCM</button>} />
+      actions={<div className="flex flex-wrap gap-2"><button type="button" onClick={() => setImporterOpen(true)} className="sb-btn-secondary">Importer PDF / images</button><button type="button" onClick={() => setEditor({ question: null })} className="sb-btn-primary">+ Ajouter un QCM</button></div>} />
     <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-gold-300/60 bg-[linear-gradient(120deg,#fffaf0,#fdf0f6)] px-4 py-3">
       <span className="flex items-center gap-2 text-sm font-semibold text-blush-800"><svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3" /><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" /></svg>Réservé au compte propriétaire</span>
       <span className="text-xs text-plum-900/55">Votre banque de révision privée.</span>
@@ -264,7 +266,7 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
               <h3 className="mt-2 font-serif text-lg font-bold text-plum-900">{group.clinicalCase.title}</h3>
               <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-plum-900/80">{group.clinicalCase.context}</p>
               {group.clinicalCase.note && <p className="mt-3 text-xs font-medium text-amber-800">{group.clinicalCase.note}</p>}
-              {doc && <a href={`${doc.sourceUrl.split("#")[0]}#page=${group.clinicalCase.sourcePage}`} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs font-semibold text-blush-700 underline underline-offset-2">Voir la situation · page {group.clinicalCase.sourcePage} ↗</a>}
+              {doc && /^https?:\/\//i.test(doc.sourceUrl) && <a href={`${doc.sourceUrl.split("#")[0]}#page=${group.clinicalCase.sourcePage}`} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs font-semibold text-blush-700 underline underline-offset-2">Voir la situation · page {group.clinicalCase.sourcePage} ↗</a>}
             </div>
             {group.questions.map((question, questionIndex) => renderQuestion(question, (firstCaseIndex + index) * 10 + questionIndex, false))}
           </section>;
@@ -281,14 +283,18 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
         <p className="text-[0.65rem] font-bold uppercase tracking-widest text-blush-600">Document importé · corrigé inclus</p>
         <h2 className="mt-1.5 font-serif text-lg font-bold">{document.title}</h2>
         <p className="mt-2 text-sm text-plum-900/65">{document.questionCount} questions importées · {document.remainingCount} disponibles dans votre banque.</p>
-        <p className="mt-1 text-xs leading-relaxed text-plum-900/55">Grille du document conservée, sans justification médicale ajoutée. Consultez la page source en cas de doute sur la transcription.</p>
-        <div className="mt-3 flex flex-wrap gap-2"><button type="button" className="sb-btn-primary text-xs" onClick={() => void reload({ ...EMPTY_PRACTICE_FILTERS, document: document.id }, undefined, "questions")}>Voir ces questions</button><a href={document.sourceUrl} target="_blank" rel="noopener noreferrer" className="sb-btn-secondary text-xs">Ouvrir le PDF source ↗</a></div>
+        <p className="mt-1 text-xs leading-relaxed text-plum-900/55">{document.sourceUrl ? "Grille du document conservée, sans justification médicale ajoutée. Consultez la page source en cas de doute sur la transcription." : "Fichier original non conservé sur le serveur : garde-le pour vérifier la transcription et les réponses."}</p>
+        <div className="mt-3 flex flex-wrap gap-2"><button type="button" className="sb-btn-primary text-xs" onClick={() => void reload({ ...EMPTY_PRACTICE_FILTERS, document: document.id }, undefined, "questions")}>Voir ces questions</button>{/^https?:\/\//i.test(document.sourceUrl) && <a href={document.sourceUrl} target="_blank" rel="noopener noreferrer" className="sb-btn-secondary text-xs">Ouvrir le PDF source ↗</a>}</div>
       </section>)}</div>
     </details>}
 
     {editor && <QuestionEditor question={editor.question} defaultSpecialty={filters.specialty} defaultLesson={filters.lesson} onClose={() => setEditor(null)} onSaved={(id, question) => {
       setEditor(null); setToast("Question enregistrée.");
       void reload({ ...EMPTY_PRACTICE_FILTERS, specialty: question.specialty, lesson: question.lesson ?? "", mode: question.clinicalCase ? filters.mode : "" }, id, "questions");
+    }} />}
+    {importerOpen && <DocumentImporter onClose={() => setImporterOpen(false)} onImported={(receipt) => {
+      setImporterOpen(false); setToast(receipt.status === "created" ? `${receipt.count} QCM enregistrés.` : "Document déjà présent : aucune question n’a été réimportée.");
+      void reload({ ...EMPTY_PRACTICE_FILTERS, document: receipt.documentKey }, undefined, "specialties");
     }} />}
     {toast && <p role="status" className="fixed bottom-5 left-1/2 z-50 max-w-[90vw] -translate-x-1/2 rounded-xl bg-plum-900 px-4 py-3 text-sm font-semibold text-white shadow-lg">{toast}</p>}
   </div>;
