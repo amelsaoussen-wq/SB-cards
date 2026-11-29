@@ -23,6 +23,8 @@ CREATE INDEX IF NOT EXISTS residanat_questions_user_lesson_idx ON residanat_ques
 ALTER TABLE residanat_questions ADD COLUMN IF NOT EXISTS document_key text;
 ALTER TABLE residanat_questions ADD COLUMN IF NOT EXISTS source_number integer;
 ALTER TABLE residanat_questions ADD COLUMN IF NOT EXISTS source_page integer;
+-- Optional shared clinical vignette, added without changing old questions or attempts.
+ALTER TABLE residanat_questions ADD COLUMN IF NOT EXISTS clinical_case jsonb;
 CREATE UNIQUE INDEX IF NOT EXISTS residanat_questions_source_unique ON residanat_questions(user_id, document_key, source_number);
 CREATE TABLE IF NOT EXISTS residanat_document_imports (
   user_id uuid NOT NULL CONSTRAINT residanat_document_imports_user_id_users_id_fk REFERENCES users(id) ON DELETE CASCADE,

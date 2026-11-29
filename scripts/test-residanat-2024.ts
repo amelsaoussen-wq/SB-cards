@@ -70,7 +70,7 @@ async function main() {
     lessons.get(question.specialty)!.add(lesson);
   }
   const grouped = [...lessons.values()].reduce((n, set) => n + set.size, 0);
-  console.log(`PASS 2024: 150 questions, ${lessons.size} specialties, ${grouped} lessons, all 150 keys match the PDF text layer, 7 collections / 960 questions registered`);
+  console.log(`PASS 2024: 150 questions, ${lessons.size} specialties, ${grouped} lessons, all 150 keys match the PDF text layer; 7 historical collections / 960 source questions preserved`);
 }
 
 main().then(() => process.exit(0)).catch((error) => { console.error(error); process.exit(1); });

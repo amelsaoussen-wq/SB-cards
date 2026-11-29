@@ -10,7 +10,7 @@ import {
   timestamp,
   uuid,
 } from "drizzle-orm/pg-core";
-import type { QcmOption, QcmFeedback } from "@/lib/residanat-model";
+import type { ClinicalCase, QcmOption, QcmFeedback } from "@/lib/residanat-model";
 
 export const users = pgTable("users", {
   id: uuid("id").primaryKey().defaultRandom(),
@@ -201,6 +201,7 @@ export const residanatQuestions = pgTable("residanat_questions", {
   documentKey: text("document_key"),
   sourceNumber: integer("source_number"),
   sourcePage: integer("source_page"),
+  clinicalCase: jsonb("clinical_case").$type<ClinicalCase | null>(),
   version: integer("version").notNull().default(1),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),

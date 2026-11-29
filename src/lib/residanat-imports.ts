@@ -32,6 +32,7 @@ export async function importOwnerDocument(user: SessionUser): Promise<void> {
         userId: user.id, documentKey: source.id,
         specialty: question.specialty, lesson: question.lesson ?? inferResidanatLesson(question.specialty, question.prompt), prompt: question.prompt, options: question.options,
         correctOptionIds: question.correctOptionIds, explanation: question.explanation,
+        clinicalCase: question.clinicalCase ?? null,
         source: question.source, sourceNumber: question.sourceNumber, sourcePage: question.sourcePage,
       })));
     });

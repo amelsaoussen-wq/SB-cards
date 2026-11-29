@@ -12,7 +12,7 @@ function emptyQuestion(): QcmInput {
 
 function clinicalContent(input: QcmInput): string {
   return JSON.stringify([input.specialty, input.prompt.trim(), input.options.map((option) => [option.id, option.text.trim()]),
-    [...input.correctOptionIds].sort(), input.explanation.trim(), input.source.trim()]);
+    [...input.correctOptionIds].sort(), input.explanation.trim(), input.source.trim(), input.clinicalCase ?? null]);
 }
 
 export function QuestionEditor({ question, defaultSpecialty, defaultLesson, onClose, onSaved }: {
@@ -87,6 +87,11 @@ export function QuestionEditor({ question, defaultSpecialty, defaultLesson, onCl
             <datalist id="qcm-lesson-suggestions">{suggestedLessons(value.specialty).map((lesson) => <option key={lesson} value={lesson} />)}</datalist>
             <p className="mt-1 text-xs text-plum-900/55">Choisissez un cours ou saisissez votre propre intitulé. Si ce champ reste vide, un classement thématique est proposé.</p>
           </div>
+          {value.clinicalCase && <div className="rounded-2xl border border-gold-300/60 bg-amber-50/60 p-4">
+            <p className="text-xs font-bold text-amber-900">{value.clinicalCase.title}</p>
+            <p className="mt-2 whitespace-pre-wrap text-sm leading-relaxed text-plum-900/75">{value.clinicalCase.context}</p>
+            <p className="mt-2 text-xs text-plum-900/55">Le contexte partagé du document est conservé lors de la modification de cette question.</p>
+          </div>}
           <div>
             <label htmlFor="qcm-prompt" className="sb-label">Énoncé de la question</label>
             <textarea id="qcm-prompt" required minLength={3} maxLength={3000} rows={4} className="sb-textarea"

@@ -1,6 +1,6 @@
 import "server-only";
 
-import { and, desc, eq, ilike, or, sql } from "drizzle-orm";
+import { and, desc, eq, ilike, isNotNull, or, sql } from "drizzle-orm";
 import { db } from "@/db";
 import { residanatAttempts, residanatQuestions, residanatSampleImports, residanatDocumentImports } from "@/db/schema";
 import { RESIDANAT_SAMPLES } from "@/lib/residanat-samples";
@@ -30,9 +30,13 @@ export async function getPracticeStats(userId: string): Promise<PracticeStats> {
   return { total: total?.count ?? 0, correct: scores?.correct ?? 0, incorrect: scores?.incorrect ?? 0 };
 }
 
-export async function getPracticeData(userId: string, filters: { q?: string; specialty?: string; document?: string; lesson?: string } = {}): Promise<PracticeData> {
+export async function getPracticeData(userId: string, filters: { q?: string; specialty?: string; document?: string; lesson?: string; mode?: string } = {}): Promise<PracticeData> {
   const conditions = [eq(residanatQuestions.userId, userId)];
   const specialtyConditions = [eq(residanatQuestions.userId, userId)];
+  if (filters.mode === "cases") {
+    conditions.push(isNotNull(residanatQuestions.clinicalCase));
+    specialtyConditions.push(isNotNull(residanatQuestions.clinicalCase));
+  }
   if (filters.document) specialtyConditions.push(eq(residanatQuestions.documentKey, filters.document));
   if (filters.specialty) conditions.push(eq(residanatQuestions.specialty, filters.specialty));
   if (filters.lesson) conditions.push(eq(residanatQuestions.lesson, filters.lesson));
@@ -56,6 +60,7 @@ export async function getPracticeData(userId: string, filters: { q?: string; spe
       documentKey: residanatQuestions.documentKey,
       sourceNumber: residanatQuestions.sourceNumber,
       sourcePage: residanatQuestions.sourcePage,
+      clinicalCase: residanatQuestions.clinicalCase,
       version: residanatQuestions.version,
       lastResult: sql<QcmFeedback | null>`(
         select a.feedback from residanat_attempts a
@@ -93,7 +98,7 @@ export async function getEditableQuestion(userId: string, id: string) {
     .where(and(eq(residanatQuestions.userId, userId), eq(residanatQuestions.id, id))).limit(1);
   if (!row) throw new QcmError("Cette question n’existe plus.", 404);
   return { id: row.id, specialty: row.specialty, lesson: row.lesson, prompt: row.prompt, options: row.options,
-    correctOptionIds: row.correctOptionIds, explanation: row.explanation, source: row.source, version: row.version };
+    clinicalCase: row.clinicalCase, correctOptionIds: row.correctOptionIds, explanation: row.explanation, source: row.source, version: row.version };
 }
 
 export async function saveQuestion(userId: string, input: QcmInput, id?: string): Promise<string> {

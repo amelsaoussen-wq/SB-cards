@@ -35,6 +35,8 @@ export const RESIDANAT_SPECIALTIES = [
 ] as const;
 
 export type QcmOption = { id: string; text: string };
+/** Shared vignette from a source paper; does not contain any answer key. */
+export type ClinicalCase = { id: string; title: string; context: string; sourcePage: number; note?: string };
 export type QcmInput = {
   specialty: string;
   lesson?: string;
@@ -43,6 +45,7 @@ export type QcmInput = {
   correctOptionIds: string[];
   explanation: string;
   source: string;
+  clinicalCase?: ClinicalCase | null;
   version?: number;
 };
 export type QcmFeedback = {
@@ -63,6 +66,7 @@ export type PracticeQuestion = {
   documentKey: string | null;
   sourceNumber: number | null;
   sourcePage: number | null;
+  clinicalCase?: ClinicalCase | null;
   lastResult: QcmFeedback | null;
 };
 export type PracticeStats = {
@@ -85,9 +89,9 @@ export type PracticeData = {
   stats: PracticeStats;
   documents: PracticeDocument[];
 };
-export type PracticeFilters = { q: string; specialty: string; lesson: string; document: string };
+export type PracticeFilters = { q: string; specialty: string; lesson: string; document: string; mode?: "cases" | "" };
 export type PracticeView = "specialties" | "lessons" | "questions";
-export const EMPTY_PRACTICE_FILTERS: PracticeFilters = { q: "", specialty: "", lesson: "", document: "" };
+export const EMPTY_PRACTICE_FILTERS: PracticeFilters = { q: "", specialty: "", lesson: "", document: "", mode: "" };
 export function resolvePracticeView(filters: PracticeFilters, requested?: string): PracticeView {
   if (requested === "questions") return "questions";
   if (requested === "lessons" && filters.specialty) return "lessons";
@@ -135,6 +139,21 @@ export function validateQcm(raw: unknown): { data: QcmInput } | { error: string 
   if (value.source !== undefined && (typeof value.source !== "string" || value.source.length > 500)) {
     return { error: "La référence doit contenir au maximum 500 caractères." };
   }
+  let clinicalCase: ClinicalCase | null | undefined;
+  if (value.clinicalCase === null) clinicalCase = null;
+  else if (value.clinicalCase !== undefined) {
+    if (!value.clinicalCase || typeof value.clinicalCase !== "object" || Array.isArray(value.clinicalCase)) return { error: "Cas clinique invalide." };
+    const item = value.clinicalCase as Record<string, unknown>;
+    if (typeof item.id !== "string" || !/^[a-z0-9][a-z0-9_-]{0,149}$/i.test(item.id) ||
+        typeof item.title !== "string" || !item.title.trim() || item.title.length > 180 ||
+        typeof item.context !== "string" || item.context.trim().length < 10 || item.context.length > 5000 ||
+        typeof item.sourcePage !== "number" || !Number.isSafeInteger(item.sourcePage) || item.sourcePage < 1 || item.sourcePage > 10000 ||
+        (item.note !== undefined && (typeof item.note !== "string" || item.note.length > 600))) {
+      return { error: "Le titre, le contexte ou la référence du cas clinique sont invalides." };
+    }
+    clinicalCase = { id: item.id, title: item.title.trim(), context: item.context.trim(), sourcePage: item.sourcePage,
+      ...(typeof item.note === "string" && item.note.trim() ? { note: item.note.trim() } : {}) };
+  }
   return { data: {
     prompt: value.prompt.trim(),
     specialty: value.specialty,
@@ -143,6 +162,7 @@ export function validateQcm(raw: unknown): { data: QcmInput } | { error: string 
     correctOptionIds: [...value.correctOptionIds].sort(),
     explanation: value.explanation.trim(),
     source: typeof value.source === "string" ? value.source.trim() : "",
+    clinicalCase,
     version: typeof value.version === "number" ? value.version : undefined,
   } };
 }

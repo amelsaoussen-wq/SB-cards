@@ -6,9 +6,10 @@ import { PageHeader } from "@/components/ui";
 import { QuestionEditor } from "@/components/residanat/question-editor";
 import { PracticeCard } from "@/components/residanat/practice-card";
 import { practiceRequest, PracticeRequestError } from "@/lib/residanat-client";
-import { EMPTY_PRACTICE_FILTERS, resolvePracticeView, type EditableQuestion, type PracticeData, type PracticeFilters, type PracticeView } from "@/lib/residanat-model";
+import { EMPTY_PRACTICE_FILTERS, resolvePracticeView, type ClinicalCase, type EditableQuestion, type PracticeData, type PracticeFilters, type PracticeQuestion, type PracticeView } from "@/lib/residanat-model";
 
 const PAGE_SIZE = 20;
+const CASE_PAGE_SIZE = 3;
 
 function FolderIcon() {
   return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" className="h-5 w-5" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3V7Z" /><path d="M3 10h18" /></svg>;
@@ -51,6 +52,7 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
     if (next.specialty) params.set("specialty", next.specialty);
     if (next.lesson) params.set("lesson", next.lesson);
     if (next.document) params.set("document", next.document);
+    if (next.mode === "cases") params.set("mode", "cases");
     if (nextView !== "specialties") params.set("view", nextView);
     if (nextView === "questions" && nextPage > 1) params.set("page", String(nextPage));
     const query = params.toString();
@@ -67,12 +69,16 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
     if (next.specialty) params.set("specialty", next.specialty);
     if (next.lesson) params.set("lesson", next.lesson);
     if (next.document) params.set("document", next.document);
+    if (next.mode === "cases") params.set("mode", "cases");
     try {
       const result = await practiceRequest<PracticeData>(`/api/residanat?${params}`, { signal: controller.signal });
       if (controller.signal.aborted || queryRequest.current !== controller) return;
       setData(result);
       const index = focusId ? result.questions.findIndex((question) => question.id === focusId) : 0;
-      const nextPage = Math.floor(Math.max(0, index) / PAGE_SIZE) + 1;
+      const focusedCase = focusId && next.mode === "cases" ? result.questions.find((question) => question.id === focusId)?.clinicalCase?.id : undefined;
+      const caseIds = next.mode === "cases" ? [...new Set(result.questions.map((question) => question.clinicalCase?.id).filter(Boolean))] : [];
+      const position = focusedCase ? caseIds.indexOf(focusedCase) : index;
+      const nextPage = Math.floor(Math.max(0, position) / (next.mode === "cases" ? CASE_PAGE_SIZE : PAGE_SIZE)) + 1;
       setPage(nextPage);
       rememberLocation(next, nextPage, nextView);
       if (focusId || nextView !== "specialties") requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ block: "start" }));
@@ -89,7 +95,7 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
     void reload({ ...filters, q, lesson }, undefined, lesson || q.trim() ? "questions" : "lessons");
   }
   function backToSpecialties() {
-    void reload({ ...EMPTY_PRACTICE_FILTERS, document: filters.document }, undefined, "specialties");
+    void reload({ ...EMPTY_PRACTICE_FILTERS, document: filters.document, mode: filters.mode }, undefined, "specialties");
   }
 
   async function edit(id: string) {
@@ -114,11 +120,21 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
   const documents = data.documents ?? [];
   const lessons = data.lessons ?? [];
   const attempts = data.stats.correct + data.stats.incorrect;
-  const hasFilters = !!(filters.q.trim() || filters.specialty || filters.lesson || filters.document);
-  const totalPages = Math.max(1, Math.ceil(data.questions.length / PAGE_SIZE));
+  const hasFilters = !!(filters.q.trim() || filters.specialty || filters.lesson || filters.document || filters.mode);
+  const caseMap = new Map<string, { clinicalCase: ClinicalCase; questions: PracticeQuestion[] }>();
+  if (filters.mode === "cases") for (const question of data.questions) {
+    if (!question.clinicalCase) continue;
+    const group = caseMap.get(question.clinicalCase.id);
+    if (group) group.questions.push(question);
+    else caseMap.set(question.clinicalCase.id, { clinicalCase: question.clinicalCase, questions: [question] });
+  }
+  const caseGroups = [...caseMap.values()].map((group) => ({ ...group, questions: [...group.questions].sort((a, b) => (a.sourceNumber ?? 0) - (b.sourceNumber ?? 0)) }));
+  const totalPages = Math.max(1, Math.ceil(filters.mode === "cases" ? caseGroups.length / CASE_PAGE_SIZE : data.questions.length / PAGE_SIZE));
   const currentPage = Math.min(page, totalPages);
   const firstIndex = (currentPage - 1) * PAGE_SIZE;
+  const firstCaseIndex = (currentPage - 1) * CASE_PAGE_SIZE;
   const visibleQuestions = data.questions.slice(firstIndex, firstIndex + PAGE_SIZE);
+  const visibleCases = caseGroups.slice(firstCaseIndex, firstCaseIndex + CASE_PAGE_SIZE);
 
   function changePage(next: number) {
     const nextPage = Math.min(totalPages, Math.max(1, next));
@@ -139,6 +155,12 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
     </nav>;
   }
 
+  function renderQuestion(question: PracticeQuestion, index: number, showCaseContext = true) {
+    return <PracticeCard key={`${question.id}:${question.version}`} question={question} sourceDocument={documents.find((item) => item.id === question.documentKey)} index={index} showCaseContext={showCaseContext}
+      busy={busyId === question.id} onEdit={() => void edit(question.id)} onDelete={() => void remove(question.id)}
+      onResult={(feedback, stats) => setData((current) => ({ ...current, stats, questions: current.questions.map((item) => item.id === question.id ? { ...item, lastResult: feedback } : item) }))} />;
+  }
+
   return <div className="mx-auto max-w-5xl space-y-6">
     <PageHeader eyebrow="Espace privé · SB Cards" title="Résidanat"
       description="Choisissez une spécialité, puis un cours pour retrouver ses QCM. Vos réponses et votre progression restent enregistrées."
@@ -147,6 +169,13 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
       <span className="flex items-center gap-2 text-sm font-semibold text-blush-800"><svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3" /><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" /></svg>Réservé au compte propriétaire</span>
       <span className="text-xs text-plum-900/55">Votre banque de révision privée.</span>
     </div>
+    <section aria-label="Mode de révision" className="sb-panel flex flex-wrap items-center justify-between gap-3 p-4">
+      <div><p className="font-serif text-base font-bold">Mode de révision</p><p className="mt-1 text-xs text-plum-900/55">Retrouvez les questions seules ou regroupées par histoire clinique.</p></div>
+      <div className="flex flex-wrap gap-2">
+        <button type="button" aria-pressed={filters.mode !== "cases"} disabled={loading} className={filters.mode !== "cases" ? "sb-btn-primary text-xs" : "sb-btn-secondary text-xs"} onClick={() => void reload({ ...filters, q: "", lesson: "", mode: "" }, undefined, filters.specialty ? "lessons" : "specialties")}>Tous les QCM</button>
+        <button type="button" aria-pressed={filters.mode === "cases"} disabled={loading} className={filters.mode === "cases" ? "sb-btn-primary text-xs" : "sb-btn-secondary text-xs"} onClick={() => void reload({ ...filters, q: "", lesson: "", mode: "cases" }, undefined, filters.specialty ? "lessons" : "specialties")}>Cas cliniques</button>
+      </div>
+    </section>
     <div className="grid grid-cols-2 gap-3 sm:grid-cols-4" aria-label="Statistiques des QCM">
       {[
         { label: "QCM dans la banque", value: data.stats.total, color: "text-plum-900" },
@@ -181,7 +210,7 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
         </div>
         <div>
           <label htmlFor="residanat-document-filter" className="sb-label">Document</label>
-          <select id="residanat-document-filter" className="sb-input" value={filters.document} onChange={(event) => void reload({ ...EMPTY_PRACTICE_FILTERS, document: event.target.value }, undefined, "specialties")}>
+          <select id="residanat-document-filter" className="sb-input" value={filters.document} onChange={(event) => void reload({ ...EMPTY_PRACTICE_FILTERS, mode: filters.mode, document: event.target.value }, undefined, "specialties")}>
             <option value="">Toutes les annales</option>
             {documents.map((item) => <option key={item.id} value={item.id}>{item.title} ({item.remainingCount})</option>)}
           </select>
@@ -199,10 +228,10 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
       </nav>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0 max-w-full">
-          <h2 className="break-words font-serif text-xl font-bold">{view === "specialties" ? "Choisir une spécialité" : view === "lessons" ? `Les cours · ${filters.specialty}` : filters.lesson || (filters.q ? "Résultats de recherche" : filters.specialty || "Toutes les questions")}</h2>
-          <p className="mt-1 text-xs text-plum-900/55" aria-live="polite">{loading ? "Chargement…" : view === "specialties" ? `${data.specialties.length} spécialités disponibles` : view === "lessons" ? `${lessons.length} cours · ${data.questions.length} QCM` : `${data.questions.length} question${data.questions.length !== 1 ? "s" : ""}`}</p>
+          <h2 className="break-words font-serif text-xl font-bold">{view === "specialties" ? "Choisir une spécialité" : view === "lessons" ? `Les cours · ${filters.specialty}` : filters.lesson || (filters.q ? "Résultats de recherche" : filters.specialty || (filters.mode === "cases" ? "Cas cliniques" : "Toutes les questions"))}</h2>
+          <p className="mt-1 text-xs text-plum-900/55" aria-live="polite">{loading ? "Chargement…" : view === "specialties" ? `${data.specialties.length} spécialités disponibles` : view === "lessons" ? `${lessons.length} cours · ${data.questions.length} QCM` : filters.mode === "cases" ? `${caseGroups.length} cas · ${data.questions.length} QCM` : `${data.questions.length} question${data.questions.length !== 1 ? "s" : ""}`}</p>
         </div>
-        {view !== "questions" && <button type="button" disabled={loading} className="sb-btn-secondary px-3 py-2 text-xs" onClick={() => void reload({ ...filters, q: "", lesson: "" }, undefined, "questions")}>Toutes les questions</button>}
+        {view !== "questions" && <button type="button" disabled={loading} className="sb-btn-secondary px-3 py-2 text-xs" onClick={() => void reload({ ...filters, q: "", lesson: "" }, undefined, "questions")}>{filters.mode === "cases" ? "Tous les cas cliniques" : "Toutes les questions"}</button>}
       </div>
     </div>
     {error && <div role="alert" className="rounded-2xl border border-rose-200 bg-rose-50 p-4 text-sm text-rose-800"><p>{error}</p><div className="mt-2">{authError ? <Link href="/login?next=/dashboard/residanat" className="font-bold underline">Se reconnecter</Link> : <button type="button" onClick={() => void reload()} className="font-bold underline">Réessayer</button>}</div></div>}
@@ -226,11 +255,21 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
         </div> : <div className="sb-panel p-8 text-center"><p className="font-serif text-lg font-bold">Aucun cours pour cette sélection</p><button type="button" onClick={backToSpecialties} className="sb-btn-secondary mt-4">Retour aux spécialités</button></div>
       ) : <>
         {pagination("Pagination des questions")}
-        {data.questions.length > 0 && <p className="text-xs text-plum-900/50">Questions {firstIndex + 1}–{Math.min(firstIndex + PAGE_SIZE, data.questions.length)} sur {data.questions.length}</p>}
-        {data.questions.length ? visibleQuestions.map((question, index) => <PracticeCard key={`${question.id}:${question.version}`} question={question} sourceDocument={documents.find((item) => item.id === question.documentKey)} index={firstIndex + index}
-          busy={busyId === question.id} onEdit={() => void edit(question.id)} onDelete={() => void remove(question.id)}
-          onResult={(feedback, stats) => setData((current) => ({ ...current, stats, questions: current.questions.map((item) => item.id === question.id ? { ...item, lastResult: feedback } : item) }))} />)
-        : <div className="rounded-3xl border border-dashed border-blush-300 bg-white/70 px-5 py-12 text-center"><p className="font-serif text-xl font-bold">{hasFilters ? "Aucune question correspondante" : "Votre banque de QCM est vide"}</p><p className="mt-2 text-sm text-plum-900/60">Essayez un autre cours, modifiez votre recherche ou ajoutez une question.</p><div className="mt-5 flex flex-wrap justify-center gap-2"><button type="button" className="sb-btn-secondary" onClick={backToSpecialties}>Retour aux spécialités</button><button type="button" className="sb-btn-secondary" onClick={() => void reload(EMPTY_PRACTICE_FILTERS, undefined, "questions")}>Voir toutes les questions</button></div></div>}
+        {data.questions.length > 0 && <p className="text-xs text-plum-900/50">{filters.mode === "cases" ? `Cas ${firstCaseIndex + 1}–${Math.min(firstCaseIndex + CASE_PAGE_SIZE, caseGroups.length)} sur ${caseGroups.length}` : `Questions ${firstIndex + 1}–${Math.min(firstIndex + PAGE_SIZE, data.questions.length)} sur ${data.questions.length}`}</p>}
+        {filters.mode === "cases" && caseGroups.length ? visibleCases.map((group, index) => {
+          const doc = documents.find((item) => item.id === group.questions[0]?.documentKey);
+          return <section key={group.clinicalCase.id} data-testid="clinical-case" aria-label={group.clinicalCase.title} className="space-y-3 rounded-3xl border border-gold-300/70 bg-amber-50/40 p-3 sm:p-5">
+            <div className="rounded-2xl bg-white p-4 sm:p-5">
+              <p className="text-xs font-bold uppercase tracking-widest text-blush-600">Cas clinique · {group.questions.length} QCM</p>
+              <h3 className="mt-2 font-serif text-lg font-bold text-plum-900">{group.clinicalCase.title}</h3>
+              <p className="mt-3 whitespace-pre-wrap text-sm leading-relaxed text-plum-900/80">{group.clinicalCase.context}</p>
+              {group.clinicalCase.note && <p className="mt-3 text-xs font-medium text-amber-800">{group.clinicalCase.note}</p>}
+              {doc && <a href={`${doc.sourceUrl.split("#")[0]}#page=${group.clinicalCase.sourcePage}`} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs font-semibold text-blush-700 underline underline-offset-2">Voir la situation · page {group.clinicalCase.sourcePage} ↗</a>}
+            </div>
+            {group.questions.map((question, questionIndex) => renderQuestion(question, (firstCaseIndex + index) * 10 + questionIndex, false))}
+          </section>;
+        }) : data.questions.length && filters.mode !== "cases" ? visibleQuestions.map((question, index) => renderQuestion(question, firstIndex + index))
+        : <div className="rounded-3xl border border-dashed border-blush-300 bg-white/70 px-5 py-12 text-center"><p className="font-serif text-xl font-bold">{filters.mode === "cases" ? "Aucun cas clinique correspondant" : hasFilters ? "Aucune question correspondante" : "Votre banque de QCM est vide"}</p><p className="mt-2 text-sm text-plum-900/60">Essayez un autre cours ou modifiez votre recherche.</p><div className="mt-5 flex flex-wrap justify-center gap-2"><button type="button" className="sb-btn-secondary" onClick={backToSpecialties}>Retour aux spécialités</button><button type="button" className="sb-btn-secondary" onClick={() => void reload({ ...EMPTY_PRACTICE_FILTERS, mode: filters.mode }, undefined, "questions")}>{filters.mode === "cases" ? "Voir tous les cas" : "Voir toutes les questions"}</button></div></div>}
         {pagination("Pagination inférieure des questions")}
       </>}
     </div>
@@ -249,7 +288,7 @@ export function ResidanatWorkspace({ initial, initialFilters = EMPTY_PRACTICE_FI
 
     {editor && <QuestionEditor question={editor.question} defaultSpecialty={filters.specialty} defaultLesson={filters.lesson} onClose={() => setEditor(null)} onSaved={(id, question) => {
       setEditor(null); setToast("Question enregistrée.");
-      void reload({ ...EMPTY_PRACTICE_FILTERS, specialty: question.specialty, lesson: question.lesson ?? "" }, id, "questions");
+      void reload({ ...EMPTY_PRACTICE_FILTERS, specialty: question.specialty, lesson: question.lesson ?? "", mode: question.clinicalCase ? filters.mode : "" }, id, "questions");
     }} />}
     {toast && <p role="status" className="fixed bottom-5 left-1/2 z-50 max-w-[90vw] -translate-x-1/2 rounded-xl bg-plum-900 px-4 py-3 text-sm font-semibold text-white shadow-lg">{toast}</p>}
   </div>;

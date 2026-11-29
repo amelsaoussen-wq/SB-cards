@@ -72,7 +72,7 @@ async function main() {
   assert.ok(receipt);
   assert.equal(receipt.questionCount, 150);
   assert.equal(receipt.remainingCount, 150);
-  assert.equal(data.documents.length, 7);
+  assert.ok(data.documents.length >= 7, "The existing source collections must remain available alongside newer imports.");
 
   const [count] = await db.select({ n: sql<number>`count(*)::int` }).from(residanatDocumentImports)
     .where(and(eq(residanatDocumentImports.userId, ownerId), eq(residanatDocumentImports.documentKey, exam.id)));

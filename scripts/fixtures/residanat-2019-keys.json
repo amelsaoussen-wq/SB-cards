@@ -1,0 +1,38 @@
+{
+  "medecine": [
+    "D", "CD", "CE", "ABE", "ACD", "BD", "B", "AE", "BDE", "BC",
+    "BE", "BD", "AD", "E", "B", "A", "E", "C", "DE", "C",
+    "E", "E", "E", "D", "D", "AC", "A", "ABC", "B", "BD",
+    "BD", "BCD", "C", "B", "B", "D", "ACD", "ABCE", "BE", "ACE",
+    "ABD", "E", "C", "BCD", "ABCD", "E", "B", "ADE", "CD", "D",
+    "B", "BCDE", "E", "AD", "AD", "E", "B", "ABE", "AB", "ABCD",
+    "A", "ABCDE", "C", "D", "E", "DE", "BCD", "B", "BDE", "BDE",
+    "BCD", "D", "CD", "D", "AE", "C", "BE", "BC", "B", "D",
+    "CDE", "C", "CE", "C", "CD", "B", "BC", "C", "AB", "ACD",
+    "ABDE", "BDE", "AD", "BC", "ACD", "AE", "ABCE", "BD", "BE", "C"
+  ],
+  "chirurgie": [
+    "E", "CE", "BDE", "AD", "AB", "ACE", "ABCDE", "ABD", "D", "C",
+    "B", "A", "BD", "D", "E", "AE", "ABCDE", "ABC", "BD", "A",
+    "E", "ABC", "ABCD", "AB", "A", "ABD", "B", "ABCDE", "ABC", "B",
+    "ABDE", "ABC", "ABCDE", "ABCDE", "A", "A", "ABCD", "A", "ABDE", "ABE",
+    "A", "ABCDE", "B", "ADE", "B", "D", "BCE", "E", "ABD", "C",
+    "ABCD", "B", "CD", "D", "B", "BD", "BD", "DE", "D", "C",
+    "ABCE", "ACD", "BCDE", "BCD", "AB", "C", "BCD", "CE", "D", "B",
+    "BCDE", "BCDE", "AB", "ABCE", "CE", "ABCE", "C", "AC", "BD", "ABD",
+    "C", "CD", "C", "E", "B", "CD", "BCD", "AD", "AB", "D",
+    "AD", "AB", "DE", "ABDE", "C", "C", "D", "CE", "ABCE", "ABCE"
+  ],
+  "biologie": [
+    "ABC", "ABCD", "BC", "ABCE", "BD", "ABCE", "ABCE", "BCE", "A", "D",
+    "BDE", "BCDE", "ACD", "CDE", "E", "ACE", "BCD", "BCDE", "ACD", "ADE",
+    "ACE", "BCD", "ABE", "CDE", "ABC", "CE", "ACE", "A", "BDE", "AD",
+    "ADE", "AC", "AD", "ABCD", "BCE", "ABCE", "CE", "ABC", "ACDE", "C",
+    "ADE", "AC", "ABC", "ACE", "ABCD", "CD", "AD", "ABE", "CD", "BCD",
+    "DE", "ABC", "BDE", "ADE", "ABC", "ACE", "ABD", "AC", "BCE", "BE",
+    "BC", "CD", "B", "C", "ABDE", "BCE", "C", "BC", "C", "B",
+    "BD", "C", "D", "B", "C", "B", "B", "CE", "CDE", "C",
+    "BC", "CD", "AB", "C", "B", "A", "C", "CE", "C", "D",
+    "AB", "AD", "AC", "BC", "C", "CE", "BC", "CD", "CE", "ADE"
+  ]
+}

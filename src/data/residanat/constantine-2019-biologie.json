@@ -1,0 +1,3256 @@
+{
+  "id": "constantine-2019-10-27-biologie",
+  "title": "Résidanat de médecine — Constantine, 27 octobre 2019 · Biologie",
+  "institution": "Université Salah Boubnider — Constantine 3, Faculté de médecine Pr B. Bensmail",
+  "examDate": "2019-10-27",
+  "sourceUrl": "https://web.archive.org/web/20251011191917if_/https://univ.ency-education.com/uploads/1/3/1/0/13102001/med_residanat-2019_25-biologie.pdf",
+  "sourceSha256": "1399a91ae4782d387aa5204e45df94c606c4e5648f3f0df1a3cdf3f338e91ccc",
+  "pageCount": 16,
+  "questionCount": 100,
+  "answerPages": [
+    16
+  ],
+  "answerSections": [
+    {
+      "first": 1,
+      "last": 100,
+      "page": 16
+    }
+  ],
+  "correctionNote": "Grille reproduite telle que jointe au PDF, sans justification médicale ajoutée.",
+  "clinicalCases": [],
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "prompt": "Les tumeurs épithéliales neuro-endocrines :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont toujours malignes"
+        },
+        {
+          "id": "B",
+          "text": "sont d’agressivité très variable"
+        },
+        {
+          "id": "C",
+          "text": "peuvent se développer au niveau de la thyroïde"
+        },
+        {
+          "id": "D",
+          "text": "peuvent se développer à partir des cellules mélaniques"
+        },
+        {
+          "id": "E",
+          "text": "ne donnent pas de métastases ganglionnaires"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "prompt": "Les tumeurs mélaniques :",
+      "options": [
+        {
+          "id": "A",
+          "text": "siègent au niveau de la peau"
+        },
+        {
+          "id": "B",
+          "text": "siègent au niveau de la choroïde"
+        },
+        {
+          "id": "C",
+          "text": "siègent au niveau des muqueuses aérodigestives"
+        },
+        {
+          "id": "D",
+          "text": "sont appelées nævus quand elles sont bénignes"
+        },
+        {
+          "id": "E",
+          "text": "sont toujours pigmentées"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "prompt": "Le neurofibrome :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est une tumeur épithéliale"
+        },
+        {
+          "id": "B",
+          "text": "est d’origine schwannienne"
+        },
+        {
+          "id": "C",
+          "text": "associe une composante conjonctive"
+        },
+        {
+          "id": "D",
+          "text": "peut comporter une composante maligne"
+        },
+        {
+          "id": "E",
+          "text": "donne des métastases"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 4,
+      "page": 1,
+      "prompt": "Les tumeurs de blastème :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont des tumeurs de l’enfant"
+        },
+        {
+          "id": "B",
+          "text": "peuvent se voir à la naissance"
+        },
+        {
+          "id": "C",
+          "text": "sont composées de cellules embryonnaires"
+        },
+        {
+          "id": "D",
+          "text": "peuvent être bénignes"
+        },
+        {
+          "id": "E",
+          "text": "donnent une extension locorégionale"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 5,
+      "page": 1,
+      "prompt": "Les ostéomes :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont des tumeurs épithéliales"
+        },
+        {
+          "id": "B",
+          "text": "sont toujours bénins"
+        },
+        {
+          "id": "C",
+          "text": "sont constituées d’os immature"
+        },
+        {
+          "id": "D",
+          "text": "intéressent essentiellement les os de la face"
+        },
+        {
+          "id": "E",
+          "text": "sont de mauvais pronostic"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 6,
+      "page": 1,
+      "prompt": "Les tumeurs urothéliales :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont constituées de cellules paramalpighiennes"
+        },
+        {
+          "id": "B",
+          "text": "sont d’origine épithéliale"
+        },
+        {
+          "id": "C",
+          "text": "se localisent au niveau de la vessie"
+        },
+        {
+          "id": "D",
+          "text": "sont toujours malignes"
+        },
+        {
+          "id": "E",
+          "text": "peuvent se localiser au niveau des voies excrétrices"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 7,
+      "page": 2,
+      "prompt": "Les carcinomes des parenchymes glandulaires :",
+      "options": [
+        {
+          "id": "A",
+          "text": "se développent au niveau du sein"
+        },
+        {
+          "id": "B",
+          "text": "se développent au niveau de l’ovaire"
+        },
+        {
+          "id": "C",
+          "text": "sont volontiers nodulaires"
+        },
+        {
+          "id": "D",
+          "text": "sont toujours multiples"
+        },
+        {
+          "id": "E",
+          "text": "peuvent être kystiques"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 8,
+      "page": 2,
+      "prompt": "Les carcinomes :",
+      "options": [
+        {
+          "id": "A",
+          "text": "associent un contingent épithélial et mésenchymateux"
+        },
+        {
+          "id": "B",
+          "text": "peuvent être nommés épithéliomas"
+        },
+        {
+          "id": "C",
+          "text": "présentent toujours un aspect végétant"
+        },
+        {
+          "id": "D",
+          "text": "peuvent se localiser au niveau de la moelle"
+        },
+        {
+          "id": "E",
+          "text": "sont dits matures s'ils élaborent de la kératine"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 9,
+      "page": 2,
+      "prompt": "Les leucémies :",
+      "options": [
+        {
+          "id": "A",
+          "text": "se développent à partir des cellules souches de la moelle osseuse"
+        },
+        {
+          "id": "B",
+          "text": "naissent uniquement à partir de la lignée myéloïde"
+        },
+        {
+          "id": "C",
+          "text": "naissent uniquement à partir de la lignée lymphoïde"
+        },
+        {
+          "id": "D",
+          "text": "peuvent donner des métastases viscérales"
+        },
+        {
+          "id": "E",
+          "text": "touchent uniquement les sujets jeunes"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 10,
+      "page": 2,
+      "prompt": "Quelle nécrose ne peut être résorbée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "De coagulation"
+        },
+        {
+          "id": "B",
+          "text": "Suppurée"
+        },
+        {
+          "id": "C",
+          "text": "Caséeuse"
+        },
+        {
+          "id": "D",
+          "text": "Tumorale"
+        },
+        {
+          "id": "E",
+          "text": "De liquéfaction"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 11,
+      "page": 2,
+      "prompt": "Le diagnostic anatomo-pathologique de sarcoïdose repose sur :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la présence d’un granulome diffus avec des micro-foyers nécrotiques"
+        },
+        {
+          "id": "B",
+          "text": "la présence d’une fibrose d’encorbellement"
+        },
+        {
+          "id": "C",
+          "text": "l’identification de bacilles"
+        },
+        {
+          "id": "D",
+          "text": "la présence de cellules de type Langhans"
+        },
+        {
+          "id": "E",
+          "text": "la présence de follicules épithélio-giganto-cellulaires"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 12,
+      "page": 2,
+      "prompt": "L’étude anatomo-pathologique d’un processus inflammatoire permet :",
+      "options": [
+        {
+          "id": "A",
+          "text": "de toujours en déterminer la cause"
+        },
+        {
+          "id": "B",
+          "text": "d'en définir l’aspect morphologique"
+        },
+        {
+          "id": "C",
+          "text": "de préciser les caractéristiques morphologiques de la fibrose"
+        },
+        {
+          "id": "D",
+          "text": "de préciser la phase de l’inflammation"
+        },
+        {
+          "id": "E",
+          "text": "de déceler le caractère spécifique de l’inflammation"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 13,
+      "page": 2,
+      "prompt": "L’inflammation aiguë :",
+      "options": [
+        {
+          "id": "A",
+          "text": "peut guérir spontanément"
+        },
+        {
+          "id": "B",
+          "text": "laisse toujours des séquelles"
+        },
+        {
+          "id": "C",
+          "text": "se traduit par la phase vasculo-exsudative"
+        },
+        {
+          "id": "D",
+          "text": "représente une réponse rapide à l’agression"
+        },
+        {
+          "id": "E",
+          "text": "est une inflammation maladie"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 14,
+      "page": 3,
+      "prompt": "Les médiateurs chimiques d’origine cellulaire :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont toujours stockés dans des granules intracellulaires"
+        },
+        {
+          "id": "B",
+          "text": "sont tous produits par des lymphocytes"
+        },
+        {
+          "id": "C",
+          "text": "sont à l’origine de l’augmentation de la perméabilité capillaire"
+        },
+        {
+          "id": "D",
+          "text": "peuvent déclencher la libération d’autres médiateurs"
+        },
+        {
+          "id": "E",
+          "text": "interviennent à tous les stades de l’inflammation"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 15,
+      "page": 3,
+      "prompt": "La diapédèse leucocytaire :",
+      "options": [
+        {
+          "id": "A",
+          "text": "correspond au passage des leucocytes dans la microcirculation"
+        },
+        {
+          "id": "B",
+          "text": "est responsable de la dilution des toxines"
+        },
+        {
+          "id": "C",
+          "text": "permet la limitation du foyer inflammatoire"
+        },
+        {
+          "id": "D",
+          "text": "ralentit le courant circulatoire"
+        },
+        {
+          "id": "E",
+          "text": "débute rapidement après l’agression"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 16,
+      "page": 3,
+      "prompt": "L’inflammation maladie :",
+      "options": [
+        {
+          "id": "A",
+          "text": "résulte de l’exagération des mécanismes inflammatoires"
+        },
+        {
+          "id": "B",
+          "text": "résulte de l’importance des défenses immunitaires"
+        },
+        {
+          "id": "C",
+          "text": "est une inflammation chronique"
+        },
+        {
+          "id": "D",
+          "text": "aboutit à une cicatrisation ad integrum"
+        },
+        {
+          "id": "E",
+          "text": "se traduit par une importante fibrose"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 17,
+      "page": 3,
+      "prompt": "Le processus inflammatoire :",
+      "options": [
+        {
+          "id": "A",
+          "text": "se produit dans les tissus non vascularisés"
+        },
+        {
+          "id": "B",
+          "text": "est secondaire à des troubles de la vascularisation"
+        },
+        {
+          "id": "C",
+          "text": "est secondaire à des altérations de l’innervation"
+        },
+        {
+          "id": "D",
+          "text": "se voit dans le processus néoplasique"
+        },
+        {
+          "id": "E",
+          "text": "est utilisé en post-mortem comme argument médico-légal"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 18,
+      "page": 3,
+      "prompt": "Dans la réaction inflammatoire :",
+      "options": [
+        {
+          "id": "A",
+          "text": "les causes infectieuses constituent la majorité des étiologies de l’inflammation"
+        },
+        {
+          "id": "B",
+          "text": "certaines causes déterminent des aspects histopathologiques spécifiques"
+        },
+        {
+          "id": "C",
+          "text": "un même agent pathogène détermine des inflammations différentes selon le terrain"
+        },
+        {
+          "id": "D",
+          "text": "plusieurs causes peuvent s'associer pour déclencher une inflammation"
+        },
+        {
+          "id": "E",
+          "text": "les tumeurs constituent une cause endogène"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 19,
+      "page": 3,
+      "prompt": "Dans le processus inflammatoire, les cellules endothéliales :",
+      "options": [
+        {
+          "id": "A",
+          "text": "constituent la frontière entre le sang et les tissus"
+        },
+        {
+          "id": "B",
+          "text": "développent des pseudopodes une fois activées"
+        },
+        {
+          "id": "C",
+          "text": "sont impliquées dans le chimiotactisme"
+        },
+        {
+          "id": "D",
+          "text": "sont responsables de la sécrétion des chimiokines"
+        },
+        {
+          "id": "E",
+          "text": "sont impliquées dans la phagocytose"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 20,
+      "page": 3,
+      "prompt": "Le thrombus mixte :",
+      "options": [
+        {
+          "id": "A",
+          "text": "présente une structure lamellaire"
+        },
+        {
+          "id": "B",
+          "text": "est exclusivement fibrino-plaquettaire"
+        },
+        {
+          "id": "C",
+          "text": "est exclusivement fibrino-cruorique"
+        },
+        {
+          "id": "D",
+          "text": "adhère à la paroi vasculaire"
+        },
+        {
+          "id": "E",
+          "text": "est le plus souvent volumineux"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 21,
+      "page": 4,
+      "prompt": "L’infarctus du rein est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "triangulaire à base corticale"
+        },
+        {
+          "id": "B",
+          "text": "de couleur translucide"
+        },
+        {
+          "id": "C",
+          "text": "bien limité à liseré rougeâtre"
+        },
+        {
+          "id": "D",
+          "text": "bien limité à liseré grisâtre"
+        },
+        {
+          "id": "E",
+          "text": "d’abord mou et saillant, ensuite dur et déprimé"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 22,
+      "page": 4,
+      "prompt": "Dans l’embole athéromateux, on retrouve :",
+      "options": [
+        {
+          "id": "A",
+          "text": "des cellules endothéliales"
+        },
+        {
+          "id": "B",
+          "text": "des cristaux de cholestérol"
+        },
+        {
+          "id": "C",
+          "text": "une réaction macrophagique à corps étranger"
+        },
+        {
+          "id": "D",
+          "text": "un matériel fibrino-cruorique"
+        },
+        {
+          "id": "E",
+          "text": "une réaction inflammatoire spécifique"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 23,
+      "page": 4,
+      "prompt": "L’infarctus pulmonaire se présente comme un :",
+      "options": [
+        {
+          "id": "A",
+          "text": "foyer rouge puis noir"
+        },
+        {
+          "id": "B",
+          "text": "foyer triangulaire à base pleurale"
+        },
+        {
+          "id": "C",
+          "text": "foyer pâle"
+        },
+        {
+          "id": "D",
+          "text": "foyer mal limité"
+        },
+        {
+          "id": "E",
+          "text": "infiltrat hémorragique des cavités alvéolaires avec nécrose de leurs parois"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 24,
+      "page": 4,
+      "prompt": "L’œdème :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est à l’origine de la concentration des toxines"
+        },
+        {
+          "id": "B",
+          "text": "donne une coloration rouge ou violacée aux organes"
+        },
+        {
+          "id": "C",
+          "text": "diminue le courant circulatoire"
+        },
+        {
+          "id": "D",
+          "text": "est provoqué par une augmentation de la perméabilité capillaire"
+        },
+        {
+          "id": "E",
+          "text": "est un exsudat faiblement éosinophile"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 25,
+      "page": 4,
+      "prompt": "La congestion active :",
+      "options": [
+        {
+          "id": "A",
+          "text": "provoque une rougeur au niveau de la peau qui s'efface à la vitro-pression"
+        },
+        {
+          "id": "B",
+          "text": "provoque une hyperthermie locale"
+        },
+        {
+          "id": "C",
+          "text": "atteint son paroxysme entre 15 et 60 mn"
+        },
+        {
+          "id": "D",
+          "text": "est secondaire à la dilatation veineuse"
+        },
+        {
+          "id": "E",
+          "text": "s’accompagne d'un ralentissement du courant sanguin"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 26,
+      "page": 4,
+      "prompt": "Le thrombus blanc est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "friable"
+        },
+        {
+          "id": "B",
+          "text": "lamellaire"
+        },
+        {
+          "id": "C",
+          "text": "élastique"
+        },
+        {
+          "id": "D",
+          "text": "volumineux"
+        },
+        {
+          "id": "E",
+          "text": "adhérent à la paroi vasculaire"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 27,
+      "page": 4,
+      "prompt": "Dans l’infarctus hémorragique, le territoire ischémique :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est rouge"
+        },
+        {
+          "id": "B",
+          "text": "est blanc jaunâtre"
+        },
+        {
+          "id": "C",
+          "text": "présente des bords nets"
+        },
+        {
+          "id": "D",
+          "text": "est entouré par un important liseré congestif inflammatoire"
+        },
+        {
+          "id": "E",
+          "text": "est entouré par un discret liseré congestif inflammatoire"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 28,
+      "page": 5,
+      "prompt": "Des cellules géantes multinucléées peuvent s’observer dans l’embole :",
+      "options": [
+        {
+          "id": "A",
+          "text": "athéromateux"
+        },
+        {
+          "id": "B",
+          "text": "graisseux"
+        },
+        {
+          "id": "C",
+          "text": "gazeux"
+        },
+        {
+          "id": "D",
+          "text": "infectieux"
+        },
+        {
+          "id": "E",
+          "text": "amniotique"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "specialty": "Anatomie pathologique"
+    },
+    {
+      "number": 29,
+      "page": 5,
+      "prompt": "Les molécules HLA de classe I :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont constituées de deux chaines codées par des gènes portés par la région du CMH"
+        },
+        {
+          "id": "B",
+          "text": "sont constituées de deux chaines dont l'une est entièrement extracellulaire"
+        },
+        {
+          "id": "C",
+          "text": "sont portées uniquement par les CPA"
+        },
+        {
+          "id": "D",
+          "text": "sont portées par pratiquement toutes les cellules nucléées de l’organisme"
+        },
+        {
+          "id": "E",
+          "text": "présentent les antigènes endogènes aux lymphocytes T cytotoxiques CD8"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Immunologie"
+    },
+    {
+      "number": 30,
+      "page": 5,
+      "prompt": "Le polynucléaire neutrophile :",
+      "options": [
+        {
+          "id": "A",
+          "text": "prend naissance à partir de la cellule souche myéloïde"
+        },
+        {
+          "id": "B",
+          "text": "prend naissance à partir de la cellule souche lymphoïde"
+        },
+        {
+          "id": "C",
+          "text": "porte les molécules du CMH de la classe II"
+        },
+        {
+          "id": "D",
+          "text": "porte les molécules du CMH de la classe I"
+        },
+        {
+          "id": "E",
+          "text": "peut jouer le rôle de CPA"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Immunologie"
+    },
+    {
+      "number": 31,
+      "page": 5,
+      "prompt": "La thyroïdite de Hashimoto :",
+      "options": [
+        {
+          "id": "A",
+          "text": "peut être due à des anticorps anti-récepteur de la TSH bloquants"
+        },
+        {
+          "id": "B",
+          "text": "peut être due à des anticorps anti-récepteur de la TSH stimulants"
+        },
+        {
+          "id": "C",
+          "text": "est une maladie auto-immune non spécifique d’organes"
+        },
+        {
+          "id": "D",
+          "text": "est une maladie auto-immune spécifique d’organes"
+        },
+        {
+          "id": "E",
+          "text": "se traduit par une hypothyroïdie d’origine auto-immune"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D",
+        "E"
+      ],
+      "specialty": "Immunologie"
+    },
+    {
+      "number": 32,
+      "page": 5,
+      "prompt": "La molécule CD3 :",
+      "options": [
+        {
+          "id": "A",
+          "text": "fait partie du récepteur de cellules T (TCR)"
+        },
+        {
+          "id": "B",
+          "text": "fait partie du B-cell receptor (BCR)"
+        },
+        {
+          "id": "C",
+          "text": "est un marqueur de lignée"
+        },
+        {
+          "id": "D",
+          "text": "est un marqueur d’activation"
+        },
+        {
+          "id": "E",
+          "text": "est retrouvée sur les thymocytes au 1er stade de maturation"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "specialty": "Immunologie"
+    },
+    {
+      "number": 33,
+      "page": 5,
+      "prompt": "Les anticorps anti-Sm :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont des anticorps anti-noyau"
+        },
+        {
+          "id": "B",
+          "text": "sont des anticorps anti-cytoplasme"
+        },
+        {
+          "id": "C",
+          "text": "sont constants dans le lupus érythémateux disséminé"
+        },
+        {
+          "id": "D",
+          "text": "sont inconstants dans le lupus érythémateux disséminé"
+        },
+        {
+          "id": "E",
+          "text": "peuvent être retrouvés dans la polyarthrite rhumatoïde"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Immunologie"
+    },
+    {
+      "number": 34,
+      "page": 5,
+      "prompt": "L’ostéoporose peut être secondaire à :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un syndrome de Cushing"
+        },
+        {
+          "id": "B",
+          "text": "un diabète"
+        },
+        {
+          "id": "C",
+          "text": "une thyrotoxicose"
+        },
+        {
+          "id": "D",
+          "text": "une hyperparathyroïdie"
+        },
+        {
+          "id": "E",
+          "text": "la maladie de Paget"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 35,
+      "page": 6,
+      "prompt": "Concernant les hormones thyroïdiennes :",
+      "options": [
+        {
+          "id": "A",
+          "text": "elles sont iodées, hydrophiles et dérivent de la thyroxine"
+        },
+        {
+          "id": "B",
+          "text": "la synthèse de la thyroxine binding globuline (TBG) est hépatique, stimulée par les œstrogènes"
+        },
+        {
+          "id": "C",
+          "text": "la T4 est synthétisée exclusivement par la thyroïde"
+        },
+        {
+          "id": "D",
+          "text": "la T3est interconvertie en T4, forme beaucoup plus active"
+        },
+        {
+          "id": "E",
+          "text": "la TSH augmente la captation de l’iode par la thyroïde"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 36,
+      "page": 6,
+      "prompt": "Les catécholamines stimulent :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la glycogénolyse dans le foie"
+        },
+        {
+          "id": "B",
+          "text": "la glycogénolyse dans le muscle"
+        },
+        {
+          "id": "C",
+          "text": "la néoglucogénèse"
+        },
+        {
+          "id": "D",
+          "text": "la protéolyse"
+        },
+        {
+          "id": "E",
+          "text": "la lipolyse dans le tissu adipeux"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 37,
+      "page": 6,
+      "prompt": "Un enfant de 12 ans est admis en urgence pour une glycémie de 5,75g/l. Une heure après le début du traitement par insuline, sa glycémie est de 2,70 g/l et 2 heures après, elle est de 1,50 g/l. La glycémie de ce patient a diminué car l’insuline stimule:",
+      "options": [
+        {
+          "id": "A",
+          "text": "le transport du glucagon à travers les membranes cellulaires du foie et du cerveau"
+        },
+        {
+          "id": "B",
+          "text": "la néoglucogénèse hépatique"
+        },
+        {
+          "id": "C",
+          "text": "la captation du glucose par les cellules musculaires et adipeuses grâce au GLUT4"
+        },
+        {
+          "id": "D",
+          "text": "l’entrée du potassium dans la cellule"
+        },
+        {
+          "id": "E",
+          "text": "la synthèse du glycogène hépatique"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 38,
+      "page": 6,
+      "prompt": "On reconnait une insuffisance hépatocellulaire devant :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une diminution du taux de prothrombine"
+        },
+        {
+          "id": "B",
+          "text": "une diminution du facteur V plasmatique"
+        },
+        {
+          "id": "C",
+          "text": "une diminution de la transferrine"
+        },
+        {
+          "id": "D",
+          "text": "une augmentation de la concentration plasmatique d’urée"
+        },
+        {
+          "id": "E",
+          "text": "une baisse de la concentration plasmatique des acides biliaires"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 39,
+      "page": 6,
+      "prompt": "La bilirubine conjuguée :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est synthétisée au niveau hépatique sous l’action de l’UDPG-transférase"
+        },
+        {
+          "id": "B",
+          "text": "est responsable de l’ictère nucléaire"
+        },
+        {
+          "id": "C",
+          "text": "est une forme de bilirubine directement dosée au laboratoire"
+        },
+        {
+          "id": "D",
+          "text": "est soluble dans l’eau"
+        },
+        {
+          "id": "E",
+          "text": "augmente significativement dans les ictères post-hépatiques"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 40,
+      "page": 6,
+      "prompt": "Le dépistage des carcinomes hépatocellulaires repose sur le dosage :",
+      "options": [
+        {
+          "id": "A",
+          "text": "de l'ACE"
+        },
+        {
+          "id": "B",
+          "text": "du CA15-3"
+        },
+        {
+          "id": "C",
+          "text": "de l'α-fœtoproteine"
+        },
+        {
+          "id": "D",
+          "text": "du CA19-9"
+        },
+        {
+          "id": "E",
+          "text": "de la β-HCG"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 41,
+      "page": 6,
+      "prompt": "Au niveau hypothalamique, la synthèse de la prolactine est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "inhibée par la dopamine"
+        },
+        {
+          "id": "B",
+          "text": "inhibée par la somatomédine C"
+        },
+        {
+          "id": "C",
+          "text": "activée par l’hormone thyréostimulante"
+        },
+        {
+          "id": "D",
+          "text": "activée par l’hormone thyréotrope"
+        },
+        {
+          "id": "E",
+          "text": "activée par l’allaitement"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 42,
+      "page": 7,
+      "prompt": "Dans le macroadénome à prolactine :",
+      "options": [
+        {
+          "id": "A",
+          "text": "le test à l’hormone thyréotrope est négatif"
+        },
+        {
+          "id": "B",
+          "text": "la prolactinémie est supérieure à 20 ng/ml"
+        },
+        {
+          "id": "C",
+          "text": "la prolactinémie est supérieure à 200 ng/ml"
+        },
+        {
+          "id": "D",
+          "text": "la prolactinémie est inférieure à 20 ng/ml"
+        },
+        {
+          "id": "E",
+          "text": "le test de grossesse est positif"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 43,
+      "page": 7,
+      "prompt": "La somatomédine C :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est synthétisée par les hépatocytes et les chondrocytes"
+        },
+        {
+          "id": "B",
+          "text": "se fixe sur les récepteurs à insuline"
+        },
+        {
+          "id": "C",
+          "text": "circule dans le sang liée à une protéine plasmatique"
+        },
+        {
+          "id": "D",
+          "text": "possède un effet hyperglycémiant"
+        },
+        {
+          "id": "E",
+          "text": "n’est pas nécessaire à la croissance osseuse"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 44,
+      "page": 7,
+      "prompt": "Le test à la métopirone chez un sujet normal entraine :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un blocage de la 11β hydroxylase"
+        },
+        {
+          "id": "B",
+          "text": "un blocage de la 17α hydroxylase"
+        },
+        {
+          "id": "C",
+          "text": "une diminution de la cortisolémie"
+        },
+        {
+          "id": "D",
+          "text": "une diminution de l’hormone adénocorticotrope"
+        },
+        {
+          "id": "E",
+          "text": "une diminution du 11 désoxycortisol"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 45,
+      "page": 7,
+      "prompt": "Les hormones hydrophiles :",
+      "options": [
+        {
+          "id": "A",
+          "text": "ont une action rapide"
+        },
+        {
+          "id": "B",
+          "text": "ont une demi-vie courte"
+        },
+        {
+          "id": "C",
+          "text": "existent uniquement sous forme biologiquement active"
+        },
+        {
+          "id": "D",
+          "text": "se lient à des récepteurs membranaires"
+        },
+        {
+          "id": "E",
+          "text": "sont des hormones morphogènes"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 46,
+      "page": 7,
+      "prompt": "Le test au captopril :",
+      "options": [
+        {
+          "id": "A",
+          "text": "stimule l’enzyme de conversion"
+        },
+        {
+          "id": "B",
+          "text": "augmente l’aldostérone"
+        },
+        {
+          "id": "C",
+          "text": "inhibe l’enzyme de conversion"
+        },
+        {
+          "id": "D",
+          "text": "augmente l’activité de la rénine plasmatique"
+        },
+        {
+          "id": "E",
+          "text": "inhibe l’angiotensinase"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 47,
+      "page": 7,
+      "prompt": "La calprotectine fécale est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une protéine présente dans le cytoplasme des polynucléaires neutrophiles"
+        },
+        {
+          "id": "B",
+          "text": "une protéine qui favorise le transport du fer"
+        },
+        {
+          "id": "C",
+          "text": "un marqueur spécifique de la maladie cœliaque"
+        },
+        {
+          "id": "D",
+          "text": "utilisée dans le suivi des maladies inflammatoires chroniques de l’intestin (MICI)"
+        },
+        {
+          "id": "E",
+          "text": "un marqueur des atteintes intestinales fonctionnelles"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 48,
+      "page": 7,
+      "prompt": "L’α-amylase :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est une endoglycosidase, impliquée dans la digestion des sucres complexes"
+        },
+        {
+          "id": "B",
+          "text": "comporte 2 groupes d’iso-enzymes génétiquement différents de type salivaire et pancréatique"
+        },
+        {
+          "id": "C",
+          "text": "a une courte demi-vie, critère essentiel pour augmenter l’efficacité diagnostique"
+        },
+        {
+          "id": "D",
+          "text": "est le meilleur marqueur pour le diagnostic de pancréatite aiguë"
+        },
+        {
+          "id": "E",
+          "text": "dans sa forme salivaire, augmente dans toutes les affections des glandes salivaires"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 49,
+      "page": 8,
+      "prompt": "A propos du Prostate Specific Antigen (PSA) :",
+      "options": [
+        {
+          "id": "A",
+          "text": "seule la forme totale est recommandée dans la détection d’un cancer prostatique"
+        },
+        {
+          "id": "B",
+          "text": "la forme libre a un intérêt dans la surveillance thérapeutique du cancer prostatique"
+        },
+        {
+          "id": "C",
+          "text": "le rapport PSA L /PSA T compris entre 15 et 25% permet d’exclure un cancer prostatique"
+        },
+        {
+          "id": "D",
+          "text": "un seuil à 4 μg/l de la forme totale indique une biopsie"
+        },
+        {
+          "id": "E",
+          "text": "son élévation est spécifique du cancer de la prostate"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 50,
+      "page": 8,
+      "prompt": "L’hormone lutéinisante (LH) :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est sécrétée par les cellules gonadotropes hypothalamiques"
+        },
+        {
+          "id": "B",
+          "text": "participe avec la FSH à la phase terminale de la maturation folliculaire"
+        },
+        {
+          "id": "C",
+          "text": "joue un rôle majeur dans le déclenchement de l’ovulation"
+        },
+        {
+          "id": "D",
+          "text": "stimule la sécrétion de testostérone par les cellules de Leydig"
+        },
+        {
+          "id": "E",
+          "text": "a des taux sériques effondrés à la ménopause"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 51,
+      "page": 8,
+      "prompt": "Les marqueurs biochimiques de l’inflammation à cinétique rapide sont :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la transferrine"
+        },
+        {
+          "id": "B",
+          "text": "la ferritine"
+        },
+        {
+          "id": "C",
+          "text": "la fraction C3 du complément"
+        },
+        {
+          "id": "D",
+          "text": "la CRP (C-protéine réactive)"
+        },
+        {
+          "id": "E",
+          "text": "la procalcitonine"
+        }
+      ],
+      "correctOptionIds": [
+        "D",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 52,
+      "page": 8,
+      "prompt": "Les facteurs de variations physiologiques de la créatinine plasmatique sont :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’exercice physique intense"
+        },
+        {
+          "id": "B",
+          "text": "la prise de repas carné"
+        },
+        {
+          "id": "C",
+          "text": "l’âge"
+        },
+        {
+          "id": "D",
+          "text": "la ménopause"
+        },
+        {
+          "id": "E",
+          "text": "la grossesse"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 53,
+      "page": 8,
+      "prompt": "Les acides biliaires :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont synthétisés par l’intestin"
+        },
+        {
+          "id": "B",
+          "text": "ont le cholestérol pour précurseur"
+        },
+        {
+          "id": "C",
+          "text": "diminués dans le sang sont des indicateurs précoces et sensibles de cholestase"
+        },
+        {
+          "id": "D",
+          "text": "subissent un cycle entérohépatique"
+        },
+        {
+          "id": "E",
+          "text": "sont conjugués dans le foie avec la taurine et la glycine"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 54,
+      "page": 8,
+      "prompt": "La procalcitonine :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est produite par les cellules C de la thyroïde"
+        },
+        {
+          "id": "B",
+          "text": "est un marqueur d’infection virale sévère"
+        },
+        {
+          "id": "C",
+          "text": "augmente considérablement après chirurgie ou traumatisme"
+        },
+        {
+          "id": "D",
+          "text": "est plus informative lorsqu’elle est déterminée par des mesures séquentielles"
+        },
+        {
+          "id": "E",
+          "text": "est utile pour guider l’antibiothérapie"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 55,
+      "page": 8,
+      "prompt": "L’hormone thyréostimulante (TSH) :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est une glycoprotéine produite par l’hypophyse et le placenta"
+        },
+        {
+          "id": "B",
+          "text": "a un taux plasmatique en relation log-linéaire avec celui de la T4 libre"
+        },
+        {
+          "id": "C",
+          "text": "est prescrite en 1ère intention dans le diagnostic et le suivi biologique des dysthyroïdies"
+        },
+        {
+          "id": "D",
+          "text": "plasmatique diminue avec l’âge"
+        },
+        {
+          "id": "E",
+          "text": "doit être dosée à distance de la prise de L-thyroxine"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 56,
+      "page": 9,
+      "prompt": "L’hormone de croissance (GH) :",
+      "options": [
+        {
+          "id": "A",
+          "text": "constitue l’un des principaux éléments de l’axe somatotrope chez l’homme"
+        },
+        {
+          "id": "B",
+          "text": "a une sécrétion inhibée par la ghréline"
+        },
+        {
+          "id": "C",
+          "text": "est lipolytique et hyperglycémiante"
+        },
+        {
+          "id": "D",
+          "text": "a une sécrétion inhibée par le jeûne"
+        },
+        {
+          "id": "E",
+          "text": "dosée sur un prélèvement ponctuel est peu informative"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 57,
+      "page": 9,
+      "prompt": "L’hormone thyroïdienne T3 liée à son récepteur forme un complexe qui :",
+      "options": [
+        {
+          "id": "A",
+          "text": "stimule la transcription des gènes cibles"
+        },
+        {
+          "id": "B",
+          "text": "se fixe sur une région du promoteur dite « thyroïde réponse élément »"
+        },
+        {
+          "id": "C",
+          "text": "réprime la transcription des gènes cibles"
+        },
+        {
+          "id": "D",
+          "text": "est sous forme d’hétérodimère"
+        },
+        {
+          "id": "E",
+          "text": "libère des protéines de choc thermique"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "D"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 58,
+      "page": 9,
+      "prompt": "L’aldostérone :",
+      "options": [
+        {
+          "id": "A",
+          "text": "favorise la réabsorption tubulaire du sodium au niveau rénal"
+        },
+        {
+          "id": "B",
+          "text": "diminue la kaliurèse"
+        },
+        {
+          "id": "C",
+          "text": "favorise l’absorption intestinale de l’eau et du sodium"
+        },
+        {
+          "id": "D",
+          "text": "diminue le tonus vasculaire artériel"
+        },
+        {
+          "id": "E",
+          "text": "est hyperglycémiante"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 59,
+      "page": 9,
+      "prompt": "On reconnait une cytolyse hépatocellulaire devant une augmentation :",
+      "options": [
+        {
+          "id": "A",
+          "text": "isolée de l’ASAT"
+        },
+        {
+          "id": "B",
+          "text": "de l’ASAT et de l’ALAT"
+        },
+        {
+          "id": "C",
+          "text": "de l’α-glutathion S- transférase"
+        },
+        {
+          "id": "D",
+          "text": "de la créatine phosphokinase"
+        },
+        {
+          "id": "E",
+          "text": "de l’ornithine carbamyl transférase"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Biochimie"
+    },
+    {
+      "number": 60,
+      "page": 9,
+      "prompt": "Dans une molécule d’ADN, les deux chaines :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont parallèles"
+        },
+        {
+          "id": "B",
+          "text": "sont complémentaires"
+        },
+        {
+          "id": "C",
+          "text": "sont appariées entre elles par des liaisons phosphodiesters"
+        },
+        {
+          "id": "D",
+          "text": "sont des polymères de ribonucléoprotéines"
+        },
+        {
+          "id": "E",
+          "text": "s’enroulent pour former une double hélice"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "E"
+      ],
+      "specialty": "Biologie moléculaire"
+    },
+    {
+      "number": 61,
+      "page": 9,
+      "prompt": "Concernant les acides nucléiques :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’adénine est une base pyrimidique"
+        },
+        {
+          "id": "B",
+          "text": "la forme amine de l’adénine prédomine"
+        },
+        {
+          "id": "C",
+          "text": "dans l’ARN, l’assemblage des nucléotides est réalisé par des liaisons phosphodiesters"
+        },
+        {
+          "id": "D",
+          "text": "la désamination oxydative de la cytosine la transforme en guanine"
+        },
+        {
+          "id": "E",
+          "text": "dans les structures « double brin », les bases azotées sont liées par des liaisons osidiques"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Biologie moléculaire"
+    },
+    {
+      "number": 62,
+      "page": 9,
+      "prompt": "Le méthionyl-ARNt :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est nécessaire à l’initiation de la traduction chez les procaryotes"
+        },
+        {
+          "id": "B",
+          "text": "comprend l’ARNt dont l’anticodon est 5’UUU3’"
+        },
+        {
+          "id": "C",
+          "text": "est synthétisé par une réaction enzymatique couplée à l’hydrolyse de liaisons riches en énergie"
+        },
+        {
+          "id": "D",
+          "text": "est synthétisé par une aminoacyl- ARNt synthétase spécifique de la méthionine"
+        },
+        {
+          "id": "E",
+          "text": "est synthétisé par une transpeptidase"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Biologie moléculaire"
+    },
+    {
+      "number": 63,
+      "page": 10,
+      "prompt": "Les ARNt :",
+      "options": [
+        {
+          "id": "A",
+          "text": "représentent le type d’ARN le plus abondant de la cellule"
+        },
+        {
+          "id": "B",
+          "text": "sont synthétisés par l’ARN polymérase III"
+        },
+        {
+          "id": "C",
+          "text": "lient les acides aminés par l’intermédiaire de leur extrémité 5’"
+        },
+        {
+          "id": "D",
+          "text": "sont des ARN de grande taille"
+        },
+        {
+          "id": "E",
+          "text": "lient les acides aminés par l’intermédiaire d’une liaison peptidique"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Biologie moléculaire"
+    },
+    {
+      "number": 64,
+      "page": 10,
+      "prompt": "Au cours de la traduction chez les eucaryotes :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’étape de l’initiation fait intervenir le facteur TF II D"
+        },
+        {
+          "id": "B",
+          "text": "le fMet-ARNt est indispensable à l’initiation"
+        },
+        {
+          "id": "C",
+          "text": "le cadre de lecture est déterminé par le codon d’initiation qui se trouve dans la séquence de Kozac"
+        },
+        {
+          "id": "D",
+          "text": "la formation de la liaison peptidique nécessite de l’énergie"
+        },
+        {
+          "id": "E",
+          "text": "la séquence de Shine Dalgarno sert de signal de reconnaissance pour les ribosomes"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Biologie moléculaire"
+    },
+    {
+      "number": 65,
+      "page": 10,
+      "prompt": "Les chromosomes :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont des brins d’ADN bicaténaire associés à des protéines chez les eucaryotes"
+        },
+        {
+          "id": "B",
+          "text": "ont une structure qui varie pendant le cycle cellulaire chez les eucaryotes"
+        },
+        {
+          "id": "C",
+          "text": "sont constitués durant la prophase mitotique d’une chromatide et d’un centromère"
+        },
+        {
+          "id": "D",
+          "text": "ont des télomères à leurs extrémités"
+        },
+        {
+          "id": "E",
+          "text": "peuvent être identifiés, à l’état mitotique, après coloration"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Biologie moléculaire"
+    },
+    {
+      "number": 66,
+      "page": 10,
+      "prompt": "Quelles sont les modifications post-traductionnelles ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La polymérisation"
+        },
+        {
+          "id": "B",
+          "text": "La désamination"
+        },
+        {
+          "id": "C",
+          "text": "La glycosylation"
+        },
+        {
+          "id": "D",
+          "text": "Le capping"
+        },
+        {
+          "id": "E",
+          "text": "La phosphorylation"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Biologie moléculaire"
+    },
+    {
+      "number": 67,
+      "page": 10,
+      "prompt": "La diminution de la compliance pulmonaire entraine un déficit ventilatoire :",
+      "options": [
+        {
+          "id": "A",
+          "text": "obstructif"
+        },
+        {
+          "id": "B",
+          "text": "distensif"
+        },
+        {
+          "id": "C",
+          "text": "restrictif"
+        },
+        {
+          "id": "D",
+          "text": "mixte"
+        },
+        {
+          "id": "E",
+          "text": "obstructif avec distension"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 68,
+      "page": 10,
+      "prompt": "L’augmentation du CO2 plasmatique se traduit par une :",
+      "options": [
+        {
+          "id": "A",
+          "text": "hypoxémie"
+        },
+        {
+          "id": "B",
+          "text": "hypercapnie"
+        },
+        {
+          "id": "C",
+          "text": "hypoventilation"
+        },
+        {
+          "id": "D",
+          "text": "bradypnée"
+        },
+        {
+          "id": "E",
+          "text": "alcalose respiratoire"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 69,
+      "page": 10,
+      "prompt": "Le temps de saturation de l’hémoglobine dans le capillaire pulmonaire est de :",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,15 s"
+        },
+        {
+          "id": "B",
+          "text": "0,23 s"
+        },
+        {
+          "id": "C",
+          "text": "0,25 s"
+        },
+        {
+          "id": "D",
+          "text": "0,70 s"
+        },
+        {
+          "id": "E",
+          "text": "0,75 s"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 70,
+      "page": 11,
+      "prompt": "Le pouvoir oxyphorique est diminué en cas :",
+      "options": [
+        {
+          "id": "A",
+          "text": "d’anémie"
+        },
+        {
+          "id": "B",
+          "text": "de tabagisme"
+        },
+        {
+          "id": "C",
+          "text": "d’hypoventilation"
+        },
+        {
+          "id": "D",
+          "text": "d’hyperthermie"
+        },
+        {
+          "id": "E",
+          "text": "d’hyperventilation"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 71,
+      "page": 11,
+      "prompt": "Les chémorécepteurs centraux sont stimulés par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’hypoxémie"
+        },
+        {
+          "id": "B",
+          "text": "l’hypercapnie"
+        },
+        {
+          "id": "C",
+          "text": "les bicarbonates"
+        },
+        {
+          "id": "D",
+          "text": "l’ion H+"
+        },
+        {
+          "id": "E",
+          "text": "l’hyperoxémie"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 72,
+      "page": 11,
+      "prompt": "Les centres respiratoires se trouvent au niveau :",
+      "options": [
+        {
+          "id": "A",
+          "text": "du cortex"
+        },
+        {
+          "id": "B",
+          "text": "de l’hypothalamus antérieur"
+        },
+        {
+          "id": "C",
+          "text": "du tronc cérébral"
+        },
+        {
+          "id": "D",
+          "text": "de l’hypothalamus postérieur"
+        },
+        {
+          "id": "E",
+          "text": "du lobe frontal du cerveau"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 73,
+      "page": 11,
+      "prompt": "Au niveau du sommet du poumon, la valeur du rapport ventilation/perfusion est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "0,9"
+        },
+        {
+          "id": "C",
+          "text": "2,1"
+        },
+        {
+          "id": "D",
+          "text": "3,1"
+        },
+        {
+          "id": "E",
+          "text": "1,1"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 74,
+      "page": 11,
+      "prompt": "Les résultats pléthysmographiques d’un patient atteint d’une sclérodermie, fumeur sevré depuis 05 ans montrent : une CV = 2,3 l soit 71% de sa valeur théorique ; un rapport de Tiffeneau VEMS/CV à 76%, un VEMS à 2,01 l soit 82% de sa valeur théorique et une capacité pulmonaire de 5,3 l soit 69% de sa valeur théorique. Quel est le profil ventilatoire du patient ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trouble ventilatoire obstructif"
+        },
+        {
+          "id": "B",
+          "text": "Trouble ventilatoire restrictif"
+        },
+        {
+          "id": "C",
+          "text": "Trouble ventilatoire mixte"
+        },
+        {
+          "id": "D",
+          "text": "Trouble ventilatoire distensif"
+        },
+        {
+          "id": "E",
+          "text": "Trouble ventilatoire obstructif avec distension pulmonaire"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 75,
+      "page": 11,
+      "prompt": "La capacité inspiratoire est composée :",
+      "options": [
+        {
+          "id": "A",
+          "text": "du volume de réserve expiratoire plus le volume courant"
+        },
+        {
+          "id": "B",
+          "text": "de la capacité pulmonaire totale moins le volume résiduel"
+        },
+        {
+          "id": "C",
+          "text": "du volume courant plus le volume de réserve inspiratoire"
+        },
+        {
+          "id": "D",
+          "text": "de la capacité de réserve fonctionnelle plus le volume de réserve inspiratoire"
+        },
+        {
+          "id": "E",
+          "text": "de la capacité de réserve fonctionnelle moins le volume résiduel"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 76,
+      "page": 11,
+      "prompt": "L’adrénaline et le système nerveux sympathique entrainent une bronchodilatation en agissant sur le récepteur :",
+      "options": [
+        {
+          "id": "A",
+          "text": "β1 adrénergique"
+        },
+        {
+          "id": "B",
+          "text": "β2 adrénergique"
+        },
+        {
+          "id": "C",
+          "text": "α1 adrénergique"
+        },
+        {
+          "id": "D",
+          "text": "α2 adrénergique"
+        },
+        {
+          "id": "E",
+          "text": "muscarinique"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 77,
+      "page": 12,
+      "prompt": "Les cellules du nœud auriculo-ventriculaire (NAV) sont des cellules à :",
+      "options": [
+        {
+          "id": "A",
+          "text": "réponse rapide"
+        },
+        {
+          "id": "B",
+          "text": "réponse lente"
+        },
+        {
+          "id": "C",
+          "text": "potentiel d’action sodique"
+        },
+        {
+          "id": "D",
+          "text": "conduction rapide"
+        },
+        {
+          "id": "E",
+          "text": "potentiel de repos à moins 80 mV"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 78,
+      "page": 12,
+      "prompt": "Le débit cardiaque est diminué lors d’une augmentation de la pression :",
+      "options": [
+        {
+          "id": "A",
+          "text": "artérielle"
+        },
+        {
+          "id": "B",
+          "text": "veineuse"
+        },
+        {
+          "id": "C",
+          "text": "intrathoracique"
+        },
+        {
+          "id": "D",
+          "text": "pulmonaire"
+        },
+        {
+          "id": "E",
+          "text": "péricardique"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 79,
+      "page": 12,
+      "prompt": "La vitesse de conduction cardiaque est plus importante au niveau du :",
+      "options": [
+        {
+          "id": "A",
+          "text": "nœud sinusal"
+        },
+        {
+          "id": "B",
+          "text": "nœud auriculo-ventriculaire"
+        },
+        {
+          "id": "C",
+          "text": "faisceau de His"
+        },
+        {
+          "id": "D",
+          "text": "réseau de Purkinje"
+        },
+        {
+          "id": "E",
+          "text": "myocarde"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 80,
+      "page": 12,
+      "prompt": "La fraction d’éjection est augmentée par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’atropine"
+        },
+        {
+          "id": "B",
+          "text": "les β bloquants"
+        },
+        {
+          "id": "C",
+          "text": "les β stimulants"
+        },
+        {
+          "id": "D",
+          "text": "les inhibiteurs calciques"
+        },
+        {
+          "id": "E",
+          "text": "l’acétylcholine"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 81,
+      "page": 12,
+      "prompt": "Le volume d’éjection systolique est diminué par la baisse de :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la post-charge"
+        },
+        {
+          "id": "B",
+          "text": "la pré-charge"
+        },
+        {
+          "id": "C",
+          "text": "la contractilité"
+        },
+        {
+          "id": "D",
+          "text": "la pression thoracique"
+        },
+        {
+          "id": "E",
+          "text": "la pression péricardique"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 82,
+      "page": 12,
+      "prompt": "Le passage à l’orthostatisme :",
+      "options": [
+        {
+          "id": "A",
+          "text": "augmente la pression artérielle"
+        },
+        {
+          "id": "B",
+          "text": "diminue la pression artérielle"
+        },
+        {
+          "id": "C",
+          "text": "stimule le centre vasomoteur"
+        },
+        {
+          "id": "D",
+          "text": "augmente les décharges des barorécepteurs"
+        },
+        {
+          "id": "E",
+          "text": "augmente le retour veineux"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 83,
+      "page": 12,
+      "prompt": "L’acétylcholinestérase est inactivée par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la prostigmine"
+        },
+        {
+          "id": "B",
+          "text": "l’ésérine"
+        },
+        {
+          "id": "C",
+          "text": "le carbactol"
+        },
+        {
+          "id": "D",
+          "text": "l’insecticide"
+        },
+        {
+          "id": "E",
+          "text": "le venin de serpent"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 84,
+      "page": 13,
+      "prompt": "Concernant les récepteurs couplés à la protéine G, l’amplificateur est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’AMPc"
+        },
+        {
+          "id": "B",
+          "text": "le C++"
+        },
+        {
+          "id": "C",
+          "text": "l’adényl-cyclase"
+        },
+        {
+          "id": "D",
+          "text": "le GTP"
+        },
+        {
+          "id": "E",
+          "text": "le diacylglycerol"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 85,
+      "page": 13,
+      "prompt": "Au cours de la pointe du potentiel d’action, le potentiel de membrane se rapproche du potentiel d’équilibre de l’ion :",
+      "options": [
+        {
+          "id": "A",
+          "text": "K+"
+        },
+        {
+          "id": "B",
+          "text": "Na+"
+        },
+        {
+          "id": "C",
+          "text": "Cl-"
+        },
+        {
+          "id": "D",
+          "text": "Mg++"
+        },
+        {
+          "id": "E",
+          "text": "Ca++"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 86,
+      "page": 13,
+      "prompt": "Les courants sodiques Na+ voltage-dépendants sont ouverts par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la dépolarisation"
+        },
+        {
+          "id": "B",
+          "text": "la repolarisation"
+        },
+        {
+          "id": "C",
+          "text": "la période réfractaire absolue"
+        },
+        {
+          "id": "D",
+          "text": "la période réfractaire relative"
+        },
+        {
+          "id": "E",
+          "text": "le potentiel de repos"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 87,
+      "page": 13,
+      "prompt": "Les récepteurs de l’hormone de croissance font partie de la famille des récepteurs :",
+      "options": [
+        {
+          "id": "A",
+          "text": "couplés à la protéine G"
+        },
+        {
+          "id": "B",
+          "text": "couplés aux canaux ioniques"
+        },
+        {
+          "id": "C",
+          "text": "cytokines hémopoïétiques"
+        },
+        {
+          "id": "D",
+          "text": "couplés aux tyrosines kinases"
+        },
+        {
+          "id": "E",
+          "text": "intracellulaires"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 88,
+      "page": 13,
+      "prompt": "Le test d'hypoglycémie insulinique est contre-indiqué en cas :",
+      "options": [
+        {
+          "id": "A",
+          "text": "de diabète insipide"
+        },
+        {
+          "id": "B",
+          "text": "d’hypercalcémie"
+        },
+        {
+          "id": "C",
+          "text": "d’insuffisance surrénalienne"
+        },
+        {
+          "id": "D",
+          "text": "de nanisme"
+        },
+        {
+          "id": "E",
+          "text": "d’épilepsie"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 89,
+      "page": 13,
+      "prompt": "Le métabolisme de base est augmenté :",
+      "options": [
+        {
+          "id": "A",
+          "text": "avec l’âge"
+        },
+        {
+          "id": "B",
+          "text": "après la ménopause"
+        },
+        {
+          "id": "C",
+          "text": "en cas d’hyperthyroïdie"
+        },
+        {
+          "id": "D",
+          "text": "pendant le sommeil"
+        },
+        {
+          "id": "E",
+          "text": "en altitude"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 90,
+      "page": 13,
+      "prompt": "Le renforcement de la libération de la noradrénaline fait suite à la stimulation du récepteur :",
+      "options": [
+        {
+          "id": "A",
+          "text": "β1 présynatique."
+        },
+        {
+          "id": "B",
+          "text": "α1 présynaptique"
+        },
+        {
+          "id": "C",
+          "text": "β2présynaptique"
+        },
+        {
+          "id": "D",
+          "text": "α2 présynaptique"
+        },
+        {
+          "id": "E",
+          "text": "μ1 présynaptique"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 91,
+      "page": 14,
+      "prompt": "Les hormones peptidiques agissent :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sur les récepteurs membranaires"
+        },
+        {
+          "id": "B",
+          "text": "avec le second messager"
+        },
+        {
+          "id": "C",
+          "text": "au niveau des noyaux des cellules cibles"
+        },
+        {
+          "id": "D",
+          "text": "sur l'ARN messager"
+        },
+        {
+          "id": "E",
+          "text": "sur les récepteurs intracellulaires"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 92,
+      "page": 14,
+      "prompt": "La desiodation périphérique des hormones en T3 active thyroïdienne est stimulée par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "le jeûne"
+        },
+        {
+          "id": "B",
+          "text": "la chaleur"
+        },
+        {
+          "id": "C",
+          "text": "le sommeil"
+        },
+        {
+          "id": "D",
+          "text": "la dénutrition"
+        },
+        {
+          "id": "E",
+          "text": "le repos"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 93,
+      "page": 14,
+      "prompt": "L’enzyme 1-α hydroxylase est inhibée par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’hypercalcémie"
+        },
+        {
+          "id": "B",
+          "text": "la parathormone"
+        },
+        {
+          "id": "C",
+          "text": "la calcitonine"
+        },
+        {
+          "id": "D",
+          "text": "le calcitriol"
+        },
+        {
+          "id": "E",
+          "text": "l’hypophosphatémie"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 94,
+      "page": 14,
+      "prompt": "Les hormones de la post-hypophyse sont :",
+      "options": [
+        {
+          "id": "A",
+          "text": "dites inhibines"
+        },
+        {
+          "id": "B",
+          "text": "transmises vers l’hypophyse par les axones hypothalamiques"
+        },
+        {
+          "id": "C",
+          "text": "synthétisées par l’hypothalamus"
+        },
+        {
+          "id": "D",
+          "text": "transmises vers l’hypophyse par le système porte hypophysaire"
+        },
+        {
+          "id": "E",
+          "text": "dites stimulines"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 95,
+      "page": 14,
+      "prompt": "Chez l’homme :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la majeure partie de la testostérone circule sous forme libre (active) dans le plasma"
+        },
+        {
+          "id": "B",
+          "text": "la testostérone est la principale hormone peptidique"
+        },
+        {
+          "id": "C",
+          "text": "la testostérone est convertie en œstradiol dans l’encéphale"
+        },
+        {
+          "id": "D",
+          "text": "la synthèse de la testostérone dans la cellule de Sertoli se fait à partir du cholestérol"
+        },
+        {
+          "id": "E",
+          "text": "les androgènes ne sont pas les précurseurs des œstrogènes"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 96,
+      "page": 14,
+      "prompt": "Concernant les hormones sexuelles femelles :",
+      "options": [
+        {
+          "id": "A",
+          "text": "œstrogènes et progestérone se lient à des récepteurs membranaires"
+        },
+        {
+          "id": "B",
+          "text": "la progestérone a une action proliférative et trophique sur les muqueuses et le tractus génital"
+        },
+        {
+          "id": "C",
+          "text": "l’estradiol a une action proliférative et trophique sur les muqueuses et le tractus génital"
+        },
+        {
+          "id": "D",
+          "text": "l’estradiol n’a pas d’effet sur la croissance et la maturation osseuse"
+        },
+        {
+          "id": "E",
+          "text": "le taux de 17-β-estradiol dans le sang est en moyenne de 300 pg/ml en période d’ovulation"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 97,
+      "page": 14,
+      "prompt": "Pendant la phase lutéale du cycle menstruel :",
+      "options": [
+        {
+          "id": "A",
+          "text": "se forme le follicule mûr de De Graaf"
+        },
+        {
+          "id": "B",
+          "text": "se forme le corps jaune"
+        },
+        {
+          "id": "C",
+          "text": "progestérone et œstrogènes sont sécrétées"
+        },
+        {
+          "id": "D",
+          "text": "seule la progestérone est secrétée"
+        },
+        {
+          "id": "E",
+          "text": "le taux plasmatique de FSH-LH augmente rapidement, entrainant le saignement menstruel"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 98,
+      "page": 15,
+      "prompt": "Dans le traitement d’une hyperkaliémie, on peut utiliser une :",
+      "options": [
+        {
+          "id": "A",
+          "text": "perfusion de chlorhydrate d’arginine"
+        },
+        {
+          "id": "B",
+          "text": "perfusion de bicarbonate"
+        },
+        {
+          "id": "C",
+          "text": "perfusion de sérum glucosé avec insuline"
+        },
+        {
+          "id": "D",
+          "text": "administration per os et en lavement de Kayexalate®"
+        },
+        {
+          "id": "E",
+          "text": "administration per os de gel d’alumine"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 99,
+      "page": 15,
+      "prompt": "Après une anurie de 30 heures par blocage de la voie excrétrice chez un sujet aux fonctions rénales antérieurement normales, on redoute après une intervention de libération réussie :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une hyperhydratation"
+        },
+        {
+          "id": "B",
+          "text": "une hyperkaliémie"
+        },
+        {
+          "id": "C",
+          "text": "une déplétion volumique"
+        },
+        {
+          "id": "D",
+          "text": "une hypercalcémie aiguë"
+        },
+        {
+          "id": "E",
+          "text": "une perte sodée importante"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Physiologie"
+    },
+    {
+      "number": 100,
+      "page": 15,
+      "prompt": "L’insuffisance rénale aiguë fonctionnelle :",
+      "options": [
+        {
+          "id": "A",
+          "text": "fait souvent suite à une déshydratation extracellulaire"
+        },
+        {
+          "id": "B",
+          "text": "s’accompagne d’un rapport U/P des concentrations de l’urée inférieure à 4"
+        },
+        {
+          "id": "C",
+          "text": "s’accompagne, en l’absence de traitement, d’une concentration urinaire de sodium élevée"
+        },
+        {
+          "id": "D",
+          "text": "peut s’observer dans une cirrhose ascitique"
+        },
+        {
+          "id": "E",
+          "text": "peut s’observer au cours du syndrome néphrotique pur"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D",
+        "E"
+      ],
+      "specialty": "Physiologie"
+    }
+  ]
+}

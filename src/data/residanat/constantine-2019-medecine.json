@@ -1,0 +1,3476 @@
+{
+  "id": "constantine-2019-10-26-medecine",
+  "title": "Résidanat de médecine — Constantine, 26 octobre 2019 · Medecine",
+  "institution": "Université Salah Boubnider — Constantine 3, Faculté de médecine Pr B. Bensmail",
+  "examDate": "2019-10-26",
+  "sourceUrl": "https://web.archive.org/web/20251011190446if_/https://univ.ency-education.com/uploads/1/3/1/0/13102001/med_residanat-2019_25-medecine.pdf",
+  "sourceSha256": "3903a2a315b47401d6b622958f8b33772c404f0d403b2d96833415e14fd0f5db",
+  "pageCount": 17,
+  "questionCount": 100,
+  "answerPages": [
+    17
+  ],
+  "answerSections": [
+    {
+      "first": 1,
+      "last": 100,
+      "page": 17
+    }
+  ],
+  "correctionNote": "Attention : le corrigé joint porte un logo institutionnel différent de celui du sujet ; la correspondance de cette grille n’a pas pu être confirmée indépendamment. Comparez au PDF et à vos référentiels.",
+  "clinicalCases": [
+    {
+      "id": "constantine-2019-10-26-medecine-cas-01",
+      "title": "Cas clinique 1 · Paresthésies et bilan phosphocalcique",
+      "context": "Une femme âgée de 55 ans, sans antécédents particuliers, consulte pour paresthésies des mains. Le bilan biologique demandé montre : calcémie = 79 mg/l (valeur normale = 80-120), phosphorémie = 20 mg/l (VN =25– 42), PTH = 78 pg/ml (VN = 20-65), albuminémie = 45 mg/l, créatinine = 8 mg/l.",
+      "sourcePage": 3
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-02",
+      "title": "Cas clinique 2 · Fièvre, céphalées et nuque raide",
+      "context": "Un patient de 21 ans consulte pour des céphalées violentes en casque, des vomissements en jet, une nuque difficile à fléchir alors que les mouvements de latéralité sont possibles, quelques taches rouges de petite taille ne s’effaçant pas à la vitropression et une pharyngite.",
+      "sourcePage": 4
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-03",
+      "title": "Cas clinique 3 · Troubles du comportement après un voyage",
+      "context": "Brahim A. 31 ans, présente depuis 25 jours environ, au retour d’un voyage à l'étranger, un tableau fait d’une instabilité psychomotrice, d'une forte angoisse. Il a des propos décousus dans lesquels il affirme être surveillé et épié. Il a détruit son ordinateur portable et tous les interrupteurs de la maison car, selon lui, ils étaient \"piégés par des micros et des caméras\". Il a également cassé son téléviseur car le présentateur connaissait son nom et a essayé, à plusieurs reprises, de le \"contrôler à l’aide du démodulateur et de la parabole qui émettent des ondes \". Parfois, il réussit à lui faire exécuter ses ordres. Brahim ne s’alimente plus à son domicile à cause de \"l’odeur du poison mis dans sa nourriture pour le détruire\". Il pense \"qu’il est spécial, élu de Dieu et ciblé pour cela\". L’humeur du patient est très changeante au cours de l’entretien, variant assez rapidement de l’euphorie à la tristesse. Il présente une insomnie et une hypotension artérielle.",
+      "sourcePage": 5
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-04",
+      "title": "Cas clinique 4 · Enfant en détresse respiratoire",
+      "context": "Amir, 4 ans, sans antécédents particuliers, est ramené par ses parents aux urgences pour détresse respiratoire. L'interrogatoire ne retrouve pas de syndrome de pénétration. L’examen clinique retrouve un enfant en état général moyen qui garde la position assise. FR =53 cycles/mn, FC = 130 bpm , TA =09/04, TRC < 03 secondes, température =37°C . Il présente des tirages multiples importants, tirage intercostal avec balancement thoraco-abdominal. L'auscultation pleuro-pulmonaire retrouve des râles sibilants diffus aux deux champs pulmonaires.",
+      "sourcePage": 6
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-05",
+      "title": "Cas clinique 5 · Nourrisson fébrile et retard moteur",
+      "context": "Un nourrisson de 10 mois, sans antécédents pathologiques, est ramené pour détresse respiratoire fébrile. Il présente un retard des acquisitions motrices dont celle de la position assise. L’examen clinique retrouve une température à 385°C, des râles ronflants diffus aux deux champs pulmonaires, une FR à 45 cycles/mn, l’absence de cyanose avec TRC < 3 secondes. On retrouve également des nodosités chondro-costales, une fontanelle antérieure béante et une hypotonie axiale avec ROT présents.",
+      "sourcePage": 7,
+      "note": "La température « 385°C » est reproduite telle qu’imprimée : vérifiez cette valeur sur la page source."
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-06",
+      "title": "Cas clinique 6 · Asthénie chez un travailleur",
+      "context": "Un sujet âgé de 46 ans, travaillant dans une entreprise de fabrication d’accumulateurs depuis 12 ans, s’est présenté en visite médicale spontanée pour asthénie avec dyspnée d’effort, notion de douleurs abdominales spasmodiques et fatigabilité des membres avec diminution de la force de préhension. L’examen clinique retrouve une pâleur cutanéo-muqueuse et une diminution de la force musculaire. Devant cette symptomatologie et la nature de la profession, le diagnostic d’intoxication saturnine a été évoqué.",
+      "sourcePage": 7
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-07",
+      "title": "Cas clinique 7 · Prise en charge et responsabilité",
+      "context": "De garde aux urgences d’un hôpital public, un médecin reçoit un jeune homme victime de coups et blessures graves au niveau de l’abdomen.",
+      "sourcePage": 8,
+      "note": "Dans le PDF, le début de la situation se trouve au début de la question 52."
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-08",
+      "title": "Cas clinique 8 · Douleurs lombaires et rein unique",
+      "context": "Mme M, 25 ans, consulte aux urgences pour douleurs lombaires gauches évoluant depuis 24 heures, accompagnées de vomissements. Elle a subi une néphrectomie droite à l’enfance suite à des infections urinaires à répétions et a déjà présenté des «crises» similaires en rapport avec des lithiases rénales. La patiente est apyrétique. La bandelette urinaire retrouve : Sang ++, Leucocytes ++, Protéines +. La diurèse est réduite avec une créatinémie à 18 mg/l. L’échographie retrouve une dilatation des cavités pyélocalicielles gauches sur un obstacle lithiasique de 12 mm.",
+      "sourcePage": 9
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-09",
+      "title": "Cas clinique 9 · Syndrome hémorragique et hémogramme",
+      "context": "Un homme de 51 ans, fellah de profession sans antécédents pathologiques, est hospitalisé pour des ecchymoses diffuses apparues il y a 04 jours. L’examen clinique objective un syndrome hémorragique cutanéo-muqueux. Il n’y a pas de syndrome tumoral palpable, ni d’autres symptômes. Les résultats du bilan hématologique sont : - Hémogramme : GR 2,1.106/mm3, Hématocrite 22%, Hémoglobine 7,2 g/dl, GB 1,7.103/mm3, Plaquettes 15.103 /mm3, Réticulocytes 1%. - Frottis sanguin : PNM 32%, Lymphocytes 78%, Plaquettes rares. - Myélogramme pauvre en éléments cellulaires avec 75% de lymphocytes, 20% de granuleux, 5% d'érythroblastes, pas de cellules anormales. - Bilan d’hémostase : TP 80%, TCK M/T 33/35 secondes, Fibrinogène 4,3 g/l",
+      "sourcePage": 10
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-10",
+      "title": "Cas clinique 10 · Yeux rouges et photophobie",
+      "context": "Une patiente de 36 ans consulte pour des yeux rouges prurigineux avec larmoiement et photophobie. A l’examen, l’acuité visuelle est de 10/10 Parinaud 2, les yeux sont rouges, les conjonctives hyperhémiées, sans cercle périkératique. La rougeur prédomine au niveau des conjonctives palpébrales avec présence de papilles.",
+      "sourcePage": 11
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-11",
+      "title": "Cas clinique 11 · Hypoacousie et tympan",
+      "context": "Melle K.R, 25 ans, se plaint depuis 03 mois d’hypoacousie gauche avec sensation de plénitude du même côté. L’otoscopie retrouve un tympan normal à droite et un tympan bombé à gauche avec présence d’un niveau liquidien rétro-tympanique sans signes inflammatoires locaux.",
+      "sourcePage": 12
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-12",
+      "title": "Cas clinique 12 · Douleurs lombaires irradiées",
+      "context": "Un patient âgé de 27 ans, maçon, sans aucun antécédent pathologique, consulte pour des lombalgies irradiant à la face postérieure de la cuisse, du mollet et à la plante du pied gauches, apparues 10 jours auparavant suite à un effort de soulèvement. Elles sont aggravées par les efforts, soulagées par le repos et impulsives à la toux. L’examen clinique montre un signe de Lasègue à gauche à 45°.",
+      "sourcePage": 12
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-13",
+      "title": "Cas clinique 13 · Eczéma localisé",
+      "context": "Une patiente de 20 ans s’est présentée pour un eczéma, évoluant depuis 6 semaines, localisé au lobule de l’oreille, à la face antérieure du poignet gauche et à l’abdomen. Le reste de l’examen est normal.",
+      "sourcePage": 13
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-14",
+      "title": "Cas clinique 14 · Fièvre et douleur thoracique",
+      "context": "Patient âgé de 68 ans, fumeur (45 PA), éthylique, consulte pour douleur basithoracique droite, toux sèche, dyspnée d’effort et fièvre, évoluant depuis 6 jours. L’examen physique retrouve une matité avec une abolition du murmure vésiculaire.",
+      "sourcePage": 14
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-15",
+      "title": "Cas clinique 15 · Dyspnée et rythme irrégulier",
+      "context": "Mme M C, 67 ans, diabétique mal équilibrée, se présente aux urgences pour essoufflement. Elle était suivie pendant quelques années pour ce problème, mais a interrompue tout suivi cardiologique depuis 3 ans. La patiente signale une aggravation progressive de l’essoufflement avec apparition d’une dyspnée de repos depuis 8 jours. L’examen clinique retrouve une apyrexie, une pression artérielle à 165/90 mmHg, une saturation en oxygène (SpO2) à 93%, une FR à 22 cycles/mn, un pouls rapide et irrégulier à 160 bpm, des œdèmes malléolaires, symétriques, indolores et prenant le godet. A l’auscultation, on note un souffle systolique à l’apex coté 2/6, un éclat du B2 au foyer pulmonaire et des crépitants aux bases pulmonaires. L’ECG retrouve un rythme rapide irrégulier à 160/mn sans onde P.",
+      "sourcePage": 15
+    },
+    {
+      "id": "constantine-2019-10-26-medecine-cas-16",
+      "title": "Cas clinique 16 · Perte de connaissance et ECG",
+      "context": "Un patient de 72 ans, hypertendu sous amlodipine, tabagique et diabétique de type 2 pratiquant le jeûne, est conduit aux urgences pour une perte de connaissance brutale d’environ 30 secondes selon l’entourage et spontanément résolutive après de brèves convulsions et émission d’urine. A sa réception, il est conscient, présente une plaie de l’arcade sourcilière et ne décrit aucun symptôme ayant précédé son malaise. On retrouve une notion de douleurs angineuses remontant à la veille et négligées par le patient. L’ECG retrouve un PR variable avec allongement progressif du PR et blocage intermittent de l’onde P, des ondes Q profondes avec un segment ST sus décalé, des ondes T négatives en DII DIII et AVF. Les QRS ne sont pas élargis. Le taux de troponine est élevé. La glycémie capillaire est à 0.90g/l.",
+      "sourcePage": 16
+    }
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "page": 1,
+      "prompt": "Le signe de Chvostek :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est un signe pathognomonique d’hypothyroïdie"
+        },
+        {
+          "id": "B",
+          "text": "oriente vers la présence d’une hypermagnésémie"
+        },
+        {
+          "id": "C",
+          "text": "oriente vers la présence d’une hypoglycémie"
+        },
+        {
+          "id": "D",
+          "text": "est positif en cas de contraction de la joue et de la lèvre supérieure à la percussion de la face"
+        },
+        {
+          "id": "E",
+          "text": "est une contraction des muscles de la main en « main d’accoucheur » lors de l’instauration d’une ischémie en aval du coude"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Endocrinologie"
+    },
+    {
+      "number": 2,
+      "page": 1,
+      "prompt": "Quelles sont les causes possibles expliquant l’association d’une hypocalcémie, d’une hyperphosphorémie et d’une PTH élevée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prise de Cinacalcet"
+        },
+        {
+          "id": "B",
+          "text": "Déficit en vitamine D"
+        },
+        {
+          "id": "C",
+          "text": "Rhabdomyolyse"
+        },
+        {
+          "id": "D",
+          "text": "Pseudohypoparathyroïdie"
+        },
+        {
+          "id": "E",
+          "text": "Pancréatite aiguë"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Endocrinologie"
+    },
+    {
+      "number": 3,
+      "page": 1,
+      "prompt": "Quelles sont les indications du dosage de la thyroglobuline ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diagnostic des cancers médullaires de la thyroïde"
+        },
+        {
+          "id": "B",
+          "text": "Diagnostic des cancers différenciés de la thyroïde"
+        },
+        {
+          "id": "C",
+          "text": "Suspicion de prise occulte d’hormones thyroïdiennes"
+        },
+        {
+          "id": "D",
+          "text": "Diagnostic des hypothyroïdies par thyroïdite d’Hashimoto"
+        },
+        {
+          "id": "E",
+          "text": "Diagnostic de l’athyréose"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Endocrinologie"
+    },
+    {
+      "number": 4,
+      "page": 1,
+      "prompt": "Devant un syndrome parkinsonien débutant, quels arguments récusent le diagnostic de maladie de Parkinson ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La présence d’un tremblement de repos strictement bilatéral"
+        },
+        {
+          "id": "B",
+          "text": "L’existence de troubles vésico-sphinctériens sévères"
+        },
+        {
+          "id": "C",
+          "text": "Un début à l’âge de 34 ans"
+        },
+        {
+          "id": "D",
+          "text": "La normalité de l’IRM cérébrale"
+        },
+        {
+          "id": "E",
+          "text": "Une paralysie de la verticalité du regard"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "E"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 5,
+      "page": 1,
+      "prompt": "Les contre-indications de la dopathérapie sont :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l'IDM récent"
+        },
+        {
+          "id": "B",
+          "text": "l'IDM de plus de 12 mois"
+        },
+        {
+          "id": "C",
+          "text": "l'ulcère gastrique évolutif"
+        },
+        {
+          "id": "D",
+          "text": "l'hypotension orthostatique sévère"
+        },
+        {
+          "id": "E",
+          "text": "l'association à un agoniste dopaminergique"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 6,
+      "page": 2,
+      "prompt": "Dans la maladie de Parkinson :",
+      "options": [
+        {
+          "id": "A",
+          "text": "les réflexes tendineux sont vifs, diffus et polycinétiques"
+        },
+        {
+          "id": "B",
+          "text": "les réflexes tendineux peuvent être vifs"
+        },
+        {
+          "id": "C",
+          "text": "le signe de Babinski est constant"
+        },
+        {
+          "id": "D",
+          "text": "les réflexes médians de la face sont vifs"
+        },
+        {
+          "id": "E",
+          "text": "les réflexes médians de la face sont toujours abolis"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 7,
+      "page": 2,
+      "prompt": "Dans la maladie de Parkinson, l’hypertonie plastique peut être révélée par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la manœuvre de Stewart Holmes"
+        },
+        {
+          "id": "B",
+          "text": "l’épreuve de Froment"
+        },
+        {
+          "id": "C",
+          "text": "l’épreuve de Fournier"
+        },
+        {
+          "id": "D",
+          "text": "l’épreuve de Mingazini"
+        },
+        {
+          "id": "E",
+          "text": "l’épreuve de Barré"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 8,
+      "page": 2,
+      "prompt": "Les auras migraineuses typiques :",
+      "options": [
+        {
+          "id": "A",
+          "text": "se caractérisent par un dysfonctionnement neurologique focal transitoire totalement réversible"
+        },
+        {
+          "id": "B",
+          "text": "se caractérisent par une installation rapide sur moins de 05 minutes"
+        },
+        {
+          "id": "C",
+          "text": "peuvent durer 60 à 180 minutes"
+        },
+        {
+          "id": "D",
+          "text": "sont améliorées par la prise des triptans"
+        },
+        {
+          "id": "E",
+          "text": "sont aggravées par la prise des triptans"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "E"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 9,
+      "page": 2,
+      "prompt": "Dans les névralgies symptomatiques du trijumeau, la douleur :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est paroxystique en salve"
+        },
+        {
+          "id": "B",
+          "text": "siège d’emblée au niveau de plusieurs branches du trijumeau"
+        },
+        {
+          "id": "C",
+          "text": "peut être déclenchée par les stimuli périphériques"
+        },
+        {
+          "id": "D",
+          "text": "peut être associée à un déficit du contingent moteur"
+        },
+        {
+          "id": "E",
+          "text": "peut avoir pour étiologie un neurinome du nerf cochléo-vestibulaire"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 10,
+      "page": 2,
+      "prompt": "Quelles pathologies se manifestent par un syndrome myopathique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une sclérose latérale amyotrophique"
+        },
+        {
+          "id": "B",
+          "text": "Une dystrophinopathie"
+        },
+        {
+          "id": "C",
+          "text": "Une dermatomyosite"
+        },
+        {
+          "id": "D",
+          "text": "Un syndrome de la queue de cheval"
+        },
+        {
+          "id": "E",
+          "text": "Un syndrome combiné de la moelle"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 11,
+      "page": 2,
+      "prompt": "Quels traitements sont indiqués à la phase aiguë du syndrome de Guillain-Barré?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Les immunomodulateurs"
+        },
+        {
+          "id": "B",
+          "text": "Les immunoglobulines"
+        },
+        {
+          "id": "C",
+          "text": "La corticothérapie par voie orale"
+        },
+        {
+          "id": "D",
+          "text": "Un bolus de corticoïdes"
+        },
+        {
+          "id": "E",
+          "text": "Les échanges plasmatiques"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "E"
+      ],
+      "specialty": "Neurologie"
+    },
+    {
+      "number": 12,
+      "page": 2,
+      "prompt": "Les délires paranoïaques :",
+      "options": [
+        {
+          "id": "A",
+          "text": "sont des délires mal systématisés"
+        },
+        {
+          "id": "B",
+          "text": "peuvent se développer sur une personnalité sensitive"
+        },
+        {
+          "id": "C",
+          "text": "s’accompagnent d’une désorientation temporo-spatiale"
+        },
+        {
+          "id": "D",
+          "text": "ont un mécanisme principalement interprétatif"
+        },
+        {
+          "id": "E",
+          "text": "ont une évolution démentielle"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "specialty": "Psychiatrie"
+    },
+    {
+      "number": 13,
+      "page": 2,
+      "prompt": "Le délire de jalousie :",
+      "options": [
+        {
+          "id": "A",
+          "text": "comporte un risque de passage à l’acte hétéro- agressif"
+        },
+        {
+          "id": "B",
+          "text": "a un mécanisme imaginatif"
+        },
+        {
+          "id": "C",
+          "text": "a une structure en réseau"
+        },
+        {
+          "id": "D",
+          "text": "peut se développer sur une personnalité paranoïaque"
+        },
+        {
+          "id": "E",
+          "text": "est un délire peu systématisé"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Psychiatrie"
+    },
+    {
+      "number": 14,
+      "page": 3,
+      "prompt": "La schizophrénie :",
+      "options": [
+        {
+          "id": "A",
+          "text": "entraîne un dédoublement de la personnalité"
+        },
+        {
+          "id": "B",
+          "text": "se caractérise par un délire systématisé"
+        },
+        {
+          "id": "C",
+          "text": "s’associe souvent à une symptomatologie névrotique"
+        },
+        {
+          "id": "D",
+          "text": "a une prévalence dans la population générale de 2%"
+        },
+        {
+          "id": "E",
+          "text": "est traitée par des antipsychotiques de 2èmegénération en première intention"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Psychiatrie"
+    },
+    {
+      "number": 15,
+      "page": 3,
+      "prompt": "Quelle proposition caractérise la schizophrénie ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Des conduites antisociales agressives et dangereuses"
+        },
+        {
+          "id": "B",
+          "text": "Un syndrome dissociatif"
+        },
+        {
+          "id": "C",
+          "text": "Une angoisse de castration"
+        },
+        {
+          "id": "D",
+          "text": "Une phobie spécifique"
+        },
+        {
+          "id": "E",
+          "text": "Un délire imaginatif"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Psychiatrie"
+    },
+    {
+      "number": 16,
+      "page": 3,
+      "prompt": "Le caractère histrionique est défini par :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une attitude séductrice"
+        },
+        {
+          "id": "B",
+          "text": "une intolérance affective"
+        },
+        {
+          "id": "C",
+          "text": "une rigidité du caractère"
+        },
+        {
+          "id": "D",
+          "text": "une ritualisation de la vie quotidienne"
+        },
+        {
+          "id": "E",
+          "text": "un contact hermétique dans les relations sociales"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "specialty": "Psychiatrie"
+    },
+    {
+      "number": 17,
+      "page": 3,
+      "prompt": "La description d’un changement de l’état de santé dans une population génère surtout :",
+      "options": [
+        {
+          "id": "A",
+          "text": "des données de prévalence"
+        },
+        {
+          "id": "B",
+          "text": "des données transversales"
+        },
+        {
+          "id": "C",
+          "text": "des données longitudinales"
+        },
+        {
+          "id": "D",
+          "text": "des données quantitatives"
+        },
+        {
+          "id": "E",
+          "text": "des données d’incidence"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Santé publique"
+    },
+    {
+      "number": 18,
+      "page": 3,
+      "prompt": "Le seuil épidémique de la méningite cérébro-spinale à méningocoque dans une collectivité spécifique (école) est atteint à :",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 cas diagnostiqués en moins d’une semaine"
+        },
+        {
+          "id": "B",
+          "text": "2 cas diagnostiqués en moins d’un mois"
+        },
+        {
+          "id": "C",
+          "text": "1 seul cas diagnostiqué en moins d’un mois"
+        },
+        {
+          "id": "D",
+          "text": "3 cas diagnostiqués en moins d’un mois"
+        },
+        {
+          "id": "E",
+          "text": "4 cas diagnostiqués en moins d’un mois"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Santé publique"
+    },
+    {
+      "number": 19,
+      "page": 3,
+      "prompt": "La performance d’un système de surveillance épidémiologique se base sur :",
+      "options": [
+        {
+          "id": "A",
+          "text": "la mesure des paramètres de santé"
+        },
+        {
+          "id": "B",
+          "text": "la mesure des paramètres d’environnement"
+        },
+        {
+          "id": "C",
+          "text": "la disponibilité des moyens d’identification des cas"
+        },
+        {
+          "id": "D",
+          "text": "l’identification rapide d’une urgence épidémiologique"
+        },
+        {
+          "id": "E",
+          "text": "le déclenchement d’une alerte précoce"
+        }
+      ],
+      "correctOptionIds": [
+        "D",
+        "E"
+      ],
+      "specialty": "Santé publique"
+    },
+    {
+      "number": 20,
+      "page": 3,
+      "prompt": "A quel diagnostic pensez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hyperparathyroïdie primitive par adénome parathyroïdien"
+        },
+        {
+          "id": "B",
+          "text": "Hyperparathyroïdie primitive par carcinome parathyroïdien"
+        },
+        {
+          "id": "C",
+          "text": "Hyperparathyroïdie secondaire à un déficit en vitamine D"
+        },
+        {
+          "id": "D",
+          "text": "Hyperparathyroïdie tertiaire"
+        },
+        {
+          "id": "E",
+          "text": "Pseudohypoparathyroïdie"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Endocrinologie",
+      "lesson": "Métabolisme phosphocalcique",
+      "caseId": "constantine-2019-10-26-medecine-cas-01"
+    },
+    {
+      "number": 21,
+      "page": 4,
+      "prompt": "Quelle exploration permet de confirmer ce diagnostic ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Echographie cervicale"
+        },
+        {
+          "id": "B",
+          "text": "Scintigraphie parathyroïdienne"
+        },
+        {
+          "id": "C",
+          "text": "Echographie rénale"
+        },
+        {
+          "id": "D",
+          "text": "TDM cervico-thoracique"
+        },
+        {
+          "id": "E",
+          "text": "Dosage de la 25 hydroxy vitamine D3"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Endocrinologie",
+      "lesson": "Métabolisme phosphocalcique",
+      "caseId": "constantine-2019-10-26-medecine-cas-01"
+    },
+    {
+      "number": 22,
+      "page": 4,
+      "prompt": "Quelle est la prise en charge appropriée dans ce cas ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Parathyroïdectomie seule"
+        },
+        {
+          "id": "B",
+          "text": "Parathyroïdectomie + curage ganglionnaire homolatéral + loboisthmectomie thyroïdienne"
+        },
+        {
+          "id": "C",
+          "text": "Parathyroïdectomie + curage ganglionnaire homolatéral + thyroïdectomie totale"
+        },
+        {
+          "id": "D",
+          "text": "Simple surveillance"
+        },
+        {
+          "id": "E",
+          "text": "Prescription de la vitamine D"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Endocrinologie",
+      "lesson": "Métabolisme phosphocalcique",
+      "caseId": "constantine-2019-10-26-medecine-cas-01"
+    },
+    {
+      "number": 23,
+      "page": 4,
+      "prompt": "Vous redoutez une complication principale liée à votre prise en charge. Laquelle ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Paralysie récurentielle"
+        },
+        {
+          "id": "B",
+          "text": "Hypothyroïdie postopératoire"
+        },
+        {
+          "id": "C",
+          "text": "Hypoparathyroïdie postopératoire"
+        },
+        {
+          "id": "D",
+          "text": "Hématome suffocant"
+        },
+        {
+          "id": "E",
+          "text": "Hypercalciurie"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Endocrinologie",
+      "lesson": "Métabolisme phosphocalcique",
+      "caseId": "constantine-2019-10-26-medecine-cas-01"
+    },
+    {
+      "number": 24,
+      "page": 4,
+      "prompt": "Quel est le moyen de surveillance chez cette patiente ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Echographie cervicale"
+        },
+        {
+          "id": "B",
+          "text": "TDM cervico-thoraco-abdominale"
+        },
+        {
+          "id": "C",
+          "text": "Laryngoscopie"
+        },
+        {
+          "id": "D",
+          "text": "Calciurie des 24 heures"
+        },
+        {
+          "id": "E",
+          "text": "TSH"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Endocrinologie",
+      "lesson": "Métabolisme phosphocalcique",
+      "caseId": "constantine-2019-10-26-medecine-cas-01"
+    },
+    {
+      "number": 25,
+      "page": 4,
+      "prompt": "Vous évoquez en priorité :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une fièvre typhoïde à son début"
+        },
+        {
+          "id": "B",
+          "text": "une fièvre boutonneuse méditerranéenne"
+        },
+        {
+          "id": "C",
+          "text": "un paludisme"
+        },
+        {
+          "id": "D",
+          "text": "une méningite bactérienne"
+        },
+        {
+          "id": "E",
+          "text": "une angine à streptocoque"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Infectiologie",
+      "lesson": "Méningites",
+      "caseId": "constantine-2019-10-26-medecine-cas-02"
+    },
+    {
+      "number": 26,
+      "page": 4,
+      "prompt": "Quels sont les deux examens à faire en urgence ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hémocultures"
+        },
+        {
+          "id": "B",
+          "text": "FNS"
+        },
+        {
+          "id": "C",
+          "text": "PL"
+        },
+        {
+          "id": "D",
+          "text": "ECBU"
+        },
+        {
+          "id": "E",
+          "text": "Prélèvement de gorge"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C"
+      ],
+      "specialty": "Infectiologie",
+      "lesson": "Méningites",
+      "caseId": "constantine-2019-10-26-medecine-cas-02"
+    },
+    {
+      "number": 27,
+      "page": 4,
+      "prompt": "Quel est le germe responsable le plus probable ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Méningocoque"
+        },
+        {
+          "id": "B",
+          "text": "Staphylocoque"
+        },
+        {
+          "id": "C",
+          "text": "Listeria monocytogenes"
+        },
+        {
+          "id": "D",
+          "text": "Streptocoque"
+        },
+        {
+          "id": "E",
+          "text": "Haemophilus influenzae B"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "specialty": "Infectiologie",
+      "lesson": "Méningites",
+      "caseId": "constantine-2019-10-26-medecine-cas-02"
+    },
+    {
+      "number": 28,
+      "page": 5,
+      "prompt": "Quels antibiotiques sont les mieux adaptés ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céfotaxime"
+        },
+        {
+          "id": "B",
+          "text": "Ceftriaxone"
+        },
+        {
+          "id": "C",
+          "text": "Amoxicilline"
+        },
+        {
+          "id": "D",
+          "text": "Vibramycine"
+        },
+        {
+          "id": "E",
+          "text": "Gentamycine"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C"
+      ],
+      "specialty": "Infectiologie",
+      "lesson": "Méningites",
+      "caseId": "constantine-2019-10-26-medecine-cas-02"
+    },
+    {
+      "number": 29,
+      "page": 5,
+      "prompt": "Quelle est la durée de l’antibiothérapie de cette infection ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 jours"
+        },
+        {
+          "id": "B",
+          "text": "7 jours"
+        },
+        {
+          "id": "C",
+          "text": "15 jours"
+        },
+        {
+          "id": "D",
+          "text": "21 jours"
+        },
+        {
+          "id": "E",
+          "text": "3 mois"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Infectiologie",
+      "lesson": "Méningites",
+      "caseId": "constantine-2019-10-26-medecine-cas-02"
+    },
+    {
+      "number": 30,
+      "page": 5,
+      "prompt": "Le patient présente des hallucinations :",
+      "options": [
+        {
+          "id": "A",
+          "text": "visuelles"
+        },
+        {
+          "id": "B",
+          "text": "acoustico-verbales"
+        },
+        {
+          "id": "C",
+          "text": "gustatives"
+        },
+        {
+          "id": "D",
+          "text": "olfactives"
+        },
+        {
+          "id": "E",
+          "text": "cénesthésiques"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "specialty": "Psychiatrie",
+      "lesson": "Troubles psychotiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-03"
+    },
+    {
+      "number": 31,
+      "page": 5,
+      "prompt": "Il présente également un syndrome :",
+      "options": [
+        {
+          "id": "A",
+          "text": "dépressif"
+        },
+        {
+          "id": "B",
+          "text": "délirant"
+        },
+        {
+          "id": "C",
+          "text": "de dépersonnalisation"
+        },
+        {
+          "id": "D",
+          "text": "d’automatisme mental et d’influence"
+        },
+        {
+          "id": "E",
+          "text": "confusionnel"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "specialty": "Psychiatrie",
+      "lesson": "Troubles psychotiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-03"
+    },
+    {
+      "number": 32,
+      "page": 5,
+      "prompt": "Une telle symptomatologie doit faire discuter :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un trouble obsessionnel compulsif"
+        },
+        {
+          "id": "B",
+          "text": "une schizophrénie"
+        },
+        {
+          "id": "C",
+          "text": "une bouffée délirante"
+        },
+        {
+          "id": "D",
+          "text": "une psychose hallucinatoire chronique"
+        },
+        {
+          "id": "E",
+          "text": "une paranoïa aiguë"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Psychiatrie",
+      "lesson": "Troubles psychotiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-03"
+    },
+    {
+      "number": 33,
+      "page": 5,
+      "prompt": "L’évolution peut se faire vers :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un délire paranoïaque"
+        },
+        {
+          "id": "B",
+          "text": "la stabilisation sous traitement"
+        },
+        {
+          "id": "C",
+          "text": "la guérison avec risque de rechute"
+        },
+        {
+          "id": "D",
+          "text": "un état démentiel post-onirique"
+        },
+        {
+          "id": "E",
+          "text": "une dépression secondaire endogène"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Psychiatrie",
+      "lesson": "Troubles psychotiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-03"
+    },
+    {
+      "number": 34,
+      "page": 6,
+      "prompt": "Sur le plan thérapeutique, vous proposez dans un premier temps :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un anxiolytique"
+        },
+        {
+          "id": "B",
+          "text": "un antipsychotique de 2ème génération"
+        },
+        {
+          "id": "C",
+          "text": "une sismothérapie d’emblée"
+        },
+        {
+          "id": "D",
+          "text": "un inhibiteur sélectif de la recapture de la sérotonine"
+        },
+        {
+          "id": "E",
+          "text": "un thymorégulateur"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Psychiatrie",
+      "lesson": "Troubles psychotiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-03"
+    },
+    {
+      "number": 35,
+      "page": 6,
+      "prompt": "Que demander en première intention ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bilan biologique d’urgence : FNS, CRP, glycémie, ionogramme sanguin"
+        },
+        {
+          "id": "B",
+          "text": "Radiographies du thorax face en inspiration/expiration"
+        },
+        {
+          "id": "C",
+          "text": "Echographie transthoracique"
+        },
+        {
+          "id": "D",
+          "text": "Recherche de BK dans les crachats"
+        },
+        {
+          "id": "E",
+          "text": "ECG"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Pathologie respiratoire de l’enfant",
+      "caseId": "constantine-2019-10-26-medecine-cas-04"
+    },
+    {
+      "number": 36,
+      "page": 6,
+      "prompt": "Quel diagnostic évoquez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rhinopharyngite aiguë virale"
+        },
+        {
+          "id": "B",
+          "text": "Bronchiolite aiguë virale"
+        },
+        {
+          "id": "C",
+          "text": "Corps étranger bronchique"
+        },
+        {
+          "id": "D",
+          "text": "Crise d’asthme"
+        },
+        {
+          "id": "E",
+          "text": "Bronchite aiguë"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Pathologie respiratoire de l’enfant",
+      "caseId": "constantine-2019-10-26-medecine-cas-04"
+    },
+    {
+      "number": 37,
+      "page": 6,
+      "prompt": "La prise en charge thérapeutique en urgence est basée sur :",
+      "options": [
+        {
+          "id": "A",
+          "text": "des corticoïdes par voie orale"
+        },
+        {
+          "id": "B",
+          "text": "des bronchodilatateurs à longue durée d’action"
+        },
+        {
+          "id": "C",
+          "text": "des bronchodilatateurs à courte durée d’action"
+        },
+        {
+          "id": "D",
+          "text": "une oxygénothérapie (03 litres/mn)"
+        },
+        {
+          "id": "E",
+          "text": "une antibiothérapie (Amoxicilline 100 mg/kg/j)"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Pathologie respiratoire de l’enfant",
+      "caseId": "constantine-2019-10-26-medecine-cas-04"
+    },
+    {
+      "number": 38,
+      "page": 6,
+      "prompt": "En hôpital de jour, quelles sont les complications aiguës à craindre ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Troubles de la ventilation"
+        },
+        {
+          "id": "B",
+          "text": "Complications mécaniques"
+        },
+        {
+          "id": "C",
+          "text": "Tachycardie"
+        },
+        {
+          "id": "D",
+          "text": "Hémoptysie de moyenne abondance"
+        },
+        {
+          "id": "E",
+          "text": "Arrêt respiratoire"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Pathologie respiratoire de l’enfant",
+      "caseId": "constantine-2019-10-26-medecine-cas-04"
+    },
+    {
+      "number": 39,
+      "page": 6,
+      "prompt": "Vous décidez de la sortie du malade après amélioration clinique. Quels sont les examens complémentaires à demander pour confirmer le diagnostic ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "TDM thoracique"
+        },
+        {
+          "id": "B",
+          "text": "Spirométrie avec courbe débit/volume"
+        },
+        {
+          "id": "C",
+          "text": "Bronchoscopie"
+        },
+        {
+          "id": "D",
+          "text": "PHmétrie"
+        },
+        {
+          "id": "E",
+          "text": "Pricks tests aux pneumallergènes"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "E"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Pathologie respiratoire de l’enfant",
+      "caseId": "constantine-2019-10-26-medecine-cas-04"
+    },
+    {
+      "number": 40,
+      "page": 6,
+      "prompt": "Quels sont les mesures préventives à expliquer aux parents pour éviter d’autres rechutes ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lutter contre le tabagisme passif"
+        },
+        {
+          "id": "B",
+          "text": "Assurer une bonne couverture vaccinale"
+        },
+        {
+          "id": "C",
+          "text": "Eviter l’exposition aux détergents et désodorisants"
+        },
+        {
+          "id": "D",
+          "text": "Contre-indiquer toute activité sportive"
+        },
+        {
+          "id": "E",
+          "text": "Lutter contre l’obésité"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "E"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Pathologie respiratoire de l’enfant",
+      "caseId": "constantine-2019-10-26-medecine-cas-04"
+    },
+    {
+      "number": 41,
+      "page": 7,
+      "prompt": "Quels examens demandez-vous en première intention ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Radiographie du thorax"
+        },
+        {
+          "id": "B",
+          "text": "NFS"
+        },
+        {
+          "id": "C",
+          "text": "Echographie transfontanellaire"
+        },
+        {
+          "id": "D",
+          "text": "CRP"
+        },
+        {
+          "id": "E",
+          "text": "Ionogramme sanguin"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "D"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Rachitisme",
+      "caseId": "constantine-2019-10-26-medecine-cas-05"
+    },
+    {
+      "number": 42,
+      "page": 7,
+      "prompt": "Le bilan retrouve : Hb= 11 g/dl, VGM =80 fl, GB =11000/mm3, PLQ =200.000/mm3, VS= 40 H1, Ca++ = 90 mg/l, Phosphore= 25 mg/L, PAL = 605 UI/L, Gly= 0,95 g/L, PTH= 50 pg/ml. La Rx du thorax montre des foyers de pneumopathies bilatéraux. Quel est le diagnostic le plus probable ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pneumopathie virale"
+        },
+        {
+          "id": "B",
+          "text": "Hypoparathyroïdie"
+        },
+        {
+          "id": "C",
+          "text": "Pneumopathie bactérienne"
+        },
+        {
+          "id": "D",
+          "text": "Hyperparathyroïdie"
+        },
+        {
+          "id": "E",
+          "text": "Poumon rachitique"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Rachitisme",
+      "caseId": "constantine-2019-10-26-medecine-cas-05"
+    },
+    {
+      "number": 43,
+      "page": 7,
+      "prompt": "En fonction du bilan, quel serait le stade de la maladie ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stade de Frazer 1a"
+        },
+        {
+          "id": "B",
+          "text": "Stade de Frazer 1b"
+        },
+        {
+          "id": "C",
+          "text": "Stade de Frazer 2"
+        },
+        {
+          "id": "D",
+          "text": "Stade de Frazer 3"
+        },
+        {
+          "id": "E",
+          "text": "Stade de Frazer 4"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Rachitisme",
+      "caseId": "constantine-2019-10-26-medecine-cas-05"
+    },
+    {
+      "number": 44,
+      "page": 7,
+      "prompt": "Quels bilans demandez-vous pour confirmer votre diagnostic ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dosage de 1,25(OH) D"
+        },
+        {
+          "id": "B",
+          "text": "Rx poignet main gauche"
+        },
+        {
+          "id": "C",
+          "text": "Dosage de la 25(OH) D"
+        },
+        {
+          "id": "D",
+          "text": "PTH"
+        },
+        {
+          "id": "E",
+          "text": "Dosage de FGF23"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Rachitisme",
+      "caseId": "constantine-2019-10-26-medecine-cas-05"
+    },
+    {
+      "number": 45,
+      "page": 7,
+      "prompt": "Quels traitements préconisez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Antibiothérapie"
+        },
+        {
+          "id": "B",
+          "text": "Calcithérapie"
+        },
+        {
+          "id": "C",
+          "text": "Oxygénothérapie 3l/min"
+        },
+        {
+          "id": "D",
+          "text": "Cholécalciférol 5 mg en dose unique"
+        },
+        {
+          "id": "E",
+          "text": "Dédrogyl 200.000 UI en une dose unique"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Pédiatrie",
+      "lesson": "Rachitisme",
+      "caseId": "constantine-2019-10-26-medecine-cas-05"
+    },
+    {
+      "number": 46,
+      "page": 7,
+      "prompt": "Quel autre signe clinique doit-on rechercher ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La kératose palmo-plantaire"
+        },
+        {
+          "id": "B",
+          "text": "La mélanodermie"
+        },
+        {
+          "id": "C",
+          "text": "La polynévrite sensitivo-motrice"
+        },
+        {
+          "id": "D",
+          "text": "La polynévrite sensitive"
+        },
+        {
+          "id": "E",
+          "text": "La polynévrite motrice"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Médecine interne",
+      "lesson": "Intoxications et métaux lourds",
+      "caseId": "constantine-2019-10-26-medecine-cas-06"
+    },
+    {
+      "number": 47,
+      "page": 8,
+      "prompt": "L’examen de la cavité buccale retrouve un liseré bleuâtre à proximité des dents infectées, appelé :",
+      "options": [
+        {
+          "id": "A",
+          "text": "liseré mercuriel"
+        },
+        {
+          "id": "B",
+          "text": "liseré de Burton"
+        },
+        {
+          "id": "C",
+          "text": "liseré dentaire"
+        },
+        {
+          "id": "D",
+          "text": "liseré cadmique"
+        },
+        {
+          "id": "E",
+          "text": "liseré de Gubler"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Médecine interne",
+      "lesson": "Intoxications et métaux lourds",
+      "caseId": "constantine-2019-10-26-medecine-cas-06"
+    },
+    {
+      "number": 48,
+      "page": 8,
+      "prompt": "Ce toxique inhibe :",
+      "options": [
+        {
+          "id": "A",
+          "text": "l’acide delta amino-lévulinique déshydrogénase (ALA-D)"
+        },
+        {
+          "id": "B",
+          "text": "le transport d’oxygène par l’hémoglobine"
+        },
+        {
+          "id": "C",
+          "text": "l’acétylcholinestérase"
+        },
+        {
+          "id": "D",
+          "text": "l’hème synthétase"
+        },
+        {
+          "id": "E",
+          "text": "la coproporphyrinogène décarboxylase"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D",
+        "E"
+      ],
+      "specialty": "Médecine interne",
+      "lesson": "Intoxications et métaux lourds",
+      "caseId": "constantine-2019-10-26-medecine-cas-06"
+    },
+    {
+      "number": 49,
+      "page": 8,
+      "prompt": "Que demandez-vous pour confirmer le diagnostic ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dosage des transaminases"
+        },
+        {
+          "id": "B",
+          "text": "Le taux de concentration du toxique dans l’atmosphère de travail"
+        },
+        {
+          "id": "C",
+          "text": "Dosage de l'ALA urinaire"
+        },
+        {
+          "id": "D",
+          "text": "Dosage de la protoporphyrine zinc érythrocytaire"
+        },
+        {
+          "id": "E",
+          "text": "Le taux de mercure dans les urines"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Médecine interne",
+      "lesson": "Intoxications et métaux lourds",
+      "caseId": "constantine-2019-10-26-medecine-cas-06"
+    },
+    {
+      "number": 50,
+      "page": 8,
+      "prompt": "Ce toxique provoque une anémie modérée de type :",
+      "options": [
+        {
+          "id": "A",
+          "text": "macrocytaire"
+        },
+        {
+          "id": "B",
+          "text": "hémolytique"
+        },
+        {
+          "id": "C",
+          "text": "normochrome normocytaire"
+        },
+        {
+          "id": "D",
+          "text": "hypochrome microcytaire hypersidérémique"
+        },
+        {
+          "id": "E",
+          "text": "hypochrome microcytaire hyposidérémique"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Médecine interne",
+      "lesson": "Intoxications et métaux lourds",
+      "caseId": "constantine-2019-10-26-medecine-cas-06"
+    },
+    {
+      "number": 51,
+      "page": 8,
+      "prompt": "Une fois le diagnostic confirmé, le médecin du travail devra :",
+      "options": [
+        {
+          "id": "A",
+          "text": "mettre le sujet en congé de maladie de longue durée et instaurer une surveillance médicale rigoureuse pour les autres travailleurs"
+        },
+        {
+          "id": "B",
+          "text": "déclarer la pathologie en maladie professionnelle et procéder à un changement de poste avec surveillance médicale rigoureuse"
+        },
+        {
+          "id": "C",
+          "text": "instaurer une surveillance médicale rigoureuse et informer l’inspection du travail"
+        },
+        {
+          "id": "D",
+          "text": "déclarer la maladie en accident du travail, vu que la maladie a été découverte lors d’une visite spontanée et non de la visite médicale périodique"
+        },
+        {
+          "id": "E",
+          "text": "déclarer la pathologie en maladie professionnelle et informer l’inspection du travail"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Médecine interne",
+      "lesson": "Intoxications et métaux lourds",
+      "caseId": "constantine-2019-10-26-medecine-cas-06"
+    },
+    {
+      "number": 52,
+      "page": 8,
+      "prompt": "De garde aux urgences d’un hôpital public, un médecin reçoit un jeune homme victime de coups et blessures graves au niveau de l’abdomen. Après prise en charge, il délivre :",
+      "options": [
+        {
+          "id": "A",
+          "text": "systématiquement une attestation de soins"
+        },
+        {
+          "id": "B",
+          "text": "un certificat médical descriptif si le malade le demande"
+        },
+        {
+          "id": "C",
+          "text": "un certificat médical descriptif même si le malade ne le demande pas"
+        },
+        {
+          "id": "D",
+          "text": "un arrêt de travail si le malade le demande"
+        },
+        {
+          "id": "E",
+          "text": "un arrêt de travail même si le malade ne le demande pas"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Médecine légale",
+      "lesson": "Responsabilité et déontologie",
+      "caseId": "constantine-2019-10-26-medecine-cas-07"
+    },
+    {
+      "number": 53,
+      "page": 8,
+      "prompt": "Dans ce cas précis, on parle de relation :",
+      "options": [
+        {
+          "id": "A",
+          "text": "contractuelle entre le médecin et son malade"
+        },
+        {
+          "id": "B",
+          "text": "contractuelle entre l’hôpital et le malade"
+        },
+        {
+          "id": "C",
+          "text": "contractuelle entre le médecin chef de service et le malade"
+        },
+        {
+          "id": "D",
+          "text": "contractuelle entre le directeur de l’hôpital et le malade"
+        },
+        {
+          "id": "E",
+          "text": "de client usager d’un service public"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Médecine légale",
+      "lesson": "Responsabilité et déontologie",
+      "caseId": "constantine-2019-10-26-medecine-cas-07"
+    },
+    {
+      "number": 54,
+      "page": 9,
+      "prompt": "Lors de la prise en charge, le médecin traitant procède à l’ablation du rein sain au lieu du rein traumatisé qui n’est plus fonctionnel. Ceci est considéré sur le plan juridique comme :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une atteinte à l’intégrité physique"
+        },
+        {
+          "id": "B",
+          "text": "une atteinte à l’intégrité morale"
+        },
+        {
+          "id": "C",
+          "text": "des coups et blessures volontaires"
+        },
+        {
+          "id": "D",
+          "text": "des coups et blessures involontaires"
+        },
+        {
+          "id": "E",
+          "text": "une tentative d’homicide"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Médecine légale",
+      "lesson": "Responsabilité et déontologie",
+      "caseId": "constantine-2019-10-26-medecine-cas-07"
+    },
+    {
+      "number": 55,
+      "page": 9,
+      "prompt": "Le malade dépose plainte au niveau du tribunal. Selon la loi algérienne :",
+      "options": [
+        {
+          "id": "A",
+          "text": "le médecin risque de faire de la prison"
+        },
+        {
+          "id": "B",
+          "text": "le médecin ne risque pas de faire de la prison"
+        },
+        {
+          "id": "C",
+          "text": "le médecin doit dédommager financièrement le malade"
+        },
+        {
+          "id": "D",
+          "text": "l’hôpital doit dédommager financièrement le malade"
+        },
+        {
+          "id": "E",
+          "text": "la CNAS doit dédommager financièrement le malade"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Médecine légale",
+      "lesson": "Responsabilité et déontologie",
+      "caseId": "constantine-2019-10-26-medecine-cas-07"
+    },
+    {
+      "number": 56,
+      "page": 9,
+      "prompt": "Dans ce genre de situation, le magistrat en charge du dossier demande une expertise médicale à un médecin expert :",
+      "options": [
+        {
+          "id": "A",
+          "text": "choisi par le malade"
+        },
+        {
+          "id": "B",
+          "text": "choisi par l’avocat du malade"
+        },
+        {
+          "id": "C",
+          "text": "choisi par l’avocat de l’hôpital"
+        },
+        {
+          "id": "D",
+          "text": "choisi par l’avocat du médecin"
+        },
+        {
+          "id": "E",
+          "text": "figurant sur une liste d’experts se trouvant au niveau du tribunal"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Médecine légale",
+      "lesson": "Responsabilité et déontologie",
+      "caseId": "constantine-2019-10-26-medecine-cas-07"
+    },
+    {
+      "number": 57,
+      "page": 9,
+      "prompt": "Qu'évoquez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une tuberculose rénale"
+        },
+        {
+          "id": "B",
+          "text": "Une colique néphrétique aiguë"
+        },
+        {
+          "id": "C",
+          "text": "Une salpingite"
+        },
+        {
+          "id": "D",
+          "text": "Une sigmoïdite aiguë"
+        },
+        {
+          "id": "E",
+          "text": "Une colopathie fonctionnelle"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Urologie",
+      "lesson": "Lithiase urinaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-08"
+    },
+    {
+      "number": 58,
+      "page": 9,
+      "prompt": "Quels examens paracliniques réalisez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "ECBU"
+        },
+        {
+          "id": "B",
+          "text": "ASP"
+        },
+        {
+          "id": "C",
+          "text": "UIV"
+        },
+        {
+          "id": "D",
+          "text": "Uroscanner"
+        },
+        {
+          "id": "E",
+          "text": "Bilan biologique : FNS, Urée et Créatinine sanguine, CRP, Ionogramme sanguin"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "E"
+      ],
+      "specialty": "Urologie",
+      "lesson": "Lithiase urinaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-08"
+    },
+    {
+      "number": 59,
+      "page": 9,
+      "prompt": "Quelles sont les causes de l'insuffisance rénale aiguë ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Fonctionnelle par déshydratation extracellulaire"
+        },
+        {
+          "id": "B",
+          "text": "Obstructive sur calcul urétéral gauche"
+        },
+        {
+          "id": "C",
+          "text": "Organique"
+        },
+        {
+          "id": "D",
+          "text": "Vasculaire"
+        },
+        {
+          "id": "E",
+          "text": "Glomérulaire"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "specialty": "Urologie",
+      "lesson": "Lithiase urinaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-08"
+    },
+    {
+      "number": 60,
+      "page": 10,
+      "prompt": "Quelle est votre attitude thérapeutique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hospitalisation en urgence dans un service spécialisé"
+        },
+        {
+          "id": "B",
+          "text": "Antalgiques"
+        },
+        {
+          "id": "C",
+          "text": "Drainage urinaire en urgence par sonde JJ"
+        },
+        {
+          "id": "D",
+          "text": "Drainage urinaire par néphrostomie percutanée"
+        },
+        {
+          "id": "E",
+          "text": "Libérer la patiente avec un traitement antibiotique et la contrôler ultérieurement"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Urologie",
+      "lesson": "Lithiase urinaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-08"
+    },
+    {
+      "number": 61,
+      "page": 10,
+      "prompt": "L'évolution est favorable. La créatininémie de base de la patiente est de 14mg/L. Que suspectez-vous comme étiologie de son insuffisance rénale chronique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Néphropathie tubulo-interstitielle chronique"
+        },
+        {
+          "id": "B",
+          "text": "Néphropathie tubulo-interstitielle aiguë"
+        },
+        {
+          "id": "C",
+          "text": "Néphropathie glomérulaire"
+        },
+        {
+          "id": "D",
+          "text": "Néphropathie vasculaire"
+        },
+        {
+          "id": "E",
+          "text": "Néphropathie congénitale"
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "specialty": "Urologie",
+      "lesson": "Lithiase urinaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-08"
+    },
+    {
+      "number": 62,
+      "page": 10,
+      "prompt": "Quelles sont les anomalies objectivées à l’hémogramme ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anémie"
+        },
+        {
+          "id": "B",
+          "text": "Thrombopénie"
+        },
+        {
+          "id": "C",
+          "text": "Lymphocytose relative"
+        },
+        {
+          "id": "D",
+          "text": "Leucopénie"
+        },
+        {
+          "id": "E",
+          "text": "Neutropénie"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Hématologie",
+      "lesson": "Aplasies médullaires",
+      "caseId": "constantine-2019-10-26-medecine-cas-09"
+    },
+    {
+      "number": 63,
+      "page": 10,
+      "prompt": "Le myélogramme réalisé retrouve :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une moelle infiltrée de lymphocytes"
+        },
+        {
+          "id": "B",
+          "text": "une blastose médullaire"
+        },
+        {
+          "id": "C",
+          "text": "une moelle pauvre en cellules granuleuses"
+        },
+        {
+          "id": "D",
+          "text": "une érythroblastose médullaire"
+        },
+        {
+          "id": "E",
+          "text": "une moelle équilibrée"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Hématologie",
+      "lesson": "Aplasies médullaires",
+      "caseId": "constantine-2019-10-26-medecine-cas-09"
+    },
+    {
+      "number": 64,
+      "page": 10,
+      "prompt": "A quel diagnostic pensez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Purpura thrombopénique idiopathique"
+        },
+        {
+          "id": "B",
+          "text": "Leucémie lymphoïde chronique"
+        },
+        {
+          "id": "C",
+          "text": "Leucémie aiguë lymphoblastique"
+        },
+        {
+          "id": "D",
+          "text": "Aplasie médullaire"
+        },
+        {
+          "id": "E",
+          "text": "CIVD"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Hématologie",
+      "lesson": "Aplasies médullaires",
+      "caseId": "constantine-2019-10-26-medecine-cas-09"
+    },
+    {
+      "number": 65,
+      "page": 10,
+      "prompt": "Que demandez-vous pour confirmer votre diagnostic ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immunophénotypage médullaire"
+        },
+        {
+          "id": "B",
+          "text": "Caryotype médullaire"
+        },
+        {
+          "id": "C",
+          "text": "Scintigraphie osseuse"
+        },
+        {
+          "id": "D",
+          "text": "Coloration de Perls"
+        },
+        {
+          "id": "E",
+          "text": "Biopsie ostéo-médullaire"
+        }
+      ],
+      "correctOptionIds": [
+        "E"
+      ],
+      "specialty": "Hématologie",
+      "lesson": "Aplasies médullaires",
+      "caseId": "constantine-2019-10-26-medecine-cas-09"
+    },
+    {
+      "number": 66,
+      "page": 11,
+      "prompt": "Quels sont les critères de gravité chez ce patient ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Leucopénie < 500 éléments/mm3"
+        },
+        {
+          "id": "B",
+          "text": "Age > 20 ans"
+        },
+        {
+          "id": "C",
+          "text": "Taux de réticulocytes < 20.103 éléments/mm3"
+        },
+        {
+          "id": "D",
+          "text": "Thrombopénie < 20.103éléments/mm3"
+        },
+        {
+          "id": "E",
+          "text": "Début brutal"
+        }
+      ],
+      "correctOptionIds": [
+        "D",
+        "E"
+      ],
+      "specialty": "Hématologie",
+      "lesson": "Aplasies médullaires",
+      "caseId": "constantine-2019-10-26-medecine-cas-09"
+    },
+    {
+      "number": 67,
+      "page": 11,
+      "prompt": "Quels examens complémentaires demandez-vous avant d’entamer le traitement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Electrophorèse des protéines sériques"
+        },
+        {
+          "id": "B",
+          "text": "Phénotype érythrocytaire"
+        },
+        {
+          "id": "C",
+          "text": "Recherche du clone HPN"
+        },
+        {
+          "id": "D",
+          "text": "Typage HLA"
+        },
+        {
+          "id": "E",
+          "text": "Dosage de la vitamine B12"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Hématologie",
+      "lesson": "Aplasies médullaires",
+      "caseId": "constantine-2019-10-26-medecine-cas-09"
+    },
+    {
+      "number": 68,
+      "page": 11,
+      "prompt": "Quel est le traitement de fond de première intention, à visée curative ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Androgènes"
+        },
+        {
+          "id": "B",
+          "text": "Immunosuppresseurs"
+        },
+        {
+          "id": "C",
+          "text": "Transfusion de plaquettes"
+        },
+        {
+          "id": "D",
+          "text": "Greffe de moelle osseuse"
+        },
+        {
+          "id": "E",
+          "text": "Thérapie ciblée"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Hématologie",
+      "lesson": "Aplasies médullaires",
+      "caseId": "constantine-2019-10-26-medecine-cas-09"
+    },
+    {
+      "number": 69,
+      "page": 11,
+      "prompt": "Dans ce cas, quels sont les signes évocateurs d’une conjonctivite allergique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L’hyperhémie conjonctivale"
+        },
+        {
+          "id": "B",
+          "text": "Le prurit"
+        },
+        {
+          "id": "C",
+          "text": "Le caractère unilatéral"
+        },
+        {
+          "id": "D",
+          "text": "Le larmoiement"
+        },
+        {
+          "id": "E",
+          "text": "Les papilles"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Ophtalmologie",
+      "lesson": "Pathologie de la surface oculaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-10"
+    },
+    {
+      "number": 70,
+      "page": 11,
+      "prompt": "Quels sont les différents types de conjonctivite allergique ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "La conjonctivite géographique"
+        },
+        {
+          "id": "B",
+          "text": "La kératoconjonctivite vernale"
+        },
+        {
+          "id": "C",
+          "text": "La conjonctivite folliculaire"
+        },
+        {
+          "id": "D",
+          "text": "La kératoconjonctivite atopique"
+        },
+        {
+          "id": "E",
+          "text": "La conjonctivite gigantopapillaire"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Ophtalmologie",
+      "lesson": "Pathologie de la surface oculaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-10"
+    },
+    {
+      "number": 71,
+      "page": 11,
+      "prompt": "Quel bilan allez-vous réaliser, sachant qu’il s’agit du 3ème épisode de ce type ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sérologies"
+        },
+        {
+          "id": "B",
+          "text": "NFS"
+        },
+        {
+          "id": "C",
+          "text": "Tests épicutanés"
+        },
+        {
+          "id": "D",
+          "text": "Dosage des IgE dans les larmes"
+        },
+        {
+          "id": "E",
+          "text": "Dosage du complément"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C",
+        "D"
+      ],
+      "specialty": "Ophtalmologie",
+      "lesson": "Pathologie de la surface oculaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-10"
+    },
+    {
+      "number": 72,
+      "page": 11,
+      "prompt": "Quel sera votre traitement ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Eviction de l’allergène + lavage oculaire quotidien"
+        },
+        {
+          "id": "B",
+          "text": "Collyre anti-allergique + corticoïdes par voie systémique"
+        },
+        {
+          "id": "C",
+          "text": "Anti-allergique + corticoïdes en collyre"
+        },
+        {
+          "id": "D",
+          "text": "Eviction de l’allergène + lavage oculaire + collyre anti-allergique + corticoïde en collyre à forte dose pour une courte durée"
+        },
+        {
+          "id": "E",
+          "text": "Eviction de l’allergène + lavage oculaire + collyre anti-allergique + corticoïde en collyre au long cours"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Ophtalmologie",
+      "lesson": "Pathologie de la surface oculaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-10"
+    },
+    {
+      "number": 73,
+      "page": 12,
+      "prompt": "Un des médicaments prescrits peut avoir des effets secondaires oculaires. Lesquels ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une toxicité maculaire"
+        },
+        {
+          "id": "B",
+          "text": "Une sécheresse oculaire"
+        },
+        {
+          "id": "C",
+          "text": "Une cataracte"
+        },
+        {
+          "id": "D",
+          "text": "Une hypertonie oculaire"
+        },
+        {
+          "id": "E",
+          "text": "Des dépôts cornéens"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Ophtalmologie",
+      "lesson": "Pathologie de la surface oculaire",
+      "caseId": "constantine-2019-10-26-medecine-cas-10"
+    },
+    {
+      "number": 74,
+      "page": 12,
+      "prompt": "L’aspect otoscopique évoque à gauche :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une otospongiose"
+        },
+        {
+          "id": "B",
+          "text": "une otite moyenne aiguë"
+        },
+        {
+          "id": "C",
+          "text": "une otite moyenne ouverte"
+        },
+        {
+          "id": "D",
+          "text": "une otite séro-muqueuse"
+        },
+        {
+          "id": "E",
+          "text": "un choléstéatome à tympan normal"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "ORL",
+      "lesson": "Otites",
+      "caseId": "constantine-2019-10-26-medecine-cas-11"
+    },
+    {
+      "number": 75,
+      "page": 12,
+      "prompt": "Quels examens allez-vous demander pour conforter le diagnostic ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une audiométrie tonale liminaire"
+        },
+        {
+          "id": "B",
+          "text": "Une rhinomanométrie"
+        },
+        {
+          "id": "C",
+          "text": "Une TDM de l’oreille"
+        },
+        {
+          "id": "D",
+          "text": "Des potentiels évoqués auditifs précoces du tronc cérébral"
+        },
+        {
+          "id": "E",
+          "text": "Un tympanogramme"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "E"
+      ],
+      "specialty": "ORL",
+      "lesson": "Otites",
+      "caseId": "constantine-2019-10-26-medecine-cas-11"
+    },
+    {
+      "number": 76,
+      "page": 12,
+      "prompt": "Les examens montrent une surdité de transmission modérée et un tracé plat. La survenue d’épistaxis gauche et d’une adénopathie sous-digastrique homolatérale en cours d’évolution vous font penser à :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un fibrome nasopharyngé"
+        },
+        {
+          "id": "B",
+          "text": "une tuberculose ganglionnaire"
+        },
+        {
+          "id": "C",
+          "text": "un cancer du cavum"
+        },
+        {
+          "id": "D",
+          "text": "un cancer du larynx"
+        },
+        {
+          "id": "E",
+          "text": "un cancer de l’oreille moyenne"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "ORL",
+      "lesson": "Otites",
+      "caseId": "constantine-2019-10-26-medecine-cas-11"
+    },
+    {
+      "number": 77,
+      "page": 12,
+      "prompt": "Quels examens précèdent la biopsie ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une rhinoscopie antérieure"
+        },
+        {
+          "id": "B",
+          "text": "Une rhinoscopie postérieure"
+        },
+        {
+          "id": "C",
+          "text": "Une laryngoscopie indirecte"
+        },
+        {
+          "id": "D",
+          "text": "Une laryngoscopie directe en suspension"
+        },
+        {
+          "id": "E",
+          "text": "Une nasofibroscopie"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "E"
+      ],
+      "specialty": "ORL",
+      "lesson": "Otites",
+      "caseId": "constantine-2019-10-26-medecine-cas-11"
+    },
+    {
+      "number": 78,
+      "page": 12,
+      "prompt": "Le résultat histopathologique est en faveur d’un carcinome épidermoïde indifférencié. Quel traitement est indiqué ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chirurgie"
+        },
+        {
+          "id": "B",
+          "text": "Chimiothérapie"
+        },
+        {
+          "id": "C",
+          "text": "Radiothérapie"
+        },
+        {
+          "id": "D",
+          "text": "Appareillage auditif"
+        },
+        {
+          "id": "E",
+          "text": "Antibiothérapie"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "ORL",
+      "lesson": "Otites",
+      "caseId": "constantine-2019-10-26-medecine-cas-11"
+    },
+    {
+      "number": 79,
+      "page": 13,
+      "prompt": "Considérez-vous les lombalgies du patient comme des douleurs :",
+      "options": [
+        {
+          "id": "A",
+          "text": "aiguës inflammatoires"
+        },
+        {
+          "id": "B",
+          "text": "aiguës mécaniques"
+        },
+        {
+          "id": "C",
+          "text": "chroniques inflammatoires"
+        },
+        {
+          "id": "D",
+          "text": "chroniques mécaniques"
+        },
+        {
+          "id": "E",
+          "text": "subaiguës mixtes"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Rhumatologie",
+      "lesson": "Lombalgies et lombosciatiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-12"
+    },
+    {
+      "number": 80,
+      "page": 13,
+      "prompt": "Quel diagnostic vous semble le plus probable ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Une méralgie paresthésique L2"
+        },
+        {
+          "id": "B",
+          "text": "Une lombocruralgie L4"
+        },
+        {
+          "id": "C",
+          "text": "Une lombosciatalgie L5"
+        },
+        {
+          "id": "D",
+          "text": "Une lombosciatalgie S1"
+        },
+        {
+          "id": "E",
+          "text": "Un antélisthésis sur lyse isthmique"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "specialty": "Rhumatologie",
+      "lesson": "Lombalgies et lombosciatiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-12"
+    },
+    {
+      "number": 81,
+      "page": 13,
+      "prompt": "Quels sont les arguments en faveur du diagnostic ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Le sexe masculin"
+        },
+        {
+          "id": "B",
+          "text": "L’âge"
+        },
+        {
+          "id": "C",
+          "text": "L’effort de soulèvement"
+        },
+        {
+          "id": "D",
+          "text": "Le trajet de la douleur"
+        },
+        {
+          "id": "E",
+          "text": "L’impulsivité à la toux"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D",
+        "E"
+      ],
+      "specialty": "Rhumatologie",
+      "lesson": "Lombalgies et lombosciatiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-12"
+    },
+    {
+      "number": 82,
+      "page": 13,
+      "prompt": "En quoi consiste le signe de Lasègue ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Déclenchement de la radiculalgie à la pression d’un point lombaire"
+        },
+        {
+          "id": "B",
+          "text": "Points douloureux à la pression sur le trajet du nerf irrité"
+        },
+        {
+          "id": "C",
+          "text": "Déclenchement de la radiculalgie à l’élévation progressive du membre inférieur, genou tendu"
+        },
+        {
+          "id": "D",
+          "text": "Déclenchement de la radiculalgie par une inflexion latérale opposée"
+        },
+        {
+          "id": "E",
+          "text": "Limitation douloureuse à l’antéflexion passive du rachis lombaire"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Rhumatologie",
+      "lesson": "Lombalgies et lombosciatiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-12"
+    },
+    {
+      "number": 83,
+      "page": 13,
+      "prompt": "L’examen neurologique du patient peut montrer :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une hypoesthésie du gros orteil"
+        },
+        {
+          "id": "B",
+          "text": "une abolition du réflexe rotulien"
+        },
+        {
+          "id": "C",
+          "text": "une abolition du réflexe achiléen"
+        },
+        {
+          "id": "D",
+          "text": "un déficit du muscle extenseur des orteils"
+        },
+        {
+          "id": "E",
+          "text": "un déficit du muscle fléchisseur des orteils"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "E"
+      ],
+      "specialty": "Rhumatologie",
+      "lesson": "Lombalgies et lombosciatiques",
+      "caseId": "constantine-2019-10-26-medecine-cas-12"
+    },
+    {
+      "number": 84,
+      "page": 13,
+      "prompt": "L’étiologie la plus probable est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un eczéma atopique"
+        },
+        {
+          "id": "B",
+          "text": "un eczéma de contact au chrome"
+        },
+        {
+          "id": "C",
+          "text": "un eczéma de contact au nickel"
+        },
+        {
+          "id": "D",
+          "text": "un eczéma de contact au caoutchouc"
+        },
+        {
+          "id": "E",
+          "text": "une gale eczématisée"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Dermatologie",
+      "lesson": "Eczéma et dermatoses de contact",
+      "caseId": "constantine-2019-10-26-medecine-cas-13"
+    },
+    {
+      "number": 85,
+      "page": 13,
+      "prompt": "Quels sont les éléments qui permettent d’évoquer cette étiologie ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "L’âge"
+        },
+        {
+          "id": "B",
+          "text": "Le sexe féminin"
+        },
+        {
+          "id": "C",
+          "text": "Les sièges électifs"
+        },
+        {
+          "id": "D",
+          "text": "L'absence d’autres manifestations"
+        },
+        {
+          "id": "E",
+          "text": "L'évolution depuis 6 semaines"
+        }
+      ],
+      "correctOptionIds": [
+        "C",
+        "D"
+      ],
+      "specialty": "Dermatologie",
+      "lesson": "Eczéma et dermatoses de contact",
+      "caseId": "constantine-2019-10-26-medecine-cas-13"
+    },
+    {
+      "number": 86,
+      "page": 14,
+      "prompt": "L’examen complémentaire le mieux approprié pour confirmer le diagnostic est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une biopsie cutanée"
+        },
+        {
+          "id": "B",
+          "text": "les patch-tests"
+        },
+        {
+          "id": "C",
+          "text": "le dosage des IgE"
+        },
+        {
+          "id": "D",
+          "text": "une NFS"
+        },
+        {
+          "id": "E",
+          "text": "la recherche de sarcoptes"
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "specialty": "Dermatologie",
+      "lesson": "Eczéma et dermatoses de contact",
+      "caseId": "constantine-2019-10-26-medecine-cas-13"
+    },
+    {
+      "number": 87,
+      "page": 14,
+      "prompt": "Quelles mesures thérapeutiques proposez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Corticothérapie générale"
+        },
+        {
+          "id": "B",
+          "text": "Corticothérapie locale"
+        },
+        {
+          "id": "C",
+          "text": "Eviction de l’allergène"
+        },
+        {
+          "id": "D",
+          "text": "Désensibilisation spécifique"
+        },
+        {
+          "id": "E",
+          "text": "Benzoate de benzyle"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Dermatologie",
+      "lesson": "Eczéma et dermatoses de contact",
+      "caseId": "constantine-2019-10-26-medecine-cas-13"
+    },
+    {
+      "number": 88,
+      "page": 14,
+      "prompt": "Le mécanisme en cause est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "une hypersensibilité immédiate de type 1"
+        },
+        {
+          "id": "B",
+          "text": "une hypersensibilité contre les antigènes du sarcopte"
+        },
+        {
+          "id": "C",
+          "text": "une hypersensibilité retardée de type IV"
+        },
+        {
+          "id": "D",
+          "text": "une action toxique sévère"
+        },
+        {
+          "id": "E",
+          "text": "un mécanisme photo-allergique"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Dermatologie",
+      "lesson": "Eczéma et dermatoses de contact",
+      "caseId": "constantine-2019-10-26-medecine-cas-13"
+    },
+    {
+      "number": 89,
+      "page": 14,
+      "prompt": "Quels sont les diagnostics à évoquer ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pneumopathie"
+        },
+        {
+          "id": "B",
+          "text": "Pleurésie"
+        },
+        {
+          "id": "C",
+          "text": "Pneumothorax"
+        },
+        {
+          "id": "D",
+          "text": "Embolie pulmonaire"
+        },
+        {
+          "id": "E",
+          "text": "Tuberculose pulmonaire"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B"
+      ],
+      "specialty": "Pneumologie",
+      "lesson": "Pleurésies",
+      "caseId": "constantine-2019-10-26-medecine-cas-14"
+    },
+    {
+      "number": 90,
+      "page": 14,
+      "prompt": "La Rx du thorax objective une opacité basi-thoracique, homogène, comblant le cul-de-sac, se prolongeant par une ligne débordante axillaire, surmontée par un petit niveau hydro-aérique. Les examens biologiques : NFS : hyperleucocytose à 18 000/mm3, CRP = 76mg/l La ponction pleurale exploratrice ramène un liquide louche, fétide, de pH = 7,1 formule cytologique : 60% polynucléaires altérés, 40% lymphocytes, étude bactériologique : en cours Quelles sont les données en faveur du diagnostic de pleurésie purulente ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aspect louche du liquide"
+        },
+        {
+          "id": "B",
+          "text": "Présence d’une dyspnée"
+        },
+        {
+          "id": "C",
+          "text": "Prédominance de polynucléaires altérés"
+        },
+        {
+          "id": "D",
+          "text": "pH = 7,1"
+        },
+        {
+          "id": "E",
+          "text": "Présence d’une douleur thoracique"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "specialty": "Pneumologie",
+      "lesson": "Pleurésies",
+      "caseId": "constantine-2019-10-26-medecine-cas-14"
+    },
+    {
+      "number": 91,
+      "page": 14,
+      "prompt": "Quels examens doivent être faits dés l’hospitalisation du patient ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ionogramme sanguin"
+        },
+        {
+          "id": "B",
+          "text": "Hémocultures si fièvre ≥ 39° C"
+        },
+        {
+          "id": "C",
+          "text": "EFR"
+        },
+        {
+          "id": "D",
+          "text": "Examen ORL et stomatologique"
+        },
+        {
+          "id": "E",
+          "text": "Echographie abdominale"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Pneumologie",
+      "lesson": "Pleurésies",
+      "caseId": "constantine-2019-10-26-medecine-cas-14"
+    },
+    {
+      "number": 92,
+      "page": 15,
+      "prompt": "Quels sont les arguments en faveur d’un germe anaérobie ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Aspect louche"
+        },
+        {
+          "id": "B",
+          "text": "Existence d’un niveau hydro-aérique"
+        },
+        {
+          "id": "C",
+          "text": "CRP élevée"
+        },
+        {
+          "id": "D",
+          "text": "Ethylisme"
+        },
+        {
+          "id": "E",
+          "text": "Fétidité"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D",
+        "E"
+      ],
+      "specialty": "Pneumologie",
+      "lesson": "Pleurésies",
+      "caseId": "constantine-2019-10-26-medecine-cas-14"
+    },
+    {
+      "number": 93,
+      "page": 15,
+      "prompt": "Quelle est votre conduite à tenir ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Céphalosporines de 3ème génération + métronidazole + aminoside"
+        },
+        {
+          "id": "B",
+          "text": "Amoxicilline / acide clavulanique + aminoside"
+        },
+        {
+          "id": "C",
+          "text": "Durée du traitement 3 à 4 semaines"
+        },
+        {
+          "id": "D",
+          "text": "Drainage et lavage au sérum physiologique"
+        },
+        {
+          "id": "E",
+          "text": "Kinésithérapie respiratoire et pleurale dès le début de l'antibiothérapie"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "specialty": "Pneumologie",
+      "lesson": "Pleurésies",
+      "caseId": "constantine-2019-10-26-medecine-cas-14"
+    },
+    {
+      "number": 94,
+      "page": 15,
+      "prompt": "Quels diagnostics évoquez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Décompensation cardiaque gauche isolée"
+        },
+        {
+          "id": "B",
+          "text": "Décompensation cardiaque globale"
+        },
+        {
+          "id": "C",
+          "text": "Tachy ACFA"
+        },
+        {
+          "id": "D",
+          "text": "Décompensation cardiaque gauche isolée + tachy ACFA"
+        },
+        {
+          "id": "E",
+          "text": "Embolie pulmonaire grave"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "C"
+      ],
+      "specialty": "Cardiologie",
+      "lesson": "Insuffisance cardiaque",
+      "caseId": "constantine-2019-10-26-medecine-cas-15"
+    },
+    {
+      "number": 95,
+      "page": 15,
+      "prompt": "Un téléthorax est réalisé. A quelles anomalies vous attendez-vous ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cardiomégalie"
+        },
+        {
+          "id": "B",
+          "text": "Hypovascularisation pulmonaire"
+        },
+        {
+          "id": "C",
+          "text": "Lignes B de Kerley"
+        },
+        {
+          "id": "D",
+          "text": "Epanchement pleural de petite abondance"
+        },
+        {
+          "id": "E",
+          "text": "Lignes A de Kerley"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "C",
+        "D"
+      ],
+      "specialty": "Cardiologie",
+      "lesson": "Insuffisance cardiaque",
+      "caseId": "constantine-2019-10-26-medecine-cas-15"
+    },
+    {
+      "number": 96,
+      "page": 15,
+      "prompt": "Quel traitement médicamenteux donnez-vous à la patiente d’emblée ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diurétique de l’anse en IV"
+        },
+        {
+          "id": "B",
+          "text": "Dérivé nitré per os"
+        },
+        {
+          "id": "C",
+          "text": "βbloquants d’insuffisance cardiaque"
+        },
+        {
+          "id": "D",
+          "text": "Dobutamine"
+        },
+        {
+          "id": "E",
+          "text": "Inhibiteurs de l’enzyme de conversion"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "E"
+      ],
+      "specialty": "Cardiologie",
+      "lesson": "Insuffisance cardiaque",
+      "caseId": "constantine-2019-10-26-medecine-cas-15"
+    },
+    {
+      "number": 97,
+      "page": 15,
+      "prompt": "Après un séjour de 7 jours à l’hôpital, la patiente est mise sortante. Quels médicaments doivent figurer sur l’ordonnance de sortie ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Inhibiteurs de l’enzyme de conversion"
+        },
+        {
+          "id": "B",
+          "text": "Diurétiques de l’anse per os"
+        },
+        {
+          "id": "C",
+          "text": "βbloquants d’insuffisance cardiaque"
+        },
+        {
+          "id": "D",
+          "text": "Héparine de bas poids moléculaire (HBPM)"
+        },
+        {
+          "id": "E",
+          "text": "Antivitamine K (Sintrom®)"
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "B",
+        "C",
+        "E"
+      ],
+      "specialty": "Cardiologie",
+      "lesson": "Insuffisance cardiaque",
+      "caseId": "constantine-2019-10-26-medecine-cas-15"
+    },
+    {
+      "number": 98,
+      "page": 16,
+      "prompt": "Cette perte de connaissance :",
+      "options": [
+        {
+          "id": "A",
+          "text": "est due à une épilepsie vue la survenue de convulsions et la perte d’urines"
+        },
+        {
+          "id": "B",
+          "text": "est une syncope vraie vue l’absence de prodromes avec installation brutale"
+        },
+        {
+          "id": "C",
+          "text": "ne peut pas correspondre à une syncope vraie vu la durée de plus de 20 secondes"
+        },
+        {
+          "id": "D",
+          "text": "est une syncope vraie et la durée de la perte de connaissance explique les convulsions"
+        },
+        {
+          "id": "E",
+          "text": "est due certainement à une hypoglycémie"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "D"
+      ],
+      "specialty": "Cardiologie",
+      "lesson": "Troubles du rythme et de la conduction",
+      "caseId": "constantine-2019-10-26-medecine-cas-16"
+    },
+    {
+      "number": 99,
+      "page": 16,
+      "prompt": "Quelles sont les anomalies enregistrées sur l’ECG ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Un bloc auriculo-ventriculaire (BAV) du 1er degré intermittent"
+        },
+        {
+          "id": "B",
+          "text": "Un BAV du 2ème degré de type période de Lucianni Wenckebach"
+        },
+        {
+          "id": "C",
+          "text": "Un BAV du 3ème degré intermittent"
+        },
+        {
+          "id": "D",
+          "text": "Un infarctus du myocarde (IDM) de territoire antérieur étendu"
+        },
+        {
+          "id": "E",
+          "text": "Un IDM de territoire inférieur"
+        }
+      ],
+      "correctOptionIds": [
+        "B",
+        "E"
+      ],
+      "specialty": "Cardiologie",
+      "lesson": "Troubles du rythme et de la conduction",
+      "caseId": "constantine-2019-10-26-medecine-cas-16"
+    },
+    {
+      "number": 100,
+      "page": 16,
+      "prompt": "Ce BAV est :",
+      "options": [
+        {
+          "id": "A",
+          "text": "un BAV chronique qui nécessitera un pace maker définitif"
+        },
+        {
+          "id": "B",
+          "text": "un BAV aigu réversible du a un surdosage médicamenteux"
+        },
+        {
+          "id": "C",
+          "text": "un BAV aigu réversible et qui ne devrait laisser aucune séquelle"
+        },
+        {
+          "id": "D",
+          "text": "un BAV dû à une nécrose des voies de conduction"
+        },
+        {
+          "id": "E",
+          "text": "un BAV dû à une dégénérescence de voies de conduction vu l’âge du patient"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "specialty": "Cardiologie",
+      "lesson": "Troubles du rythme et de la conduction",
+      "caseId": "constantine-2019-10-26-medecine-cas-16"
+    }
+  ]
+}
