@@ -6,6 +6,7 @@ import exam2021 from "@/data/residanat/constantine-2021-03.json";
 import exam2022February from "@/data/residanat/constantine-2022-02.json";
 import exam2022December from "@/data/residanat/constantine-2022-12.json";
 import exam2023 from "@/data/residanat/constantine-2023.json";
+import exam2024 from "@/data/residanat/constantine-2024-10.json";
 import { validateQcm, type QcmInput, type QcmOption } from "@/lib/residanat-model";
 
 type SourceExam = {
@@ -38,6 +39,7 @@ const registry: RegisteredExam[] = [
   { exam: exam2022February, reference: "Constantine — 19/02/2022", answerSections: exam2022February.answerSections },
   { exam: exam2022December, reference: "Constantine — 10/12/2022", answerSections: exam2022December.answerSections },
   { exam: exam2023, reference: "Constantine — 28/10/2023", answerSections: exam2023.answerSections },
+  { exam: exam2024, reference: "Constantine — 12/10/2024", answerSections: exam2024.answerSections },
 ];
 
 if (new Set(registry.map(({ exam }) => exam.id)).size !== registry.length ||

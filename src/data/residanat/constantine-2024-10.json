@@ -1,0 +1,4886 @@
+{
+ "id": "constantine-2024-10-12",
+ "title": "Résidanat de médecine — Constantine, 12 octobre 2024",
+ "institution": "Université Salah Boubnider — Constantine 3, Faculté de médecine Pr B. Bensmail",
+ "examDate": "2024-10-12",
+ "sourceUrl": "https://www.ency-education.net/_files/ugd/414868_50609e804d8f48fd96de995ea1a5ed29.pdf?index=true",
+ "sourceSha256": "8d858a829e984aa3b75cf4a5c4153e8943504456970f813e77532bf11b64586e",
+ "pageCount": 22,
+ "questionCount": 150,
+ "answerPages": [
+  21,
+  22
+ ],
+ "answerSections": [
+  {
+   "first": 1,
+   "last": 100,
+   "page": 21
+  },
+  {
+   "first": 101,
+   "last": 150,
+   "page": 22
+  }
+ ],
+ "notes": "XLVIIIe concours d'accès au résidanat de médecine, 12 octobre 2024, 150 questions en 4 heures. Les pages d'énoncés (1 à 20) sont des scans sans couche texte : transcription OCR française avec redressement des pages, puis relecture ligne par ligne des passages dégradés. Les 150 réponses proviennent exclusivement de la couche texte des tableaux « Corrigé Type » des pages 21 et 22, sans justification médicale inventée. Quelques lignes masquées par des bandes sombres du scan ont été reprises par passes OCR multiples et signalées dans transcriptionNote. Le classement en spécialités et en cours est thématique et propre à SB Cards ; il n'est pas un index officiel des PDF.",
+ "questions": [
+  {
+   "number": 1,
+   "page": 1,
+   "prompt": "Les cellules géantes de Langhans proviennent des:",
+   "options": [
+    {
+     "id": "A",
+     "text": "cellules épithélioïdes"
+    },
+    {
+     "id": "B",
+     "text": "histiocytes"
+    },
+    {
+     "id": "C",
+     "text": "lymphocytes"
+    },
+    {
+     "id": "D",
+     "text": "polynucléaires"
+    },
+    {
+     "id": "E",
+     "text": "mastocytes"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 2,
+   "page": 1,
+   "prompt": "La réaction inflammatoire aiguê:",
+   "options": [
+    {
+     "id": "A",
+     "text": "se caractérise par une restitution ad integrum"
+    },
+    {
+     "id": "B",
+     "text": "peut être déclenchée par la présence de complexes antigènes-anticorps"
+    },
+    {
+     "id": "C",
+     "text": "fait intervenir le système du complément"
+    },
+    {
+     "id": "D",
+     "text": "aboutit constamment au développement d' une cicatrice fibreuse"
+    },
+    {
+     "id": "E",
+     "text": "fait intervenir le réseau microcirculatoire"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 3,
+   "page": 1,
+   "prompt": "Les médiateurs humoraux de l'inflammation:",
+   "options": [
+    {
+     "id": "A",
+     "text": "entraînent une congestion active et un œdème inflammatoire"
+    },
+    {
+     "id": "B",
+     "text": "agissent sur le chimiotactisme"
+    },
+    {
+     "id": "C",
+     "text": "agissent sur la perméabilité vasculaire"
+    },
+    {
+     "id": "D",
+     "text": "sont appelés ainsi car ils dépendent des hormories"
+    },
+    {
+     "id": "E",
+     "text": "sont d'origine endogène et exogène"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 4,
+   "page": 1,
+   "prompt": "Le bourgeon charnu se caractérise par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "des dépôts de fibrine"
+    },
+    {
+     "id": "B",
+     "text": "des cellules géantes"
+    },
+    {
+     "id": "C",
+     "text": "de la nécrose"
+    },
+    {
+     "id": "D",
+     "text": "des calcifications"
+    },
+    {
+     "id": "E",
+     "text": "de nombreux capillaires"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 5,
+   "page": 1,
+   "prompt": "L'inflammation tuberculeuse se caractérise par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "des nodules de quelques mm à quelques cm de diamètre macroscopiquement"
+    },
+    {
+     "id": "B",
+     "text": "une congestion"
+    },
+    {
+     "id": "C",
+     "text": "une nécrose suppurée"
+    },
+    {
+     "id": "D",
+     "text": "une organisation périvasculaire"
+    },
+    {
+     "id": "E",
+     "text": "des calcifications"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 6,
+   "page": 1,
+   "prompt": "Quelles sont les caractéristiques du processus tumoral malin?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une multiplication de cellules anormales qui se divisent par mitose"
+    },
+    {
+     "id": "B",
+     "text": "Une dépendance biologique à un organisme qui échappe à tout contrôle"
+    },
+    {
+     "id": "C",
+     "text": "Un caractère expansif et illimité aux dépens du tissu de naissance"
+    },
+    {
+     "id": "D",
+     "text": "Une autonomle partielle ou totale des facteurs régulateurs du renouvellement du tissu"
+    },
+    {
+     "id": "E",
+     "text": "Une origine polycionale de la tumeur"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 7,
+   "page": 2,
+   "prompt": "Quelles sont les caractéristiques macroscopiques évocatrices d'une tumeur maligne?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Remaniements nécrotico-hémorragiques"
+    },
+    {
+     "id": "B",
+     "text": "Contours irréguliers et mal limités"
+    },
+    {
+     "id": "C",
+     "text": "Refoulement des tissus voisins"
+    },
+    {
+     "id": "D",
+     "text": "Enucléation difficile"
+    },
+    {
+     "id": "E",
+     "text": "Bonne limitation avec capsule épaisse"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 8,
+   "page": 2,
+   "prompt": "La formation d'un thrombus dépend de la combinaison de plusieurs facteurs:",
+   "options": [
+    {
+     "id": "A",
+     "text": "facteur pariétal"
+    },
+    {
+     "id": "B",
+     "text": "aspect topographique"
+    },
+    {
+     "id": "C",
+     "text": "altération du flux sanguin"
+    },
+    {
+     "id": "D",
+     "text": "aspect morphologique"
+    },
+    {
+     "id": "E",
+     "text": "modification de la composition sanguine"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 9,
+   "page": 2,
+   "prompt": "Le thrombus mixte est un caillot:",
+   "options": [
+    {
+     "id": "A",
+     "text": "à structure lamellaire"
+    },
+    {
+     "id": "B",
+     "text": "fait de stries de Zahn"
+    },
+    {
+     "id": "C",
+     "text": "le plus souvent volumineux"
+    },
+    {
+     "id": "D",
+     "text": "non adhérent à la paroi vasculaire"
+    },
+    {
+     "id": "E",
+     "text": "qui comporte deux parties"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Anatomie pathologique",
+   "transcriptionNote": "Proposition B : la ligne du scan portait « stries de Ziehl », terme non retrouvé ; la lecture anatomopathologique usuelle est « stries de Zahn ». À vérifier page 2 du PDF."
+  },
+  {
+   "number": 10,
+   "page": 2,
+   "prompt": "L'embolle de gaz endogène:",
+   "options": [
+    {
+     "id": "A",
+     "text": "se manifeste par un syndrome de décompression"
+    },
+    {
+     "id": "B",
+     "text": "esten rapport avec l'introduction accidentelle d'air dans la circulation sanguine"
+    },
+    {
+     "id": "C",
+     "text": "est en rapport avec des modifications brutales de la pression orthostatique"
+    },
+    {
+     "id": "D",
+     "text": "touche les plongeurs sous-marins"
+    },
+    {
+     "id": "E",
+     "text": "est dite maladle des caissons"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 11,
+   "page": 2,
+   "prompt": "La condition sine qua none qui caractérise le carcinome in-situ est:",
+   "options": [
+    {
+     "id": "A",
+     "text": "l'anisocytose"
+    },
+    {
+     "id": "B",
+     "text": "l'anisocaryose"
+    },
+    {
+     "id": "C",
+     "text": "la présence de mitoses atypiques"
+    },
+    {
+     "id": "D",
+     "text": "l'augmentation du nombre de mitoses"
+    },
+    {
+     "id": "E",
+     "text": "l'absence de franchissement de la membrane basale"
+    }
+   ],
+   "correctOptionIds": [
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 12,
+   "page": 2,
+   "prompt": "Le stroma:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est de nature épithéliale"
+    },
+    {
+     "id": "B",
+     "text": "peut contenir un infiltrat inflammatoire lymphocytaire"
+    },
+    {
+     "id": "C",
+     "text": "est avasculaire"
+    },
+    {
+     "id": "D",
+     "text": "assure la nutrition de la tumeur"
+    },
+    {
+     "id": "E",
+     "text": "assure la défense anti-tumorale"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "D",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 13,
+   "page": 2,
+   "prompt": "Quelles tumeurs sont dites embryonnaires blastémateuses?",
+   "options": [
+    {
+     "id": "A",
+     "text": "L'ostéoblastome"
+    },
+    {
+     "id": "B",
+     "text": "Le néphroblastome"
+    },
+    {
+     "id": "C",
+     "text": "Le rétinoblastome"
+    },
+    {
+     "id": "D",
+     "text": "Le chondroblastome"
+    },
+    {
+     "id": "E",
+     "text": "Le rétinoblastome D. Le chondroblastome E. L'hépatoblastome"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 14,
+   "page": 2,
+   "prompt": "Le tératome mature:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est une tumeur blastémateuse"
+    },
+    {
+     "id": "B",
+     "text": "est fréquent au niveau des gonades"
+    },
+    {
+     "id": "C",
+     "text": "est plus fréquent chez les personnes âgées"
+    },
+    {
+     "id": "D",
+     "text": "est une tumeur maligne"
+    },
+    {
+     "id": "E",
+     "text": "peut être mono-tissulaire"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "E"
+   ],
+   "specialty": "Anatomie pathologique"
+  },
+  {
+   "number": 15,
+   "page": 3,
+   "prompt": "Les molécules HLA qui interviennent dans la régulation de l'activité des lymphocytes NK sont:",
+   "options": [
+    {
+     "id": "A",
+     "text": "HLA-Cw"
+    },
+    {
+     "id": "B",
+     "text": "HLA-B"
+    },
+    {
+     "id": "C",
+     "text": "HLA-A"
+    },
+    {
+     "id": "D",
+     "text": "HLA-DR"
+    },
+    {
+     "id": "E",
+     "text": "HLA-DQ"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Immunologie",
+   "transcriptionNote": "Proposition B partiellement masquée sur le scan ; lecture « HLA-B » retenue par cohérence avec la série (HLA-Cw, HLA-A, HLA-DR, HLA-DQ). À vérifier page 3 du PDF."
+  },
+  {
+   "number": 16,
+   "page": 3,
+   "prompt": "Les régulateurs membranaires du système du complément sont:",
+   "options": [
+    {
+     "id": "A",
+     "text": "CD59"
+    },
+    {
+     "id": "B",
+     "text": "FH"
+    },
+    {
+     "id": "C",
+     "text": "CR2"
+    },
+    {
+     "id": "D",
+     "text": "CA4bP"
+    },
+    {
+     "id": "E",
+     "text": "DAF"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "E"
+   ],
+   "specialty": "Immunologie"
+  },
+  {
+   "number": 17,
+   "page": 3,
+   "prompt": "Au cours d'une réaction d'hypersensibilité de type II, les lésions surviennent suite à une:",
+   "options": [
+    {
+     "id": "A",
+     "text": "thrombose causée par l'activation des plaquettes"
+    },
+    {
+     "id": "B",
+     "text": "phagocytose des complexes immuns solubles par les phagocytes"
+    },
+    {
+     "id": "C",
+     "text": "lyse cellulaire complément dépendante"
+    },
+    {
+     "id": "D",
+     "text": "lyse cellulaire par les lymphocytes"
+    },
+    {
+     "id": "E",
+     "text": "lyse cellulaire médiée par les lymphocytes T cytotoxiques"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "D"
+   ],
+   "specialty": "Immunologie"
+  },
+  {
+   "number": 18,
+   "page": 3,
+   "prompt": "Les TH1:",
+   "options": [
+    {
+     "id": "A",
+     "text": "portent les molécules HLA de classe I"
+    },
+    {
+     "id": "B",
+     "text": "portent la molécule CD4"
+    },
+    {
+     "id": "C",
+     "text": "portent la molécule CD8"
+    },
+    {
+     "id": "D",
+     "text": "orientent vers une réponse à médiation cellulaire"
+    },
+    {
+     "id": "E",
+     "text": "orientent vers une réponse en anticorps"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Immunologie"
+  },
+  {
+   "number": 19,
+   "page": 3,
+   "prompt": "Un ADN de structure normale contient:",
+   "options": [
+    {
+     "id": "A",
+     "text": "des bases puriques"
+    },
+    {
+     "id": "B",
+     "text": "des bases pyrimidiques"
+    },
+    {
+     "id": "C",
+     "text": "des nucléosides triphosphates"
+    },
+    {
+     "id": "D",
+     "text": "du ribose ou du désoxyribose"
+    },
+    {
+     "id": "E",
+     "text": "des molécules de pyrophosphates"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B"
+   ],
+   "specialty": "Biologie moléculaire"
+  },
+  {
+   "number": 20,
+   "page": 3,
+   "prompt": "Un gène:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est une séquence d'ADN codant une protéine"
+    },
+    {
+     "id": "B",
+     "text": "eucaryote contient des exons codant la protéine, séparés par des introns non codants"
+    },
+    {
+     "id": "C",
+     "text": "procaryote n'a jamals d'introns"
+    },
+    {
+     "id": "D",
+     "text": "est constitué d'un nombre variable d'exons et d'introns"
+    },
+    {
+     "id": "E",
+     "text": "est formé d'ADN monobrin"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Biologie moléculaire"
+  },
+  {
+   "number": 21,
+   "page": 3,
+   "prompt": "L'AA-ARNt initiateur (formyl-methionine- ARNt) chez les procaryotes:",
+   "options": [
+    {
+     "id": "A",
+     "text": "initle la synthèse des acides nucléiques"
+    },
+    {
+     "id": "B",
+     "text": "démarre la synthèse protéique"
+    },
+    {
+     "id": "C",
+     "text": "facilite l'élongation de la transcription"
+    },
+    {
+     "id": "D",
+     "text": "annonce la terminaison de la transcription"
+    },
+    {
+     "id": "E",
+     "text": "initle la transcription"
+    }
+   ],
+   "correctOptionIds": [
+    "B"
+   ],
+   "specialty": "Biologie moléculaire"
+  },
+  {
+   "number": 22,
+   "page": 3,
+   "prompt": "Dans l'expression des gènes:",
+   "options": [
+    {
+     "id": "A",
+     "text": "les introns sont retrouvés dans l'ARNm mature"
+    },
+    {
+     "id": "B",
+     "text": "les exons sont présents sur les ARN pré-messagers et messagers matures"
+    },
+    {
+     "id": "C",
+     "text": "lors de la traduction, |F1 se fixe au niveau de la région promotrice du gène"
+    },
+    {
+     "id": "D",
+     "text": "la majeure partle du génome nucléaire humain est codante"
+    },
+    {
+     "id": "E",
+     "text": "les deux brins d'ADN sont traduits simultanément"
+    }
+   ],
+   "correctOptionIds": [
+    "B"
+   ],
+   "specialty": "Biologie moléculaire"
+  },
+  {
+   "number": 23,
+   "page": 4,
+   "prompt": "Quelle est anomalle électrophorétique généralement associée à une hyperprotidémle?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Hyperalbuminémie"
+    },
+    {
+     "id": "B",
+     "text": "hyper α2 globulinémie"
+    },
+    {
+     "id": "C",
+     "text": "hyper α1 globulinémie"
+    },
+    {
+     "id": "D",
+     "text": "hyper β globulinémie"
+    },
+    {
+     "id": "E",
+     "text": "Hyper γ globulinémie"
+    }
+   ],
+   "correctOptionIds": [
+    "E"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 24,
+   "page": 4,
+   "prompt": "Quelle est la cause de l'hypocalcémle au cours de l'insuffisance rénale terminale?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une hypoparathyroïdle associée"
+    },
+    {
+     "id": "B",
+     "text": "Une hypomagnésémie"
+    },
+    {
+     "id": "C",
+     "text": "Un défaut d'hydroxylation de la vitamine"
+    },
+    {
+     "id": "D",
+     "text": "Une hyperparathyroïdle associée"
+    },
+    {
+     "id": "E",
+     "text": "Une fuite urinaire du calcium"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 25,
+   "page": 4,
+   "prompt": "La pré-albumine:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est le précurseur de l'albumine"
+    },
+    {
+     "id": "B",
+     "text": "transporte la thyroxine et la vitamine À"
+    },
+    {
+     "id": "C",
+     "text": "est un marqueur de dénutrition plus sensible que l'albumine"
+    },
+    {
+     "id": "D",
+     "text": "possède une durée de vle courte ( 12H)"
+    },
+    {
+     "id": "E",
+     "text": "migre à l'électrophorèse après l'albumine"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "D"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 26,
+   "page": 4,
+   "prompt": "Quelles protéines migrent à l'électrophorèse en zone",
+   "options": [
+    {
+     "id": "A",
+     "text": "L'haptoglobine"
+    },
+    {
+     "id": "B",
+     "text": "L'orosomucoïde"
+    },
+    {
+     "id": "C",
+     "text": "α1-antitrypsine"
+    },
+    {
+     "id": "D",
+     "text": "Les immunoglobulines"
+    },
+    {
+     "id": "E",
+     "text": "La fraction C du complément"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 27,
+   "page": 4,
+   "prompt": "Lors d'une hémolyse intravasculaire, quelles sont les protéines dont la concentration plasmatique est diminuée?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Albumine"
+    },
+    {
+     "id": "B",
+     "text": "Pré-albumine"
+    },
+    {
+     "id": "C",
+     "text": "Orosomucoïde"
+    },
+    {
+     "id": "D",
+     "text": "Transferrine"
+    },
+    {
+     "id": "E",
+     "text": "Haptoglobine"
+    }
+   ],
+   "correctOptionIds": [
+    "E"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 28,
+   "page": 4,
+   "prompt": "Quel signe caractérise l'atteinte glomérulaire précoce chez le diabétique?",
+   "options": [
+    {
+     "id": "A",
+     "text": "La diminution de la clairance à la créatinine"
+    },
+    {
+     "id": "B",
+     "text": "La présence de germes dans les urines"
+    },
+    {
+     "id": "C",
+     "text": "L'hématurie"
+    },
+    {
+     "id": "D",
+     "text": "La micro-albuminurie"
+    },
+    {
+     "id": "E",
+     "text": "L'augmentation des leucocytes/minute"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 29,
+   "page": 4,
+   "prompt": "Le profil électrophorétique du syndrome inflammatoire aigu montre une:",
+   "options": [
+    {
+     "id": "A",
+     "text": "hypoalbuminémle modérée"
+    },
+    {
+     "id": "B",
+     "text": "augmentation des a1 et a2-globulines"
+    },
+    {
+     "id": "C",
+     "text": "diminution des β1-globulines"
+    },
+    {
+     "id": "D",
+     "text": "augmentation polyclonale des y-globulines"
+    },
+    {
+     "id": "E",
+     "text": "augmentation des β2-globulines"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 30,
+   "page": 4,
+   "prompt": "Dans quelle phase de remodelage osseux observe-t-on une différentiation ostéoclastique?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Quiescence"
+    },
+    {
+     "id": "B",
+     "text": "Activation"
+    },
+    {
+     "id": "C",
+     "text": "Résorption"
+    },
+    {
+     "id": "D",
+     "text": "Inversion"
+    },
+    {
+     "id": "E",
+     "text": "Formation"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 31,
+   "page": 5,
+   "prompt": "Le tissu conjonctif spécialisé de l'os est composé:",
+   "options": [
+    {
+     "id": "A",
+     "text": "de collagène de type I"
+    },
+    {
+     "id": "B",
+     "text": "d'hydroxyapatite"
+    },
+    {
+     "id": "C",
+     "text": "de protéines non collagéniques"
+    },
+    {
+     "id": "D",
+     "text": "d'ostéoblastes"
+    },
+    {
+     "id": "E",
+     "text": "d'ostéoclastes"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 32,
+   "page": 5,
+   "prompt": "Une γ-glutamyl transférase sérique élevée associée à un VGM augmenté est évocatrice:",
+   "options": [
+    {
+     "id": "A",
+     "text": "de cholestase"
+    },
+    {
+     "id": "B",
+     "text": "de pancréatite"
+    },
+    {
+     "id": "C",
+     "text": "d'hépatite virale débutante"
+    },
+    {
+     "id": "D",
+     "text": "d'insuffisance hépatique chronique"
+    },
+    {
+     "id": "E",
+     "text": "d'intoxication alcoolique chronique"
+    }
+   ],
+   "correctOptionIds": [
+    "E"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 33,
+   "page": 5,
+   "prompt": "L'hormone choriogonadotrophique:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est secrétée par le corps jaune"
+    },
+    {
+     "id": "B",
+     "text": "sa détection est la base du diagnostic de la grossesse"
+    },
+    {
+     "id": "C",
+     "text": "sa concentration plasmatique augmente régulièrement tout le long de la grossesse"
+    },
+    {
+     "id": "D",
+     "text": "sa concentration plasmatique est généralement déterminée par une méthode immunologique"
+    },
+    {
+     "id": "E",
+     "text": "est constituée de 3 sous-unités alpha, bêta et gamma"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 34,
+   "page": 5,
+   "prompt": "L'absorption intestinale du calcium se fait par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "diffusion facilitée vitamine D dépendante, au pôle apical"
+    },
+    {
+     "id": "B",
+     "text": "transport actif vitamine D dépendant, au pôle apical"
+    },
+    {
+     "id": "C",
+     "text": "transport intracellulaire vitamine D dépendant"
+    },
+    {
+     "id": "D",
+     "text": "transport actif, au pôle basal"
+    },
+    {
+     "id": "E",
+     "text": "diffusion facilitée au pôle basal"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Biochimie"
+  },
+  {
+   "number": 35,
+   "page": 5,
+   "prompt": "L'estomac proximal est:",
+   "options": [
+    {
+     "id": "A",
+     "text": "le siège du tonus de base"
+    },
+    {
+     "id": "B",
+     "text": "le siège du relâchement réceptif"
+    },
+    {
+     "id": "C",
+     "text": "responsable du malaxage des aliments"
+    },
+    {
+     "id": "D",
+     "text": "le siège des cellules de Cajal"
+    },
+    {
+     "id": "E",
+     "text": "responsable du tri de particules"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 36,
+   "page": 5,
+   "prompt": "Les SGLT2 sont:",
+   "options": [
+    {
+     "id": "A",
+     "text": "présents surtout au niveau rénal"
+    },
+    {
+     "id": "B",
+     "text": "présents surtout au niveau intestinal"
+    },
+    {
+     "id": "C",
+     "text": "des symports glucose - sodium"
+    },
+    {
+     "id": "D",
+     "text": "des transporteurs consommateurs d'énergie"
+    },
+    {
+     "id": "E",
+     "text": "des transporteurs utilisés dans le traitement de diabète 2"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 37,
+   "page": 5,
+   "prompt": "Quels enzymes entrainent par dégradation une inactivation des catécholamines?",
+   "options": [
+    {
+     "id": "A",
+     "text": "La dopamine-B hydroxylase"
+    },
+    {
+     "id": "B",
+     "text": "La catechol-O-méthyltransférase"
+    },
+    {
+     "id": "C",
+     "text": "Une glutaminase"
+    },
+    {
+     "id": "D",
+     "text": "La DOPA décarboxylase"
+    },
+    {
+     "id": "E",
+     "text": "La monoamine oxydase"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "E"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 38,
+   "page": 5,
+   "prompt": "Après une section de l'hémi-moelle gauche et en se basant sur l'organisation des voies ascendantes de la somesthésie, on prévoit au-dessous de la section une perte:",
+   "options": [
+    {
+     "id": "A",
+     "text": "du tact fin et de la sensibilité douloureuse à gauche"
+    },
+    {
+     "id": "B",
+     "text": "du tact fin et de la sensibilité proprioceptive à droite"
+    },
+    {
+     "id": "C",
+     "text": "de la sensibilité thermique et douloureuse à droite"
+    },
+    {
+     "id": "D",
+     "text": "de la sensibilité thermique et vibratoire bilatérale"
+    },
+    {
+     "id": "E",
+     "text": "de la sensibilité tactile fine et proprioceptive à gauche"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "E"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 39,
+   "page": 6,
+   "prompt": "À propos du réflexe H de Hoffman:",
+   "options": [
+    {
+     "id": "A",
+     "text": "il s'obtient après stimulation du nerf tibial au niveau du creux poplité"
+    },
+    {
+     "id": "B",
+     "text": "il fait intervenir des fibres motrices en provenance de récepteurs fusoriaux"
+    },
+    {
+     "id": "C",
+     "text": "son centre se situe au niveau du tronc cérébral"
+    },
+    {
+     "id": "D",
+     "text": "il peut être perturbé au cours des polyneuropathies"
+    },
+    {
+     "id": "E",
+     "text": "le versant afférent est représenté par les fibres sensitives du groupe I"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 40,
+   "page": 6,
+   "prompt": "L'interneurone de RENSHAW",
+   "options": [
+    {
+     "id": "A",
+     "text": "exerce une action post synaptique sur le motoneurone alpha"
+    },
+    {
+     "id": "B",
+     "text": "potentialise la synapse neuromusculaire du muscle agoniste"
+    },
+    {
+     "id": "C",
+     "text": "diminue la fréquence de décharge du motoneurone alpha"
+    },
+    {
+     "id": "D",
+     "text": "exerce une action excitatrice directe sur le motoneurone alpha agoniste"
+    },
+    {
+     "id": "E",
+     "text": "a un effet de potentialisation à long terme sur la fibre afférente"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 41,
+   "page": 6,
+   "prompt": "Sur un tracé spirométrique, à quel niveau ventilatoire se situe le point d'équilibre entre les forces de rétraction pulmonaire et d'expansion thoracique?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Au niveau de la capacité vitale"
+    },
+    {
+     "id": "B",
+     "text": "Au niveau du volume de réserve inspiratoire"
+    },
+    {
+     "id": "C",
+     "text": "Au niveau de la capacité résiduelle fonctionnelle"
+    },
+    {
+     "id": "D",
+     "text": "Au niveau de la capacité pulmonaire totale"
+    },
+    {
+     "id": "E",
+     "text": "Au niveau du volume résiduel"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 42,
+   "page": 6,
+   "prompt": "Lors d'une révolution cardiaque, pendant la phase de contraction isovolumétrique:",
+   "options": [
+    {
+     "id": "A",
+     "text": "le ventricule se contracte à volume inconstant"
+    },
+    {
+     "id": "B",
+     "text": "la pression intraventriculaire diminue mais reste inférieure à la pression aortique"
+    },
+    {
+     "id": "C",
+     "text": "le volume ventriculaire atteint son niveau minimal"
+    },
+    {
+     "id": "D",
+     "text": "la pression aortique est supérieure à la pression intraventriculaire"
+    },
+    {
+     "id": "E",
+     "text": "les valves sigmoïdes sont ouvertes"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 43,
+   "page": 6,
+   "prompt": "Lors d'un exercice musculaire dynamique, on observe une:",
+   "options": [
+    {
+     "id": "A",
+     "text": "déviation de la CDO vers la droite"
+    },
+    {
+     "id": "B",
+     "text": "diminution de la précharge"
+    },
+    {
+     "id": "C",
+     "text": "diminution de l'affinité de l''hémoglobine pour l'oxygène au niveau tissulaire"
+    },
+    {
+     "id": "D",
+     "text": "augmentation de la P50"
+    },
+    {
+     "id": "E",
+     "text": "augmentation du temps de transit des globules rouges"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 44,
+   "page": 6,
+   "prompt": "La mesure de la capacité de transfert nécessite l'utilisation du monoxyde de carbone:",
+   "options": [
+    {
+     "id": "A",
+     "text": "sa solubilité est 25 fois supérieure à celle de l'oxygène"
+    },
+    {
+     "id": "B",
+     "text": "sa pression alvéolaire est nulle"
+    },
+    {
+     "id": "C",
+     "text": "il suit le même trajet que le CO2"
+    },
+    {
+     "id": "D",
+     "text": "il est absent au niveau capillaire"
+    },
+    {
+     "id": "E",
+     "text": "son poids moléculaire est très faible"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 45,
+   "page": 6,
+   "prompt": "La vasoconstriction hypoxique pulmonaire est:",
+   "options": [
+    {
+     "id": "A",
+     "text": "à l'origine d'une déviation de la perfusion vers les zones mal ventilées"
+    },
+    {
+     "id": "B",
+     "text": "observée dans les petites artérioles dont le diamètre est inférieur à 300 µm"
+    },
+    {
+     "id": "C",
+     "text": "stimulée par une pression alvéolaire en O; inférieure à 60 mmHg"
+    },
+    {
+     "id": "D",
+     "text": "un phénomène non spécifique au poumon"
+    },
+    {
+     "id": "E",
+     "text": "à l'origine d'une déviation de la perfusion vers les zones bien ventilées"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "E"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 46,
+   "page": 6,
+   "prompt": "L'adaptation cardiovasculaire lors de l'exercice musculaire se fait par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "augmentation de l'inotropisme"
+    },
+    {
+     "id": "B",
+     "text": "stimulation sympathique"
+    },
+    {
+     "id": "C",
+     "text": "augmentation de la post-charge"
+    },
+    {
+     "id": "D",
+     "text": "redistribution du sang à tous les organes"
+    },
+    {
+     "id": "E",
+     "text": "stimulation parasympathique"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 47,
+   "page": 7,
+   "prompt": "Les chémorécepteurs carotidiens et aortiques sont:",
+   "options": [
+    {
+     "id": "A",
+     "text": "sensibles à des chutes profondes des pressions sanguines"
+    },
+    {
+     "id": "B",
+     "text": "activés par la vasopressine"
+    },
+    {
+     "id": "C",
+     "text": "sensibles à l'hypoxle pe et"
+    },
+    {
+     "id": "D",
+     "text": "rré eptide-Tatrivrétique auriculaire"
+    },
+    {
+     "id": "E",
+     "text": "situés entre les cellules myocardiques"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 48,
+   "page": 7,
+   "prompt": "Le facteur atrial natriurétique:",
+   "options": [
+    {
+     "id": "A",
+     "text": "‘est un‘püïssant vasoconstricteur"
+    },
+    {
+     "id": "B",
+     "text": "diminue l'activité de la rénine"
+    },
+    {
+     "id": "C",
+     "text": "est secrété par le foie"
+    },
+    {
+     "id": "D",
+     "text": "agit sur le rein et le système cardiovasculaire"
+    },
+    {
+     "id": "E",
+     "text": "augmente la pression artérielle"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "D"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 49,
+   "page": 7,
+   "prompt": "Au cours de l'exercice musculaire:",
+   "options": [
+    {
+     "id": "A",
+     "text": "la précharge diminue considérablement"
+    },
+    {
+     "id": "B",
+     "text": "la fréquence cardiaque reste stable"
+    },
+    {
+     "id": "C",
+     "text": "le volume d'éjection systolique augmente"
+    },
+    {
+     "id": "D",
+     "text": "le débit cardiaque reste constant"
+    },
+    {
+     "id": "E",
+     "text": "la post-charge diminue"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "E"
+   ],
+   "specialty": "Physiologie"
+  },
+  {
+   "number": 50,
+   "page": 7,
+   "prompt": "La régulation de la respiration permet d'ajuster:",
+   "options": [
+    {
+     "id": "A",
+     "text": "la ventilation pour maintenir la fréquence respiratoire stable"
+    },
+    {
+     "id": "B",
+     "text": "les échanges alvéolo-capillaires pour maintenir la diffusion de l'O2"
+    },
+    {
+     "id": "C",
+     "text": "l'affinité de l'hémoglobine pour l'O2"
+    },
+    {
+     "id": "D",
+     "text": "la sensibilité des chémorécepteurs au CO2"
+    },
+    {
+     "id": "E",
+     "text": "la ventilation pour maintenir les gaz du sang dans d'étroites limites"
+    }
+   ],
+   "correctOptionIds": [
+    "E"
+   ],
+   "specialty": "Physiologie",
+   "transcriptionNote": "Proposition C masquée par une bande sombre du scan ; lecture partielle et convergente « l'affinité de l'hémoglobine pour l'O2 » sur plusieurs passes OCR. À vérifier page 7 du PDF."
+  },
+  {
+   "number": 51,
+   "page": 7,
+   "prompt": "Quels types de bloc auriculo-ventriculaire (BAV) sont de siège infranodal?",
+   "options": [
+    {
+     "id": "A",
+     "text": "BAV du 1er degré"
+    },
+    {
+     "id": "B",
+     "text": "BAV du 2e degré Mobitz 1 ou périodes de Luciani-Wenckebach"
+    },
+    {
+     "id": "C",
+     "text": "BAV du 2e degré Mobitz 2 ou blocage complet intermittent"
+    },
+    {
+     "id": "D",
+     "text": "BAV du 3e degré ou complet permanent avec dissociation complète auriculo-ventriculaire"
+    },
+    {
+     "id": "E",
+     "text": "Bloc de branche gauche"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "D"
+   ],
+   "specialty": "Cardiologie"
+  },
+  {
+   "number": 52,
+   "page": 7,
+   "prompt": "Quelle cardiopathle nécessite une prévention de l'endocardite infectieuse en cas de geste septique?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une cardiopathle ischémique"
+    },
+    {
+     "id": "B",
+     "text": "Une cardiopathle congénitale cyanogène non opérée"
+    },
+    {
+     "id": "C",
+     "text": "Une insuffisance mitrale"
+    },
+    {
+     "id": "D",
+     "text": "Un rétrécissement mitral"
+    },
+    {
+     "id": "E",
+     "text": "Un rétrécissement aortique"
+    }
+   ],
+   "correctOptionIds": [
+    "B"
+   ],
+   "specialty": "Cardiologie"
+  },
+  {
+   "number": 53,
+   "page": 7,
+   "prompt": "Lors d'un rétrécissement aortique serré (RAO):",
+   "options": [
+    {
+     "id": "A",
+     "text": "On peut retrouver un angor et des syncopes d'effort"
+    },
+    {
+     "id": "B",
+     "text": "il existe un angor et des syncopes de repos"
+    },
+    {
+     "id": "C",
+     "text": "on peut retrouver une abolition du B2 aortique"
+    },
+    {
+     "id": "D",
+     "text": "il existe un éclat du B2 aortique"
+    },
+    {
+     "id": "E",
+     "text": "il peut rester longtemps asymptomatique"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "E"
+   ],
+   "specialty": "Cardiologie"
+  },
+  {
+   "number": 54,
+   "page": 7,
+   "prompt": "Quels sont les examens à réaliser en 1re intention en présence d'un tableau d'insuffisance cardiaque chronique?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un dosage du BNP et NT- proBNP"
+    },
+    {
+     "id": "B",
+     "text": "Un cathétérisme cardiaque droit"
+    },
+    {
+     "id": "C",
+     "text": "Un électrocardiogramme avec une échocardiographie"
+    },
+    {
+     "id": "D",
+     "text": "Un dosage des hormones thyroïdiennes et de la ferritinémie"
+    },
+    {
+     "id": "E",
+     "text": "Un téléthorax de face"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Cardiologie"
+  },
+  {
+   "number": 55,
+   "page": 8,
+   "prompt": "Concernant les tuberculoses extra-pulmonaires:",
+   "options": [
+    {
+     "id": "A",
+     "text": "elles représentent 70% de l'ensemble des cas de tuberculose en Algérie"
+    },
+    {
+     "id": "B",
+     "text": "une élévation du taux de mortalité a été observée au cours des dernières années"
+    },
+    {
+     "id": "C",
+     "text": "la tuberculose pleurale est la localisation la plus fréquente"
+    },
+    {
+     "id": "D",
+     "text": "la recherche de BK dans les prélèvements est très souvent positive à l'examen direct"
+    },
+    {
+     "id": "E",
+     "text": "elles sont contagieuses"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Infectiologie",
+   "transcriptionNote": "Propositions C à E reprises de lignes partiellement masquées par une bande sombre du scan ; lecture convergente sur plusieurs passes OCR. À vérifier page 8 du PDF."
+  },
+  {
+   "number": 56,
+   "page": 8,
+   "prompt": "Quelles sont les complications possibles lors d'une insuffisance respiratoire chronique?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Poussée aigüe d'insuffisance respiratoire et/ou d'insuffisance cardiaque"
+    },
+    {
+     "id": "B",
+     "text": "Pleurésie"
+    },
+    {
+     "id": "C",
+     "text": "Cœur pulmonaire chronique"
+    },
+    {
+     "id": "D",
+     "text": "Infections nosocomiales"
+    },
+    {
+     "id": "E",
+     "text": "Accidents thromboemboliques"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Infectiologie"
+  },
+  {
+   "number": 57,
+   "page": 8,
+   "prompt": "Les complications de la fièvre typhoide:",
+   "options": [
+    {
+     "id": "A",
+     "text": "ne sont jamais inaugurales du tableau clinique"
+    },
+    {
+     "id": "B",
+     "text": "sont souvent l'apanage du troisième septénaire"
+    },
+    {
+     "id": "C",
+     "text": "sont exclusivement d'origine toxinique"
+    },
+    {
+     "id": "D",
+     "text": "sont essentiellement digestives, cardiaques et neurologiques"
+    },
+    {
+     "id": "E",
+     "text": "sont traitées de façon symptomatique"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Infectiologie"
+  },
+  {
+   "number": 58,
+   "page": 8,
+   "prompt": "Le traitement du choléra, dans sa forme commune, fait appel à:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une bi-antibiothéraple associée à un schéma de perfusion simple"
+    },
+    {
+     "id": "B",
+     "text": "une réhydratation compensant les pertes liquidiennes en fonction de la perte pondérale"
+    },
+    {
+     "id": "C",
+     "text": "une mono-antibiothéraple associée au traitement symptomatique"
+    },
+    {
+     "id": "D",
+     "text": "un isolement strict des patients"
+    },
+    {
+     "id": "E",
+     "text": "des mesures d'hygiène rigoureuses individuelles, collectives et environnementales"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Infectiologie"
+  },
+  {
+   "number": 59,
+   "page": 8,
+   "prompt": "Quelles molécules peuvent être utilisées en première intention pour le traitement d'un accès non compliqué à Plasmodium falciparum?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Chloroquine"
+    },
+    {
+     "id": "B",
+     "text": "Quinine per"
+    },
+    {
+     "id": "C",
+     "text": "Artéméther-luméfantrine"
+    },
+    {
+     "id": "D",
+     "text": "Atovaquone-proguanil"
+    },
+    {
+     "id": "E",
+     "text": "Méfloquine"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Infectiologie"
+  },
+  {
+   "number": 60,
+   "page": 8,
+   "prompt": "Les méningites purulentes:",
+   "options": [
+    {
+     "id": "A",
+     "text": "sont l'association d'un syndrome méningé fébrile avec un liquide cérébrospinal purulent (PNN altérés)"
+    },
+    {
+     "id": "B",
+     "text": "sont le plus souvent d'origine bactérienne"
+    },
+    {
+     "id": "C",
+     "text": "peuvent être d'évolution aigüe ou subaigüe"
+    },
+    {
+     "id": "D",
+     "text": "sont l'apanage des adultes"
+    },
+    {
+     "id": "E",
+     "text": "sont traitées exclusivement par des antibiotiques"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Infectiologie"
+  },
+  {
+   "number": 61,
+   "page": 8,
+   "prompt": "Quelles thérapeutiques peuvent être proposées dans le rachitisme carentiel de l'enfant?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Supplémentation calcique orale"
+    },
+    {
+     "id": "B",
+     "text": "Charge calcique intraveineuse"
+    },
+    {
+     "id": "C",
+     "text": "Administration IM de vitamine"
+    },
+    {
+     "id": "D",
+     "text": "Administration orale de vitamine"
+    },
+    {
+     "id": "E",
+     "text": "Supplémentation orale en phosphore"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Pédiatrie",
+   "transcriptionNote": "Ligne A masquée par une bande sombre du scan ; reprise d'une passe OCR sur page redressée. À vérifier page 8 du PDF."
+  },
+  {
+   "number": 62,
+   "page": 8,
+   "prompt": "La maladle cœliaque de l'enfant:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est une maladle auto-immune"
+    },
+    {
+     "id": "B",
+     "text": "est une maladle génétique de transmission mendélienne"
+    },
+    {
+     "id": "C",
+     "text": "peut être associée à un déficit en IgA"
+    },
+    {
+     "id": "D",
+     "text": "peut être asymptomatique"
+    },
+    {
+     "id": "E",
+     "text": "peut toucher le nouveau-né"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Pédiatrie"
+  },
+  {
+   "number": 63,
+   "page": 9,
+   "prompt": "Le régime d'exclusion du gluten:",
+   "options": [
+    {
+     "id": "A",
+     "text": "doit être poursuivi à vie"
+    },
+    {
+     "id": "B",
+     "text": "peut être allégé à l'adolescence"
+    },
+    {
+     "id": "C",
+     "text": "diminue le risque de lymphomes digestifs"
+    },
+    {
+     "id": "D",
+     "text": "diminue le risque de maladies auto-immunes associées à la maladle cœliaque"
+    },
+    {
+     "id": "E",
+     "text": "permet la guérison de la maladle cœliaque"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Pédiatrie"
+  },
+  {
+   "number": 64,
+   "page": 9,
+   "prompt": "Quels sont les signes compatibles avec une déshydratation extracellulaire du nourrisson?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Les plis cutanés de déshydratation"
+    },
+    {
+     "id": "B",
+     "text": "La dépression de la fontanelle antérieure"
+    },
+    {
+     "id": "C",
+     "text": "Les yeux cernés"
+    },
+    {
+     "id": "D",
+     "text": "La sécheresse des muqueuses"
+    },
+    {
+     "id": "E",
+     "text": "L'hyperthermie"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Pédiatrie"
+  },
+  {
+   "number": 65,
+   "page": 9,
+   "prompt": "La prédisposition du nouveau-né à faire un ictère est expliquée par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une durée de vle plus courte des globules rouges"
+    },
+    {
+     "id": "B",
+     "text": "l'immaturité hépatique"
+    },
+    {
+     "id": "C",
+     "text": "l'immaturité rénale"
+    },
+    {
+     "id": "D",
+     "text": "l'absence de flore colique qui transforme la bilirubine en stercobiline et mobiline"
+    },
+    {
+     "id": "E",
+     "text": "la tendance à l'hypocoagulation des nouveau-nés"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Pédiatrie"
+  },
+  {
+   "number": 66,
+   "page": 9,
+   "prompt": "Quels diagnostics sont à évoquer devant une grosse rate chez l'enfant?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Un kala-azar"
+    },
+    {
+     "id": "B",
+     "text": "Une béta thalassémle majeure"
+    },
+    {
+     "id": "C",
+     "text": "Une anémle ferriprive"
+    },
+    {
+     "id": "D",
+     "text": "Une septicémie"
+    },
+    {
+     "id": "E",
+     "text": "Une drépanocytose"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B"
+   ],
+   "specialty": "Pédiatrie",
+   "transcriptionNote": "Proposition D très dégradée sur le scan ; seul le terme « septicémie » était lisible de façon convergente. À vérifier page 9 du PDF."
+  },
+  {
+   "number": 67,
+   "page": 9,
+   "prompt": "Quelles sont les contre-indications à la vaccination chez l'enfant?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Nouveau-né de mère atteinte d'une hépatite"
+    },
+    {
+     "id": "B",
+     "text": "Diabète de type 1"
+    },
+    {
+     "id": "C",
+     "text": "Cirrhose"
+    },
+    {
+     "id": "D",
+     "text": "Hypersensibilité"
+    },
+    {
+     "id": "E",
+     "text": "Déficit immunitaire congénital"
+    }
+   ],
+   "correctOptionIds": [
+    "D",
+    "E"
+   ],
+   "specialty": "Pédiatrie"
+  },
+  {
+   "number": 68,
+   "page": 9,
+   "prompt": "L'état de mal épileptique larvé:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est l'évolution habituelle d'un état de mal généralisé tonico-clonique franc, non traité"
+    },
+    {
+     "id": "B",
+     "text": "se caractérise par une activité motrice tonique et/ou clonique continue ou intermittente"
+    },
+    {
+     "id": "C",
+     "text": "se définit par une crise dont les manifestations se prolongent au-delà de 5 minutes"
+    },
+    {
+     "id": "D",
+     "text": "est de diagnostic facile"
+    },
+    {
+     "id": "E",
+     "text": "a un mauvais pronostic"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "E"
+   ],
+   "specialty": "Neurologie"
+  },
+  {
+   "number": 69,
+   "page": 9,
+   "prompt": "L'épilepsle myoclonique juvénile:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est une épilepsle généralisée idiopathique"
+    },
+    {
+     "id": "B",
+     "text": "est une épilepsle généralisée structurelle"
+    },
+    {
+     "id": "C",
+     "text": "débute dans l'enfance"
+    },
+    {
+     "id": "D",
+     "text": "Peut s'associer à une absence typique et/ou des crises tonico-cloniques généralisées"
+    },
+    {
+     "id": "E",
+     "text": "son traitement est basé sur la carbamazépine"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Neurologie",
+   "transcriptionNote": "Lettre D illisible sur le scan ; texte repris d'une passe OCR sur page redressée. À vérifier page 9 du PDF."
+  },
+  {
+   "number": 70,
+   "page": 9,
+   "prompt": "Au cours de la migraine sans aura, la céphalée:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est typiquement bilatérale"
+    },
+    {
+     "id": "B",
+     "text": "est de caractère pulsatile"
+    },
+    {
+     "id": "C",
+     "text": "est accompagnée par des nausées et des vomissements"
+    },
+    {
+     "id": "D",
+     "text": "est précédée par des signes neurologiques focaux et transitoires"
+    },
+    {
+     "id": "E",
+     "text": "n'est pas aggravée par les efforts physiques de routine"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C"
+   ],
+   "specialty": "Neurologie"
+  },
+  {
+   "number": 71,
+   "page": 10,
+   "prompt": "Quels sont les signes neurologiques d'une aura migraineuse?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Des signes visuels bilatéraux à type de scotomes scintillants"
+    },
+    {
+     "id": "B",
+     "text": "Une aphasie"
+    },
+    {
+     "id": "C",
+     "text": "Un tremblement de repos"
+    },
+    {
+     "id": "D",
+     "text": "Des signes sensitifs unilatéraux"
+    },
+    {
+     "id": "E",
+     "text": "Un ptosis transitoire"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Neurologie",
+   "transcriptionNote": "Proposition E partiellement masquée ; lecture « Un ptosis transitoire ». À vérifier page 10 du PDF."
+  },
+  {
+   "number": 72,
+   "page": 10,
+   "prompt": "Dans la maladle de Parkinson, le tremblement de repos:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est un signe obligatoire pour le diagnostic"
+    },
+    {
+     "id": "B",
+     "text": "est associé à un tremblement d'action"
+    },
+    {
+     "id": "C",
+     "text": "répond aux anticholinergiques"
+    },
+    {
+     "id": "D",
+     "text": "est aggravé par le calcul mental"
+    },
+    {
+     "id": "E",
+     "text": "disparait au sommeil"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Neurologie"
+  },
+  {
+   "number": 73,
+   "page": 10,
+   "prompt": "Quelles maladies posent le diagnostic différentiel avec la maladle de Parkinson?",
+   "options": [
+    {
+     "id": "A",
+     "text": "La maladle de Wilson"
+    },
+    {
+     "id": "B",
+     "text": "L'atrophle multisystématisée"
+    },
+    {
+     "id": "C",
+     "text": "La paralysle supranucléaire progressive"
+    },
+    {
+     "id": "D",
+     "text": "La sclérose en plaque"
+    },
+    {
+     "id": "E",
+     "text": "La myasthénle auto-immune"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Neurologie"
+  },
+  {
+   "number": 74,
+   "page": 10,
+   "prompt": "Quelles sont les manifestations habituelles du myélome multiple?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Douleurs osseuses"
+    },
+    {
+     "id": "B",
+     "text": "Neutropénle sévère"
+    },
+    {
+     "id": "C",
+     "text": "Hypocalcémie"
+    },
+    {
+     "id": "D",
+     "text": "Pic monoclonal à l'électrophorèse des protéines sériques"
+    },
+    {
+     "id": "E",
+     "text": "Fibrose médullaire"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Hématologie"
+  },
+  {
+   "number": 75,
+   "page": 10,
+   "prompt": "Au diagnostic d'une anémle de Biermer typique, on observe:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une thrombocytose"
+    },
+    {
+     "id": "B",
+     "text": "une macrocytose"
+    },
+    {
+     "id": "C",
+     "text": "un taux de réticulocytes élevé"
+    },
+    {
+     "id": "D",
+     "text": "des polynucléaires neutrophiles hypersegmentés"
+    },
+    {
+     "id": "E",
+     "text": "un taux de vitamine B12 bas"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "D",
+    "E"
+   ],
+   "specialty": "Hématologie"
+  },
+  {
+   "number": 76,
+   "page": 10,
+   "prompt": "Dans quelles situations peut-on observer une thrombocytose?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une anémle ferriprive"
+    },
+    {
+     "id": "B",
+     "text": "Une leucémle aigüe"
+    },
+    {
+     "id": "C",
+     "text": "Une anémle par carence en vitamine B12"
+    },
+    {
+     "id": "D",
+     "text": "Un traitement par les agonistes de la thrombopoïétine"
+    },
+    {
+     "id": "E",
+     "text": "Après splénectomie"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D",
+    "E"
+   ],
+   "specialty": "Hématologie"
+  },
+  {
+   "number": 77,
+   "page": 10,
+   "prompt": "Le diagnostic étiologique d'un eczéma de contact nécessite:",
+   "options": [
+    {
+     "id": "A",
+     "text": "l'identification de la topographle initiale"
+    },
+    {
+     "id": "B",
+     "text": "la recherche des circonstances de déclenchement"
+    },
+    {
+     "id": "C",
+     "text": "l'analyse de la chronologle des poussées au cours du temps"
+    },
+    {
+     "id": "D",
+     "text": "la réalisation de prick-tests"
+    },
+    {
+     "id": "E",
+     "text": "la réalisation d'un examen anatomopathologique des lésions"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Dermatologie"
+  },
+  {
+   "number": 78,
+   "page": 10,
+   "prompt": "Habituellement, le psoriasis peut être induit ou aggravé par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "les traumatismes psychiques"
+    },
+    {
+     "id": "B",
+     "text": "les traumatismes physiques"
+    },
+    {
+     "id": "C",
+     "text": "l'exposition solaire"
+    },
+    {
+     "id": "D",
+     "text": "les infections virales ou bactériennes"
+    },
+    {
+     "id": "E",
+     "text": "l'application de goudrons"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Dermatologie"
+  },
+  {
+   "number": 79,
+   "page": 11,
+   "prompt": "Sur le plan clinique, le psoriasis peut se manifester par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "des plaques alopéciques glabres du cuir chevelu"
+    },
+    {
+     "id": "B",
+     "text": "une atteinte érythémato-squameuse de la muqueuse buccale"
+    },
+    {
+     "id": "C",
+     "text": "une kératodermle palmo-plantaire"
+    },
+    {
+     "id": "D",
+     "text": "une atteinte isolée des plis"
+    },
+    {
+     "id": "E",
+     "text": "une pustulose folliculaire généralisée"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "D"
+   ],
+   "specialty": "Dermatologie"
+  },
+  {
+   "number": 80,
+   "page": 11,
+   "prompt": "Le chancre syphilitique se caractérise par une exulçération:",
+   "options": [
+    {
+     "id": "A",
+     "text": "arrondle ou ovalaire de 5 à 15 mm de diamètre"
+    },
+    {
+     "id": "B",
+     "text": "à bords déchiquetés et à fond purulent"
+    },
+    {
+     "id": "C",
+     "text": "à base indurée"
+    },
+    {
+     "id": "D",
+     "text": "douloureuse spontanément et au toucher"
+    },
+    {
+     "id": "E",
+     "text": "laissant une cicatrice dystrophique indélébile"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Dermatologie"
+  },
+  {
+   "number": 81,
+   "page": 11,
+   "prompt": "Au cours de la cirrhose, les signes cliniques d'insuffisance hépatocellulaire sont:",
+   "options": [
+    {
+     "id": "A",
+     "text": "l'hépatomégalie"
+    },
+    {
+     "id": "B",
+     "text": "les angiomes stellaires"
+    },
+    {
+     "id": "C",
+     "text": "la circulation veineuse collatérale"
+    },
+    {
+     "id": "D",
+     "text": "l'érythrose palmaire"
+    },
+    {
+     "id": "E",
+     "text": "l'ictère"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "D",
+    "E"
+   ],
+   "specialty": "Hépato-gastro-entérologie"
+  },
+  {
+   "number": 82,
+   "page": 11,
+   "prompt": "Devant un ulcère bulbaire hémorragique, quels facteurs endoscopiques prédisposent à une récidive hémorragique à court terme?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Taille de l'ulcère supérieure à 2 cm"
+    },
+    {
+     "id": "B",
+     "text": "Vaisseau visible"
+    },
+    {
+     "id": "C",
+     "text": "Kissing ulcère (ulcère double antérieur et postérieur)"
+    },
+    {
+     "id": "D",
+     "text": "Ulcère rond"
+    },
+    {
+     "id": "E",
+     "text": "Ulcère à fond blanchâtre"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Hépato-gastro-entérologie"
+  },
+  {
+   "number": 83,
+   "page": 11,
+   "prompt": "La perforation d'un ulcère duodénal:",
+   "options": [
+    {
+     "id": "A",
+     "text": "touche le plus souvent la femme"
+    },
+    {
+     "id": "B",
+     "text": "peut inaugurer la maladle uicéreuse"
+    },
+    {
+     "id": "C",
+     "text": "donne une péritonite chimique dans les premières heures"
+    },
+    {
+     "id": "D",
+     "text": "est souvent traitée par la méthode de Taylor"
+    },
+    {
+     "id": "E",
+     "text": "siège le plus souvent au niveau de la face antérieure du bulbe"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "E"
+   ],
+   "specialty": "Hépato-gastro-entérologie"
+  },
+  {
+   "number": 84,
+   "page": 11,
+   "prompt": "Quels sont les facteurs de risque du glaucome primitif à angle ouvert?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Lamyopie"
+    },
+    {
+     "id": "B",
+     "text": "L'hypermétropie"
+    },
+    {
+     "id": "C",
+     "text": "Le groupe racial africain"
+    },
+    {
+     "id": "D",
+     "text": "L'iris clair"
+    },
+    {
+     "id": "E",
+     "text": "L'âge supérieur à 40 ans"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "E"
+   ],
+   "specialty": "Ophtalmologie"
+  },
+  {
+   "number": 85,
+   "page": 11,
+   "prompt": "Quels examens complémentaires réaliser en cas de giaucome chronique à angle ouvert?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Les champs visuels"
+    },
+    {
+     "id": "B",
+     "text": "L'échographle en mode"
+    },
+    {
+     "id": "C",
+     "text": "La pachymétrle coméenne"
+    },
+    {
+     "id": "D",
+     "text": "L'OCT papillaire"
+    },
+    {
+     "id": "E",
+     "text": "L'angiographle rétinienne à la fluorescéine"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Ophtalmologie"
+  },
+  {
+   "number": 86,
+   "page": 11,
+   "prompt": "La rigidité cadavérique:",
+   "options": [
+    {
+     "id": "A",
+     "text": "se caractérise par un durcissement musculaire avec une perte de flexibilité des articulations"
+    },
+    {
+     "id": "B",
+     "text": "est liée à l'arrêt de synthèse de l'ATP après la mort"
+    },
+    {
+     "id": "C",
+     "text": "débute entre la 2°\" et la 8°\"° heure"
+    },
+    {
+     "id": "D",
+     "text": "suit une marche ascendante de bas en haut"
+    },
+    {
+     "id": "E",
+     "text": "prédomine sur les extenseurs des membres supérieurs et les fléchisseurs des membres inférieurs"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Médecine légale"
+  },
+  {
+   "number": 87,
+   "page": 12,
+   "prompt": "La responsabilité civile est engagée, lorsqu'il y a:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une relation de cause à effet entre un dommage et une faute"
+    },
+    {
+     "id": "B",
+     "text": "nan-assistance à une personne en danger"
+    },
+    {
+     "id": "C",
+     "text": "une fa"
+    },
+    {
+     "id": "D",
+     "text": "une faction loi"
+    },
+    {
+     "id": "E",
+     "text": "undom n! age Dans les étides tas-témoins, les témoins doivent être: A. comparables avec les cas sauf en ce qui concerne la maladle B. comparables avec les cas sauf en ce qui concerne l'exposition C. différerits sur tous les plans des cas D. issus de la même population d'où sont issus les cas E. égal forcément au nombre des cas"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "E"
+   ],
+   "specialty": "Médecine légale"
+  },
+  {
+   "number": 88,
+   "page": 12,
+   "prompt": "Dans les études cas-témoins, les témoins doivent être:",
+   "options": [
+    {
+     "id": "A",
+     "text": "comparables avec les cas sauf en ce qui concerne la maladie"
+    },
+    {
+     "id": "B",
+     "text": "comparables avec les cas sauf en ce qui concerne l'exposition"
+    },
+    {
+     "id": "C",
+     "text": "différents sur tous les plans des cas"
+    },
+    {
+     "id": "D",
+     "text": "issus de la même population d'où sont issus les cas"
+    },
+    {
+     "id": "E",
+     "text": "égal forcément au nombre des cas"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Santé publique",
+   "transcriptionNote": "Numéro de question absent du scan ; position déduite de la grille et de l'ordre des énoncés."
+  },
+  {
+   "number": 89,
+   "page": 12,
+   "prompt": "Les indicateurs démographiques sont représentés par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "l'incidence"
+    },
+    {
+     "id": "B",
+     "text": "la fécondité"
+    },
+    {
+     "id": "C",
+     "text": "l'espérance de vle à la naissance"
+    },
+    {
+     "id": "D",
+     "text": "la prévalence"
+    },
+    {
+     "id": "E",
+     "text": "le taux d'attaque"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C"
+   ],
+   "specialty": "Santé publique",
+   "transcriptionNote": "Numéro de question absent du scan ; position déduite de la grille et de l'ordre des énoncés."
+  },
+  {
+   "number": 90,
+   "page": 12,
+   "prompt": "Le trouble bipolaire:",
+   "options": [
+    {
+     "id": "A",
+     "text": "doit comporter des accès maniaques et/ou hypomaniaques"
+    },
+    {
+     "id": "B",
+     "text": "doit comporter des épisodes dépressifs"
+    },
+    {
+     "id": "C",
+     "text": "peut comporter des manifestations psychotiques"
+    },
+    {
+     "id": "D",
+     "text": "peut être inauguré par un acte médicolégal"
+    },
+    {
+     "id": "E",
+     "text": "peut comporter des symptômes dissociatifs"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Psychiatrie",
+   "transcriptionNote": "Début de la proposition C masqué sur le scan ; lecture « peut comporter des manifestations psychotiques ». À vérifier page 12 du PDF."
+  },
+  {
+   "number": 91,
+   "page": 12,
+   "prompt": "Quels thèmes délirants évoquent une dépression avec caractéristiques psychotiques??",
+   "options": [
+    {
+     "id": "A",
+     "text": "Là jalousie"
+    },
+    {
+     "id": "B",
+     "text": "L'incurbbilité"
+    },
+    {
+     "id": "C",
+     "text": "Lanégation d'organe"
+    },
+    {
+     "id": "D",
+     "text": "L'indignité"
+    },
+    {
+     "id": "E",
+     "text": "L'indighité"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "E"
+   ],
+   "specialty": "Psychiatrie"
+  },
+  {
+   "number": 92,
+   "page": 12,
+   "prompt": "Par quoi se caractérise une crise d'angoisse aigüe?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une sensation de mort imminente"
+    },
+    {
+     "id": "B",
+     "text": "Une désorientation temporo-spatiale"
+    },
+    {
+     "id": "C",
+     "text": "Une tachycardie"
+    },
+    {
+     "id": "D",
+     "text": "Une hypotension artérielle"
+    },
+    {
+     "id": "E",
+     "text": "Une hyperpnée"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "E"
+   ],
+   "specialty": "Psychiatrie"
+  },
+  {
+   "number": 93,
+   "page": 12,
+   "prompt": "La maladle de Ménière:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est diagnostiquée sur la triade vertiges + acouphènes + hypoacousie"
+    },
+    {
+     "id": "B",
+     "text": "est liée à un dysfonctionnement pressionnel de l'oreille moyenne"
+    },
+    {
+     "id": "C",
+     "text": "doit être impérativement explorée par une imagerie"
+    },
+    {
+     "id": "D",
+     "text": "est traitée chirurgicaiement dès le début des symptômes"
+    },
+    {
+     "id": "E",
+     "text": "évolue vers la récupération de l'audition après quelques années"
+    }
+   ],
+   "correctOptionIds": [
+    "A"
+   ],
+   "specialty": "ORL"
+  },
+  {
+   "number": 94,
+   "page": 12,
+   "prompt": "L'otite moyenne aiguë:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est le 1er motif de consultation chez l'enfant"
+    },
+    {
+     "id": "B",
+     "text": "se manifeste toujours par une otorrhée purulente"
+    },
+    {
+     "id": "C",
+     "text": "donne un aspect de tympan bombé à la phase précoce"
+    },
+    {
+     "id": "D",
+     "text": "se complique volontiers chez le nourrisson de moins de 3 mois"
+    },
+    {
+     "id": "E",
+     "text": "justifle une antibiothéraple systématique"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "ORL"
+  },
+  {
+   "number": 95,
+   "page": 13,
+   "prompt": "La TSH est le principal facteur de régulation des hormones thyroïdiennes. Cependant, il existe d'autres facteurs de régulation aussi importants. Lesquels?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Les hormones thyroïdiennes"
+    },
+    {
+     "id": "B",
+     "text": "La prolactine"
+    },
+    {
+     "id": "C",
+     "text": "Les iodures"
+    },
+    {
+     "id": "D",
+     "text": "Les glucocorticoïdes"
+    },
+    {
+     "id": "E",
+     "text": "Le chlorure de sodium"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Endocrinologie",
+   "transcriptionNote": "Ligne D couverte par une bande sombre du scan ; lecture convergente « Les glucocorticoïdes ». À vérifier page 13 du PDF."
+  },
+  {
+   "number": 96,
+   "page": 13,
+   "prompt": "Vous recevez un bilan hormonal thyroïdien qui retrouve une TSH basse, une T4 libre élevée et une T3 libre normale. Quelles sont les diagnostics à évoquer?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Résistance aux hormones thyroïdiennes"
+    },
+    {
+     "id": "B",
+     "text": "Hyperthyroïdle frustre"
+    },
+    {
+     "id": "C",
+     "text": "Surcharge iodée"
+    },
+    {
+     "id": "D",
+     "text": "Altération de la désiodation"
+    },
+    {
+     "id": "E",
+     "text": "Résistance à la TSH"
+    }
+   ],
+   "correctOptionIds": [
+    "C",
+    "D"
+   ],
+   "specialty": "Endocrinologie"
+  },
+  {
+   "number": 97,
+   "page": 13,
+   "prompt": "La maladle de Basedow assocle souvent:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une exophtalmie"
+    },
+    {
+     "id": "B",
+     "text": "un contexte auto-immun"
+    },
+    {
+     "id": "C",
+     "text": "une bradycardie"
+    },
+    {
+     "id": "D",
+     "text": "un goitre vasculaire soufflant"
+    },
+    {
+     "id": "E",
+     "text": "Une macroglossie"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Endocrinologie"
+  },
+  {
+   "number": 98,
+   "page": 13,
+   "prompt": "Dans le schéma de l'intensification thérapeutique, après échec des traitements oraux du diabète, on introduit en premier:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une insuline basale"
+    },
+    {
+     "id": "B",
+     "text": "un DPP4-1"
+    },
+    {
+     "id": "C",
+     "text": "un GLP1"
+    },
+    {
+     "id": "D",
+     "text": "un SGLT2-1"
+    },
+    {
+     "id": "E",
+     "text": "un inhibiteur des alpha-glucosidases"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Endocrinologie",
+   "transcriptionNote": "Proposition B partiellement masquée ; lecture « un DPP4-1 » conservée telle quelle. À vérifier page 13 du PDF."
+  },
+  {
+   "number": 99,
+   "page": 13,
+   "prompt": "La metformine risque d'entraîner une acidose lactique car:",
+   "options": [
+    {
+     "id": "A",
+     "text": "elle entraine une insuffisance rénale"
+    },
+    {
+     "id": "B",
+     "text": "elle diminue l'absorption de la vitamine B12"
+    },
+    {
+     "id": "C",
+     "text": "elle favorise l'hypoxle tissulaire"
+    },
+    {
+     "id": "D",
+     "text": "elle diminue la néoglucogenèse hépatique"
+    },
+    {
+     "id": "E",
+     "text": "elle bloque la néoglucogenèse hépatique"
+    }
+   ],
+   "correctOptionIds": [
+    "D",
+    "E"
+   ],
+   "specialty": "Endocrinologie"
+  },
+  {
+   "number": 100,
+   "page": 13,
+   "prompt": "L'effet incrétine chez le diabétique de type 2 est:",
+   "options": [
+    {
+     "id": "A",
+     "text": "du à l'action de la metformine et du GIP natif"
+    },
+    {
+     "id": "B",
+     "text": "du à l'action du GLP1 et du GIP analogue"
+    },
+    {
+     "id": "C",
+     "text": "du l'action du GLP1 et du GIP natif"
+    },
+    {
+     "id": "D",
+     "text": "élevé à jeun le matin"
+    },
+    {
+     "id": "E",
+     "text": "élevé la nuit au coucher"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Endocrinologie"
+  },
+  {
+   "number": 101,
+   "page": 13,
+   "prompt": "Le traitement chirurgical d'une ostéo-arthrite permet:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une mise à plat avec des prélèvements cytobactériologique et anatomopathologique"
+    },
+    {
+     "id": "B",
+     "text": "de'Îimiter le recours à une contention complémentaire"
+    },
+    {
+     "id": "C",
+     "text": "une meilleure diffusion du traitement antibiotique"
+    },
+    {
+     "id": "D",
+     "text": "un drainage de l'abcès sous-périosté par trépanation corticale"
+    },
+    {
+     "id": "E",
+     "text": "de réaliser une biopsle osseuse si doute diagnostique"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "E"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 102,
+   "page": 14,
+   "prompt": "Une luxation de l'épaule peut se compliquer d'une:",
+   "options": [
+    {
+     "id": "A",
+     "text": "irréductibilité"
+    },
+    {
+     "id": "B",
+     "text": "pseudarthrose 4"
+    },
+    {
+     "id": "C",
+     "text": "arthrite de l'épaule"
+    },
+    {
+     "id": "D",
+     "text": "instabilité de l'épaule"
+    },
+    {
+     "id": "E",
+     "text": "Paralysle du plexus brachial"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D",
+    "E"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 103,
+   "page": 14,
+   "prompt": "Le mécanisme de la luxation traumatique antéro-interne de l'épaule est une:",
+   "options": [
+    {
+     "id": "A",
+     "text": "adduction rotation externe"
+    },
+    {
+     "id": "B",
+     "text": "abduction rotation interne"
+    },
+    {
+     "id": "C",
+     "text": "adduction rotation interne"
+    },
+    {
+     "id": "D",
+     "text": "abduction rotation externe"
+    },
+    {
+     "id": "E",
+     "text": "simple adduction"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 104,
+   "page": 14,
+   "prompt": "Les fractures de l'humérus proximal:",
+   "options": [
+    {
+     "id": "A",
+     "text": "peuvent s'associer à des luxations de l'épaule"
+    },
+    {
+     "id": "B",
+     "text": "peuvent être fatales"
+    },
+    {
+     "id": "C",
+     "text": "exigent toujours un traitement chirurgical"
+    },
+    {
+     "id": "D",
+     "text": "sont de bon pronostic quand elles sont engrenées"
+    },
+    {
+     "id": "E",
+     "text": "sont des fractures ostéoporotiques chez le sujet âgé"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D",
+    "E"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 105,
+   "page": 14,
+   "prompt": "Une fracture du col du fémur classée type 2 selon Garden chez un jeune de 37 ans:",
+   "options": [
+    {
+     "id": "A",
+     "text": "correspond à une fracture transcervicale sans dépiacement"
+    },
+    {
+     "id": "B",
+     "text": "correspond à une fracture transcervicale en coxa valga"
+    },
+    {
+     "id": "C",
+     "text": "correspond à une fracture transcervicale en coxa vara"
+    },
+    {
+     "id": "D",
+     "text": "nécessite un traitement conservateur par vis plaque dynamique (DHS)"
+    },
+    {
+     "id": "E",
+     "text": "nécessite un traitement par prothèse cervico-céphatique PE ETES"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 106,
+   "page": 14,
+   "prompt": "L'abcès de Brodle::",
+   "options": [
+    {
+     "id": "A",
+     "text": "est diagnostiqué cliniquement"
+    },
+    {
+     "id": "B",
+     "text": "s'exprime par uñhe image radiotransparente entourée par une ostéocondensation"
+    },
+    {
+     "id": "C",
+     "text": "Telève du traitement chirurgical"
+    },
+    {
+     "id": "D",
+     "text": "représente une forme chronique de l'ostéomyélite"
+    },
+    {
+     "id": "E",
+     "text": "peut être traité médicalement"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 107,
+   "page": 14,
+   "prompt": "Dans la fracture du col fémoral de l'adulte, le type dit en « coxa valga » est caractérisé par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "la stabilité fracturaire"
+    },
+    {
+     "id": "B",
+     "text": "la possibilité de là marche"
+    },
+    {
+     "id": "C",
+     "text": "le déplacement important"
+    },
+    {
+     "id": "D",
+     "text": "un haut risque de nécrose"
+    },
+    {
+     "id": "E",
+     "text": "l'attitude vicieuse du membre en raccourcissement"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 108,
+   "page": 14,
+   "prompt": "Une fracture du rachis:",
+   "options": [
+    {
+     "id": "A",
+     "text": "s'accompagne toujours d'une lésion viscérale grave"
+    },
+    {
+     "id": "B",
+     "text": "adait.hénéficier d'un traitement chirurgical"
+    },
+    {
+     "id": "C",
+     "text": "impose le transport du blessé en position demi-assise"
+    },
+    {
+     "id": "D",
+     "text": "est toujours une lésion grave"
+    },
+    {
+     "id": "E",
+     "text": "C doit'être recherchée chez tout polytraumatisé grave"
+    }
+   ],
+   "correctOptionIds": [
+    "E"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 109,
+   "page": 14,
+   "prompt": "Dans l'évaluation neurologique des traumatismes du rachis dorso-lombaire, le grade B du score de Frankel correspond à:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une sensibilité at une motricité normales"
+    },
+    {
+     "id": "B",
+     "text": "une paraplégle complète"
+    },
+    {
+     "id": "C",
+     "text": "la conservation d'une sensibilité sous-lésionnelle avec une atteinte motrice complète"
+    },
+    {
+     "id": "D",
+     "text": "un déficit sensitif et un déficit moteur sous-lésionnel coté à moins de"
+    },
+    {
+     "id": "E",
+     "text": "un déficit sensitif minime et majorité des muscles au dessous du niveau lésionnel cotée à 3"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 110,
+   "page": 15,
+   "prompt": "Un adolescent de 12 ans présente un ostéosarcome de l'extrémité distale du fémur. Quels signes radiologiques sont en faveur d'une tumeur maligne?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une lésion kystique avec contours et limites nets"
+    },
+    {
+     "id": "B",
+     "text": "Une image en feu d'herbe"
+    },
+    {
+     "id": "C",
+     "text": "Unerupture‘de la corticale"
+    },
+    {
+     "id": "D",
+     "text": "Des limites floues"
+    },
+    {
+     "id": "E",
+     "text": "Des lésions ostéocondensantes"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 111,
+   "page": 15,
+   "prompt": "Les compressions médullaires au cours d'un mal de Pott peuvent être dues à:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une épidurite tuberçuleuse le plus souvent"
+    },
+    {
+     "id": "B",
+     "text": "un rétrécissement du canal osseux par recul du mur postérieur"
+    },
+    {
+     "id": "C",
+     "text": "un rétrécissement du canal osseux par expulsion intracanalaire de fragments osseux"
+    },
+    {
+     "id": "D",
+     "text": "une añgulation cyphotique"
+    },
+    {
+     "id": "E",
+     "text": "une ischémié médullaire"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 112,
+   "page": 15,
+   "prompt": "Sur le plan radiologique, l'arthrite tuberculeuse réalise la triade de Phemister qui assocle:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une ostéoporose juxta-articulaire"
+    },
+    {
+     "id": "B",
+     "text": "des érosions osseuses de siège périphérique"
+    },
+    {
+     "id": "C",
+     "text": "un élargissement de l'interligne articulaire"
+    },
+    {
+     "id": "D",
+     "text": "un pincement progressif de l'interligne articulaire"
+    },
+    {
+     "id": "E",
+     "text": "une ostéocondensation osseuse"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 113,
+   "page": 15,
+   "prompt": "Les fractures de type 1 de la classification de Neer des fractures du tiers externe de la clavicule:",
+   "options": [
+    {
+     "id": "A",
+     "text": "sont-des fractures extraligamentaires"
+    },
+    {
+     "id": "B",
+     "text": "ne s'accompagnent pas de rupture des ligaments coracoclaviculaires"
+    },
+    {
+     "id": "C",
+     "text": "s'accompagnent d'une désolidarisation des ligaments coracoclaviculaires du fragment médial"
+    },
+    {
+     "id": "D",
+     "text": "sont le plus souvent peu ou pas déplacées"
+    },
+    {
+     "id": "E",
+     "text": "sont des fractures intra-articulaires touchant l'articulation acromioclaviculaire"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 114,
+   "page": 15,
+   "prompt": "Le type C1 selon la classification de l'AO des fractures du fémur distal correspond à une:",
+   "options": [
+    {
+     "id": "A",
+     "text": "fracture.extra-articulaire"
+    },
+    {
+     "id": "B",
+     "text": "fracture supra-condylienne simple"
+    },
+    {
+     "id": "C",
+     "text": "fracture unicondylienne"
+    },
+    {
+     "id": "D",
+     "text": "fracture sus et intercondylienne simple"
+    },
+    {
+     "id": "E",
+     "text": "fracture sus et intercondylienne complexe"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 115,
+   "page": 15,
+   "prompt": "Sont en faveur d'une fracture de l'étage moyen de la base du crâne:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une paralysle faciale périphérique"
+    },
+    {
+     "id": "B",
+     "text": "uñé ééchymose périorbitaire en lunette"
+    },
+    {
+     "id": "C",
+     "text": "une épistaxis"
+    },
+    {
+     "id": "D",
+     "text": "une otoliquorrhée"
+    },
+    {
+     "id": "E",
+     "text": "une rhinorrhée"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Traumatologie-orthopédie"
+  },
+  {
+   "number": 116,
+   "page": 15,
+   "prompt": "‘Un syndrome d'hémorragle méningée se manifeste par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une raidéur de la nuque"
+    },
+    {
+     "id": "B",
+     "text": "des céphalées d'installation brutale"
+    },
+    {
+     "id": "C",
+     "text": "urië photophobie"
+    },
+    {
+     "id": "D",
+     "text": "ur comia"
+    },
+    {
+     "id": "E",
+     "text": "unefièvre"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "specialty": "Neurochirurgie"
+  },
+  {
+   "number": 117,
+   "page": 15,
+   "prompt": "À propos de la péritonite par perforation d'un ulcère duodénal:",
+   "options": [
+    {
+     "id": "A",
+     "text": "elle touche le plus souvent la femme"
+    },
+    {
+     "id": "B",
+     "text": "elle peut inaugurer la maladle ulcéreuse"
+    },
+    {
+     "id": "C",
+     "text": "la perforation siège le plus souvent à la face postérieure du bulbe duodénal"
+    },
+    {
+     "id": "D",
+     "text": "son diagnostic peut être posé par échographle abdominale"
+    },
+    {
+     "id": "E",
+     "text": "elle est souvent traitée par la méthode de Taylor"
+    }
+   ],
+   "correctOptionIds": [
+    "B"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 118,
+   "page": 16,
+   "prompt": "Au cours d'une péritonite aigüe généralisée, la séquestration liquidienne constituant le troisième secteur esi secondaire:",
+   "options": [
+    {
+     "id": "A",
+     "text": "à l'iléus réflexe réactionnel associé"
+    },
+    {
+     "id": "B",
+     "text": "à la diminution de la perméabilité vasculaire"
+    },
+    {
+     "id": "C",
+     "text": "aux vomissements"
+    },
+    {
+     "id": "D",
+     "text": "à la présence de fausses membranes"
+    },
+    {
+     "id": "E",
+     "text": "à la contracture des muscles de la paroi abdominale"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 119,
+   "page": 16,
+   "prompt": "Dans l''hémobille traumatique, là triade caractéristique d'Owen est constituée par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une occlusion intestinale aigüe, un ictère et une hémorragle digestive haute"
+    },
+    {
+     "id": "B",
+     "text": "des coliques hépatiques, un ictère et une hémorragle digestive haute"
+    },
+    {
+     "id": "C",
+     "text": "des coliques hépatiques, un ictère et une grosse vésicule palpable"
+    },
+    {
+     "id": "D",
+     "text": "un ictère, un gros fole et une grosse vésicule palpable"
+    },
+    {
+     "id": "E",
+     "text": "des coliques hépatiques, une fièvre et un ictère"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 120,
+   "page": 16,
+   "prompt": "Quelles complications peuvent survenir au décours d'une contusion hépatique non opérée?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une fistule artério-veineuse"
+    },
+    {
+     "id": "B",
+     "text": "Unbilième"
+    },
+    {
+     "id": "C",
+     "text": "Unanévrisme artériel"
+    },
+    {
+     "id": "D",
+     "text": "Une thrombose portale"
+    },
+    {
+     "id": "E",
+     "text": "Une péritonite biliaire"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "E"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 121,
+   "page": 16,
+   "prompt": "Quel signe constitue un critère de gravité d'une angiocholite aigüe?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une fièvre à 39°c"
+    },
+    {
+     "id": "B",
+     "text": "Une défense abdominale"
+    },
+    {
+     "id": "C",
+     "text": "Une oligurle avec augmentation de ta créatinine sérique"
+    },
+    {
+     "id": "D",
+     "text": "Une hyperieutocytose à 16 000 éléments/ul"
+    },
+    {
+     "id": "E",
+     "text": "Unictère"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 122,
+   "page": 16,
+   "prompt": "Une image d'échogénicité hétérogène avec des zones hypo et hyperéchogènes et aux fimites floues à l'échographle hépatique pour kyste hydatique est classée selon l'OMS en Cystic Echinococcus",
+   "options": [
+    {
+     "id": "A",
+     "text": "CE2"
+    },
+    {
+     "id": "B",
+     "text": "CE3a"
+    },
+    {
+     "id": "C",
+     "text": "CE3b"
+    },
+    {
+     "id": "D",
+     "text": "CE4"
+    },
+    {
+     "id": "E",
+     "text": "CES"
+    }
+   ],
+   "correctOptionIds": [
+    "E"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 123,
+   "page": 16,
+   "prompt": "La rupture d'un kyste hydatique du fole dans ia cavité péritonéale:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est toujours secondaire à un traumatisme abdominal"
+    },
+    {
+     "id": "B",
+     "text": "peut être spontanée"
+    },
+    {
+     "id": "C",
+     "text": "peut provoquer un état de choc, une urticaire et une contracture abdominale"
+    },
+    {
+     "id": "D",
+     "text": "peut entraîner une mort immédiate"
+    },
+    {
+     "id": "E",
+     "text": "peut passer inaperçue et aboutir à une hydatidose péritonéale diffuse"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 124,
+   "page": 16,
+   "prompt": "Le cancer de l'œsophage est favorisé par:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une mycose œsophagienne"
+    },
+    {
+     "id": "B",
+     "text": "une hernle hiatale par roulement"
+    },
+    {
+     "id": "C",
+     "text": "un diverticule du 1/3 moyen de l'œsophage"
+    },
+    {
+     "id": "D",
+     "text": "un endobrachyæsophage"
+    },
+    {
+     "id": "E",
+     "text": "une maladle des spasmes étagés de l'œsophage"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 125,
+   "page": 17,
+   "prompt": "Le cancer du sigmoïde peut se compliquer:",
+   "options": [
+    {
+     "id": "A",
+     "text": "d'un abcès péri-sigmoïdien"
+    },
+    {
+     "id": "B",
+     "text": "d'une perforation diastasique du cæcum"
+    },
+    {
+     "id": "C",
+     "text": "d'une occlusion intestinale aigüe par strangulation"
+    },
+    {
+     "id": "D",
+     "text": "d'une fistule colo-vésicale"
+    },
+    {
+     "id": "E",
+     "text": "d'une fistule colo-anale"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 126,
+   "page": 17,
+   "prompt": "Quelles sont les indications du drainage biliaire préopératoire chez un patient présentant un ictère?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Une angiocholite résistante aux antibiotiques"
+    },
+    {
+     "id": "B",
+     "text": "Un taux d'albuminémle à"
+    },
+    {
+     "id": "C",
+     "text": "Un taux de bilirubine totale supérieur à 250 mmoi/L"
+    },
+    {
+     "id": "D",
+     "text": "B. Unprurit"
+    },
+    {
+     "id": "E",
+     "text": "Des douleurs pancréatiques rebelles aux antalgiques"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 127,
+   "page": 17,
+   "prompt": "Dans le carcinome primitif du foie, les indications chirurgicales de choix sont:",
+   "options": [
+    {
+     "id": "A",
+     "text": "tumeur de diamètre inférieur à 3 cm"
+    },
+    {
+     "id": "B",
+     "text": "cirrhose Child"
+    },
+    {
+     "id": "C",
+     "text": "cirrhose Child A"
+    },
+    {
+     "id": "D",
+     "text": "thrombose de!a veine porte"
+    },
+    {
+     "id": "E",
+     "text": "envahissement de la véine cave inférieure"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 128,
+   "page": 17,
+   "prompt": "Sur une radiographle de l'abdomen sans préparation debout de face, l'image en faveur d'une occlusion intestinale fonctionnelle est la présence:",
+   "options": [
+    {
+     "id": "A",
+     "text": "de niveaux ‘hydroaériques plus hauts que larges - es a"
+    },
+    {
+     "id": "B",
+     "text": "de niveaux hydroaériques plus larges que hauts"
+    },
+    {
+     "id": "C",
+     "text": "… d'une distension-essentiellement gazeuse diffuse entérocolique"
+    },
+    {
+     "id": "D",
+     "text": "d'un grand arceau avec deux niveaux liquidiens à la base des anses"
+    },
+    {
+     "id": "E",
+     "text": "d'une distension colique sans niveaux hydroaériques"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 129,
+   "page": 17,
+   "prompt": "L'hernle de l'aine étranglée:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est non réductible"
+    },
+    {
+     "id": "B",
+     "text": "estexpansive à la toux"
+    },
+    {
+     "id": "C",
+     "text": "peut être responsable d'une occlusion intestinale aigüe"
+    },
+    {
+     "id": "D",
+     "text": "doit être réduite en urgence pour pouvoir envisager un traitement chirurgical à froid"
+    },
+    {
+     "id": "E",
+     "text": "nontraitée de façon adéquate, peut engager le pronostic vital"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "E"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 130,
+   "page": 17,
+   "prompt": "Le plastron appendiculaire:",
+   "options": [
+    {
+     "id": "A",
+     "text": "constitue une forme évolutive rare de l'appendicite aigüe"
+    },
+    {
+     "id": "B",
+     "text": "est du à une agglutination d'anses intestinales et de l'épiploon autour de l'appendice"
+    },
+    {
+     "id": "C",
+     "text": "se traduit par un blindage pariétal"
+    },
+    {
+     "id": "D",
+     "text": "ne nécessite pas d'intervention chirurgicale en urgence"
+    },
+    {
+     "id": "E",
+     "text": "peut évoluer vers un abcès"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "D"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 131,
+   "page": 17,
+   "prompt": "Que réalisez-vous chez un patient victime d'un accident de la circulation et présentant à l'admission une pâleur cutanéo-muqueuse et une instabilité hémodynamique?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Bilan d'urgence"
+    },
+    {
+     "id": "B",
+     "text": "Abord veineux solide et mesures de réanimation"
+    },
+    {
+     "id": "C",
+     "text": "Radiographle du thorax + fast écho"
+    },
+    {
+     "id": "D",
+     "text": "Bodyscan"
+    },
+    {
+     "id": "E",
+     "text": "Laparotomle exploratrice"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Urgences"
+  },
+  {
+   "number": 132,
+   "page": 18,
+   "prompt": "Lors d'un traumatisme isolé de la rate, une lésion de grade 2 selon l'AAST correspond à:",
+   "options": [
+    {
+     "id": "A",
+     "text": "un hématome sous-capsulaire"
+    },
+    {
+     "id": "B",
+     "text": "une plaie étendue au hile hépatique"
+    },
+    {
+     "id": "C",
+     "text": "une lacération superficielle < 0,5 cm"
+    },
+    {
+     "id": "D",
+     "text": "une plaie superficielle < 1 cm"
+    },
+    {
+     "id": "E",
+     "text": "une rate déchiquetée"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Urgences",
+   "transcriptionNote": "Proposition E reprise d'une ligne de scan très dégradée (bande sombre) ; lecture convergente « une rate déchiquetée » sur plusieurs passes OCR. À vérifier page 18 du PDF."
+  },
+  {
+   "number": 133,
+   "page": 18,
+   "prompt": "Concernant la pancréatite aigüe:",
+   "options": [
+    {
+     "id": "A",
+     "text": "un SIRS persistant à 48h est associé à une forme plus sévère"
+    },
+    {
+     "id": "B",
+     "text": "l'absence de lithiase vésiculaire à l'échographle élimine l'origine lithiasique"
+    },
+    {
+     "id": "C",
+     "text": "durant le suivi, la TDM abdominale s'impose en cas de suspicion de complications locales"
+    },
+    {
+     "id": "D",
+     "text": "les complications ne surviennent jamais au-delà de la 1“° semaine"
+    },
+    {
+     "id": "E",
+     "text": "l'antibiothéraple est systématique en cas de pancréatite aigüe stade"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Chirurgie digestive"
+  },
+  {
+   "number": 134,
+   "page": 18,
+   "prompt": "Concernant le cancer du col utérin:",
+   "options": [
+    {
+     "id": "A",
+     "text": "son incidence est en augmentation permanente"
+    },
+    {
+     "id": "B",
+     "text": "l'HPV est le principal facteur de risque"
+    },
+    {
+     "id": "C",
+     "text": "à ce jour, it n'y a aucun moyen de dépistage"
+    },
+    {
+     "id": "D",
+     "text": "il relève d'une prise en charge multidisciplinaire"
+    },
+    {
+     "id": "E",
+     "text": "la chimiothéraple par les sels de platine est la base du traitement des formes avancées"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "D",
+    "E"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 135,
+   "page": 18,
+   "prompt": "Quels sont les facteurs de haut risque de cancer du col utérin?",
+   "options": [
+    {
+     "id": "A",
+     "text": "le haut niveau socio-économique"
+    },
+    {
+     "id": "B",
+     "text": "les partenaires multiples"
+    },
+    {
+     "id": "C",
+     "text": "les premiers rapports sexuels avant 17 ans"
+    },
+    {
+     "id": "D",
+     "text": "les infections cervicovaginales précoces"
+    },
+    {
+     "id": "E",
+     "text": "la prise de contraception orale"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "D"
+   ],
+   "specialty": "Gynécologie-obstétrique",
+   "transcriptionNote": "Lettre C illisible sur le scan ; texte repris d'une passe OCR sur page redressée. À vérifier page 18 du PDF."
+  },
+  {
+   "number": 136,
+   "page": 18,
+   "prompt": "À propos du cancer du col de l'utérus:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une dysplasle cervicale peut persister plus de 10 ans avant de donner un cancer invas!f"
+    },
+    {
+     "id": "B",
+     "text": "l'infection par l'Herpès simplex virus HSV-2 est le principal facteur de risque"
+    },
+    {
+     "id": "C",
+     "text": "c'est un cancer qui n'est pas accessible au dépistage"
+    },
+    {
+     "id": "D",
+     "text": "c'est un cancer lymphophile et radiosensible"
+    },
+    {
+     "id": "E",
+     "text": "l'adénocarcinome représente le type histologique le plus fréquent"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 137,
+   "page": 18,
+   "prompt": "En cas de suspicion de GEU, quels examens complémentaires sont à faire en 1°\" intention?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Hystérosalpingographie"
+    },
+    {
+     "id": "B",
+     "text": "Echographle endovaginale"
+    },
+    {
+     "id": "C",
+     "text": "Dosage de l'HCG plasmatique"
+    },
+    {
+     "id": "D",
+     "text": "Cœælioscopie"
+    },
+    {
+     "id": "E",
+     "text": "Hystéroscopie"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 138,
+   "page": 18,
+   "prompt": "Devant une hémorragle du 1\" trimestre de la grossesse, la première cause à éliminer est:",
+   "options": [
+    {
+     "id": "A",
+     "text": "l'avortement en cours"
+    },
+    {
+     "id": "B",
+     "text": "la menace d'avortement"
+    },
+    {
+     "id": "C",
+     "text": "la grossesse extra-utérine"
+    },
+    {
+     "id": "D",
+     "text": "le placenta prævia"
+    },
+    {
+     "id": "E",
+     "text": "l'hématome rétroplacentaire"
+    }
+   ],
+   "correctOptionIds": [
+    "C"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 139,
+   "page": 18,
+   "prompt": "En cas d'hémorragle dans les 2 premières heures du post-partum:",
+   "options": [
+    {
+     "id": "A",
+     "text": "des mesures de réanimation sont souvent nécessaires"
+    },
+    {
+     "id": "B",
+     "text": "une hystérectomle s'impose d'emblée car le pronostic maternel est en jeu"
+    },
+    {
+     "id": "C",
+     "text": "la révision utérine est le 1” geste à faire"
+    },
+    {
+     "id": "D",
+     "text": "une transfusion sanguine est indispensable"
+    },
+    {
+     "id": "E",
+     "text": "il faut administrer de la vitamine"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 140,
+   "page": 19,
+   "prompt": "À propos du placenta prævia:",
+   "options": [
+    {
+     "id": "A",
+     "text": "il est responsable de saignements noirâtres, de très faible abondance"
+    },
+    {
+     "id": "B",
+     "text": "la classification échographique de Bessis permet de typer le placenta bas inséré"
+    },
+    {
+     "id": "C",
+     "text": "il donne un saignement rouge, parfoïs de grande abondance"
+    },
+    {
+     "id": "D",
+     "text": "quand il saigne, c'est Une urgence pouvant mettre en jeu le pronostic maternel"
+    },
+    {
+     "id": "E",
+     "text": "il existe une thrombopénle et une anémie"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C",
+    "D"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 141,
+   "page": 19,
+   "prompt": "Quels sont les facteurs de risque du cancer du sein?",
+   "options": [
+    {
+     "id": "A",
+     "text": "les antécédents de cancer du sein dans la fratrie"
+    },
+    {
+     "id": "B",
+     "text": "l'allaitement"
+    },
+    {
+     "id": "C",
+     "text": "l'irradiation thoracique"
+    },
+    {
+     "id": "D",
+     "text": "l'alimentation riche en calcium"
+    },
+    {
+     "id": "E",
+     "text": "la prise prolongée supérieure à 10 ans d'un traitement substitutif"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "E"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 142,
+   "page": 19,
+   "prompt": "Le fibrome utérin:",
+   "options": [
+    {
+     "id": "A",
+     "text": "est une tumeur bénigne très fréquente chez la femme"
+    },
+    {
+     "id": "B",
+     "text": "nécessite toujours une myomectomie"
+    },
+    {
+     "id": "C",
+     "text": "a un risque important de transformation en sarcome utérien"
+    },
+    {
+     "id": "D",
+     "text": "est diagnostiqué à l'échographie"
+    },
+    {
+     "id": "E",
+     "text": "est diagnostiqué par la TDM en cas de doute"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "D"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 143,
+   "page": 19,
+   "prompt": "À propos de l'infection génitale haute:",
+   "options": [
+    {
+     "id": "A",
+     "text": "elle assocle souvent fièvre, douleur et leucorrhée"
+    },
+    {
+     "id": "B",
+     "text": "la salpingite est souvent secondaire à une infection sexuellement transmissible"
+    },
+    {
+     "id": "C",
+     "text": "l'endométrite est observée généralement après un geste endo-utérin"
+    },
+    {
+     "id": "D",
+     "text": "le traitement est basé sur les corticoïdes"
+    },
+    {
+     "id": "E",
+     "text": "l'antibiothéraple n'est pas toujours recommandée"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "B",
+    "C"
+   ],
+   "specialty": "Gynécologie-obstétrique"
+  },
+  {
+   "number": 144,
+   "page": 19,
+   "prompt": "Selon la classification d'Altemeier, une chirurgle est dite contaminée:",
+   "options": [
+    {
+     "id": "A",
+     "text": "si l'intervention s'accompagne d'ouverture des tractus digestif, respiratoire ou urogénital"
+    },
+    {
+     "id": "B",
+     "text": "si la plale traumatique est récente de moins de 4 heures"
+    },
+    {
+     "id": "C",
+     "text": "si la contamination par le contenu du tube digestif est massive"
+    },
+    {
+     "id": "D",
+     "text": "s'il y à perforation de viscères"
+    },
+    {
+     "id": "E",
+     "text": "s'il n'y à pas de rupture importante dans les techniques d'asepsie"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "C"
+   ],
+   "specialty": "Anesthésie-réanimation"
+  },
+  {
+   "number": 145,
+   "page": 19,
+   "prompt": "Le but de l'antibioprophylaxle est:",
+   "options": [
+    {
+     "id": "A",
+     "text": "la prévention de l'infection du site opératoire"
+    },
+    {
+     "id": "B",
+     "text": "le traitement d'infections distales"
+    },
+    {
+     "id": "C",
+     "text": "la prévention d'une infection nosocomiale"
+    },
+    {
+     "id": "D",
+     "text": "le traitement d'autres sites opératoires"
+    },
+    {
+     "id": "E",
+     "text": "la diminution de l'inoculum bactérien"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "E"
+   ],
+   "specialty": "Anesthésie-réanimation"
+  },
+  {
+   "number": 146,
+   "page": 19,
+   "prompt": "La durée moyenne de port des vêtements compressifs au cours des cicatrices hypertrophiques est de:",
+   "options": [
+    {
+     "id": "A",
+     "text": "6 mois"
+    },
+    {
+     "id": "B",
+     "text": "12 mois"
+    },
+    {
+     "id": "C",
+     "text": "18 mois"
+    },
+    {
+     "id": "D",
+     "text": "24 mois"
+    },
+    {
+     "id": "E",
+     "text": "> 24 mois"
+    }
+   ],
+   "correctOptionIds": [
+    "D"
+   ],
+   "specialty": "Dermatologie"
+  },
+  {
+   "number": 147,
+   "page": 19,
+   "prompt": "Quel est le traitement de choix d'une HBP estimée à 130G cc chez un patient porteur d'une sonde vésicale depuis 7 mois suite à une rétention vésicale?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Adénomectomle par taille vésicale"
+    },
+    {
+     "id": "B",
+     "text": "Résection transurétrale de la prostate"
+    },
+    {
+     "id": "C",
+     "text": "Alpha-bloquants"
+    },
+    {
+     "id": "D",
+     "text": "Embolisation artérielle"
+    },
+    {
+     "id": "E",
+     "text": "Abstention-surveillance"
+    }
+   ],
+   "correctOptionIds": [
+    "A"
+   ],
+   "specialty": "Urologie"
+  },
+  {
+   "number": 148,
+   "page": 20,
+   "prompt": "Devant une colique néphrétique chez une femme enceinte de",
+   "options": [
+    {
+     "id": "A",
+     "text": "l'association de 2 AINS est très fortement recommandée pour contrôler la douleur"
+    },
+    {
+     "id": "B",
+     "text": "la rupture prématurée des membranes est une complication possible"
+    },
+    {
+     "id": "C",
+     "text": "le traitement mini-invasif en urgence par lithotripsle extracorporelle est recommandé"
+    },
+    {
+     "id": "D",
+     "text": "la dérivation urinaire doit être discutée"
+    },
+    {
+     "id": "E",
+     "text": "l'uro-IRM est indiquée en première intention en urgence"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "D"
+   ],
+   "specialty": "Urologie"
+  },
+  {
+   "number": 149,
+   "page": 20,
+   "prompt": "Une rétention aigle d'urine chez une femme peut être secondaire à:",
+   "options": [
+    {
+     "id": "A",
+     "text": "une cystocèle"
+    },
+    {
+     "id": "B",
+     "text": "une hypermobilité urétrale"
+    },
+    {
+     "id": "C",
+     "text": "une poussée de sclérose en plaque"
+    },
+    {
+     "id": "D",
+     "text": "une anesthésle péridurale"
+    },
+    {
+     "id": "E",
+     "text": "une fibrose rétropéritonéale"
+    }
+   ],
+   "correctOptionIds": [
+    "A",
+    "C",
+    "D"
+   ],
+   "specialty": "Urologie"
+  },
+  {
+   "number": 150,
+   "page": 20,
+   "prompt": "Un nodule thyroïdien est suspect:",
+   "options": [
+    {
+     "id": "A",
+     "text": "en cas de sexe féminin"
+    },
+    {
+     "id": "B",
+     "text": "s'il est unique"
+    },
+    {
+     "id": "C",
+     "text": "si l'évolution est lente"
+    },
+    {
+     "id": "D",
+     "text": "en cas de présence de diarrhée motrice"
+    },
+    {
+     "id": "E",
+     "text": "si, à l'échographle cervicale, il présente des calcifications"
+    }
+   ],
+   "correctOptionIds": [
+    "B",
+    "D",
+    "E"
+   ],
+   "specialty": "Chirurgie endocrinienne"
+  }
+ ]
+}
